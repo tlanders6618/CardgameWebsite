@@ -34,7 +34,7 @@ let glossary=undefined;
 
 
 //comment out the below line once transitioning to Render
-//require("dotenv").config({ path: path.resolve(__dirname, paths.pathToEnv) });
+require("dotenv").config({ path: path.resolve(__dirname, paths.pathToEnv) });
 const readerConnection=process.env.MONGOREADER;
 
 /* Creates displayCards mappings */
