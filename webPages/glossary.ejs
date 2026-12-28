@@ -135,7 +135,7 @@
 				let name=bar.value;
 				for (let entry of entries)
 				{
-					if (entry.innerHTML.includes(name))
+					if (entry.innerHTML.toLowerCase().includes(name))
 					{
 						entry.style.display="";
 					}
