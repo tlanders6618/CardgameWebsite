@@ -148,7 +148,7 @@ async function initFullCharacterDisplay()
 function initGlossary()
 { 
 	console.log(process.cwd()); 
-	console.log(path.resolve(pathToGlossary + "effectGlossary.json"));
+	console.log(path.resolve(paths.pathToGlossary + "effectGlossary.json"));
 	console.log(fs.existsSync);
 	glossary="";
 	
