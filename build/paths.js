@@ -9,7 +9,7 @@ const pathToMappings=pathToMongoStuff+"mapping.json";
 const pathToFavicon="../favicon_io/";
 const pathToImages="../images/";
 const pathToWebPages="../webPages/";
-const pathToGlossary=pathToWebPages+"/glossary/";
+const pathToGlossary=pathToWebPages+"glossary/";
 
 module.exports=
 { 
