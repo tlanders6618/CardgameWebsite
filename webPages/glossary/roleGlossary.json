@@ -1,0 +1,123 @@
+[
+	{
+		"name": "Assassin",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on dealing damage in large bursts."
+		]
+	},
+	{
+		"name": "Champion",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on punishing enemies from attacking allies."
+		]
+	},
+	{
+		"name": "Controller",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on manipulating the status effects and/or cooldowns of allies or enemies."
+		]
+	},
+	{
+		"name": "Damage",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on dealing damage to enemies."
+		]
+	},
+	{
+		"name": "Disruptor",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on applying debuffs to weaken enemies."
+		]
+	},
+	{
+		"name": "Duelist",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on dealing increasing amounts of damage to a single target."
+		]
+	},
+	{
+		"name": "Finisher",
+		"type": "Role",
+		"def": 
+		[
+			"A character who gains benefits from enemies dying."
+		]
+	},
+	{
+		"name": "Protector",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on taking damage in place of allies."
+		]
+	},
+	{
+		"name": "Summon",
+		"type": "Role",
+		"def": 
+		[
+			"A character added to a team after the fight has started.",
+			"After a Summon's turn has ended, the next character on their team immediately takes their turn (this does not occur if all characters on a team are Summoned)."
+		]
+	},
+	{
+		"name": "Summoner",
+		"type": "Role",
+		"def": 
+		[
+			"A character who has the ability to create Summons, or who benefits from the presence of Summoned allies."
+		]
+	},
+	{
+		"name": "Support",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on increasing the strength of allies and/or reducing the strength of enemies."
+		]
+	},
+	{
+		"name": "Survivor",
+		"type": "Role",
+		"def": 
+		[
+			"A character who gains benefits from taking lots of damage without dying, or provides benefits to allies who've done so."
+		]
+	},
+	{
+		"name": "Tank",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on deterring enemies from attacking allies. "
+		]
+	},
+	{
+		"name": "Vanguard",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on punishing enemies for not being attacked."
+		]
+	},
+	{
+		"name": "Warden",
+		"type": "Role",
+		"def": 
+		[
+			"A character focused on using defense effects to keep allies alive."
+		]
+	}
+]

@@ -1,0 +1,17 @@
+@import url("global.css");
+
+#contentPane
+{
+	flex: 1;
+	line-height: 2;
+	width: 100%;
+	padding: 2.5%; 
+	background-color: var(--background);
+
+	overflow-y: auto;
+}
+
+.header
+{
+	font-size: 2rem;
+}

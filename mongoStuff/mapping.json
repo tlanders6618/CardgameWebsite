@@ -1,0 +1,72 @@
+[
+	{
+		"characterIndex": 1,
+		"characterColor": "lightgrey",
+		"roleTags": ["Tank", "Champion", "Protector", "Vanguard"]
+	},
+	{
+		"characterIndex": 2,
+		"characterColor": "darkgreen",
+		"roleTags": ["Damage", "Duelist"]
+	},
+	{
+		"characterIndex": 4,
+		"characterColor": "darkred",
+		"roleTags": ["Damage", "Assassin"]
+	},
+	{
+		"characterIndex": 18,
+		"characterColor": "blue",
+		"roleTags": ["Tank", "Vanguard"]
+	},
+	{
+		"characterIndex": 26,
+		"characterColor": "darkpurple",
+		"roleTags": ["Support", "Disruptor", "Summoner"]
+	},
+	{
+		"characterIndex": -2,
+		"characterColor": "darkpurple",
+		"roleTags": ["Summon", "Disruptor"]
+	},
+	{
+		"characterIndex": -3,
+		"characterColor": "darkpurple",
+		"roleTags": ["Summon", "Controller"]
+	},
+	{
+		"characterIndex": 29,
+		"characterColor": "lightblue",
+		"roleTags": ["Support", "Warden"]
+	},
+	{
+		"characterIndex": 31,
+		"characterColor": "green",
+		"roleTags": ["Damage", "Assassin", "Survivor"]
+	},
+	{
+		"characterIndex": 33,
+		"characterColor": "lightred",
+		"roleTags": ["Damage", "Duelist", "Finisher"]
+	},
+	{
+		"characterIndex": 34,
+		"characterColor": "darkred",
+		"roleTags": ["Support", "Disruptor"]
+	},
+	{
+		"characterIndex": 148,
+		"characterColor": "lightgrey",
+		"roleTags": ["Support", "Controller"]
+	},
+	{
+		"characterIndex": 149,
+		"characterColor": "black",
+		"roleTags": ["Damage", "Survivor"]
+	},
+	{
+		"characterIndex": 150,
+		"characterColor": "darkred",
+		"roleTags": ["Damage", "Duelist", "Tormentor"]
+	}
+]

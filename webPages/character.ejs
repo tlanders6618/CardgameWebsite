@@ -1,0 +1,33 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<title><%-title%></title>
+		
+		<link rel="stylesheet" href="/webPages/character.css"> <!--Must have leading / or else error-->
+		<%-favicon%>
+	</head>
+	
+	<body>		
+		<div id="topBar">
+			<%-topBar%>
+		</div> 	 
+		<div id="contentPane" style="background-color: <%-cardColor%>; color:<%-fontColor%>;">			
+			<%-content%>
+		</div>
+	</body>
+	<script>
+		document.getElementById("searchBar").addEventListener("keydown", (event)=>
+		{
+			let name=document.getElementById("searchBar").value;
+			if (event.key==="Enter")
+			{
+				//rewrites url; search by tag and search by name are deliberately mutually exclusive
+				let url=(window.location.origin+"/cards");
+				window.open(url+"?name="+name, "_self");
+			}
+		});
+	</script>
+</html>

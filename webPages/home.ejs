@@ -1,0 +1,44 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<title>Card Game</title>
+		
+		<link rel="stylesheet" href="/webPages/home.css"> <!--Must have leading / or else error-->
+		<%-favicon%>
+	</head>
+	
+	<body>		
+		<div id="topBar">
+			<%-topBar%>
+		</div> 	 
+		<div id="legalInfo">
+			This website is the realization of a game I created as a child, based on Marvel Comics characters.
+			It's intended for personal use and enjoyment, not making a profit; 
+			this website and its content are not monetized whatsoever.			
+			<br><br>
+			None of the art or characters displayed on this website are my own.
+			All rights and credit go directly to their rightful owners. 
+			No copyright infringement is intended. 
+		</div>
+		<div id="contentPane">
+			<%-content%>
+		</div>
+	</body>
+	<script>		
+		document.getElementById("legalButton").onclick= ()=>
+		{
+			const legal=document.getElementById("legalInfo");
+			if (window.getComputedStyle(legal).display === "none")
+			{
+				legal.style.display="block";
+			}
+			else
+			{
+				legal.style.display="none";
+			}
+		};
+	</script>
+</html>

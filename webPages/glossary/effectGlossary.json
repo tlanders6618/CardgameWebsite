@@ -1,0 +1,158 @@
+[
+	{
+		"name": "Amplify",
+		"type": "Utility",
+		"stackable": true,
+		"def": 
+		[
+			"Increase the strength of the specified status effects on the target by the Amplify's strength.",
+			"If the Amplify has negative strength, the status effects lose strength instead."
+		]
+	},
+	{
+		"name": "Barrier",
+		"type": "Defense",
+		"stackable": true,
+		"def": 
+		[
+			"While Barrier is active, it takes damage in place of the target, up to the Barrier's strength.",
+			"Once Barrier has taken damage greater than or equal to its strength, it is removed, with the target taking excess damage normally.",
+			"This does not occur while the target is Sundered."
+		]
+	},
+	{
+		"name": "Bleed",
+		"type": "Debuff",
+		"stackable": true,
+		"def": 
+		[
+			"When this debuff ticks down, the target takes damage equal to its strength.",
+			"Bleed ticks down at the start of the target's turn."
+		]
+	},
+	{
+		"name": "Burden",
+		"type": "Debuff",
+		"stackable": true,
+		"def": 
+		[
+			"Does nothing."
+		]
+	},
+	{
+		"name": "Daze",
+		"type": "Debuff",
+		"stackable": true,
+		"def": 
+		[
+			"The target loses 25% status chance."
+		]
+	},	
+	{
+		"name": "Empower",	
+		"type": "Utility",	
+		"stackable": true,
+		"def": 
+		[
+			"The specified ability belonging to the target gains the following effect on its next use."
+		]
+	},
+	{
+		"name": "Evade",	
+		"type": "Defense",	
+		"stackable": true,
+		"def": 
+		[
+			"The next attack against the target does half damage (rounded up) and applies no status effects to it.",
+			"Once an Evade has been used to avoid an attack, or at the end of the target's turn, it’s removed.",
+			"Evade does not trigger if the target is Stunned or Sundered."
+		]
+	},
+	{
+		"name": "Extend",	
+		"type": "Utility",	
+		"stackable": true,
+		"def": 
+		[
+			"Increase the duration of the specified status effects on the target by the Extend's strength (if the Extend has no strength, the status effects are converted to last indefinitely).",
+			"If not all status effects on the target are Extended, the ones that are are chosen at random from among those of the specified type.",
+			"If the Extend has negative strength, the status effects lose duration equal to its strength instead.",
+			"Status effects with indefinite duration cannot be Extended."
+		]
+	},
+	{
+		"name": "Intensify",	
+		"type": "Buff",		
+		"stackable": true,
+		"def": 
+		[
+			"The target does additional damage on damaging attacks equal to the Intensify's strength.",
+			"If the Intensify's strength is negative, the target does less damage instead."
+		]
+	},
+	{
+		"name": "Marked",		
+		"type": "Debuff",
+		"stackable": true,
+		"def": 
+		[
+			"The target takes additional damage from damaging attacks equal to the Marked's strength.",
+			"If the Marked's strength is negative, the target takes less damage instead."
+		]
+	},
+	{
+		"name": "Mend",		
+		"type": "Heal",
+		"stackable": true,
+		"def": 
+		[
+			"The target gains health equal to the Mend's strength."
+		]
+	},
+	{
+		"name": "Protect",		
+		"type": "Defense",	
+		"stackable": false,
+		"def": 
+		[
+			"When the Protected character would be targeted by a single target attack, the Protector instead becomes the attack's target.",
+			"Protect's duration decreases on the Protector's turn only.",
+			"While the Protector is Stunned or while either the Protector or Protected character is Sundered, Protect has no effect.",
+			"Characters with Taunt or Invisible cannot be Protected."
+		]
+	},
+	{
+		"name": "Stun",	
+		"type": "Debuff",	
+		"stackable": false,
+		"def": 
+		[
+			"On the target's next turn, they cannot take any actions; their turn ends instantly and Stun is removed.",
+			"Non-Persistent Passives are disabled, but cooldowns and status effects still tick down as normal."
+		]
+	},
+	{
+		"name": "Taunt",		
+		"type": "Defense",
+		"stackable": false,
+		"def": 
+		[
+			"The target must be targeted by single target attacks, but when attacked, Taunt is removed.",
+			"If multiple characters have Taunt, any may be targeted.",
+			"Taunt takes priority over Provoke and Terror.",
+			"Taunt has no effect if the target is Sundered.",
+			"Taunting characters cannot have Protect, and gaining Invisible removes Taunt."
+		]
+	},
+	{
+		"name": "Tenacity",	
+		"type": "Defense",	
+		"stackable": true,
+		"def": 
+		[
+			"The target receives less damage from damaging attacks equal to the Tenacity's strength.",
+			"If the Tenacity's strength is negative, the target receives more damage instead.",
+			"Tenacity has no effect if the target is Sundered."
+		]
+	}
+]

@@ -1,0 +1,208 @@
+*
+{
+	box-sizing: border-box;
+	font-family: serif;
+	
+	/* Neutral colors */
+	--white: white;
+	--offwhite: #e8e8e8;
+	--lightblack: #13131a; 
+	--black: #1d1d1d;
+	--lightgrey: #8c8c8c;
+	
+	/* Primary colors */
+	--lightred: #db0000;
+	--red: #8d021f;
+	--darkred: #660000;
+	--lightblue: #45818e;
+	--blue: #0b5394;
+	--green: #03A300;
+	--darkgreen: #203e13;
+	
+	/* Secondary colors */
+	--darkpurple: #351c75;	
+	
+	/* Variables */
+	--topBar: var(--red);
+	--background: var(--offwhite);
+	--altBackground: var(--white);
+	--mainText: var(--white);
+	--altText: var(--black);
+	
+	/* Color codes */
+	--Debuff: #ff0000;
+	--Buff: #1155cc;
+	--Defense: #ff9900;
+	--Heal: #00f500;
+	--Utility: #ff00ff;
+	--Term: #8e00ee;
+	--Role: #d4d400;
+	--Note: var(--black);
+}
+
+/*
+	Locking body and html height to 100% and hiding overflow, 
+	then giving contentPane no definite height or height limits, and also automatic y overflow
+	allows the window to stay fixed, while the contentPane gets a scroll bar when needed.
+	
+	This fixes the problem of that ugly white strip appearing on the screen's edge
+	when I scroll too far up or down.
+	
+*/
+
+html
+{
+	/* HTML takes up entire viewport */
+	width: 100%;
+	height: 100%;
+	min-height: 100%; 
+	font-size: 1.25vw; 
+	margin: 0;
+	padding: 0;
+
+	overflow: hidden;
+}
+
+body
+{
+	/* Body takes up 100% of HTML space */
+	width: 100%;
+	height: 100%;
+	display: flex; /* Allows body to be resized */
+	flex-direction: column;
+	margin: 0;
+	padding: 0;	
+
+	overflow: hidden;
+}
+
+.tooltip
+{
+	text-decoration: underline;
+}
+
+.tooltip:hover
+{
+	cursor: help;
+}
+
+#topBar
+{
+	display: flex;
+	flex-direction: row;
+	
+	height: 10%;
+	background-color: var(--topBar);
+	color: var(--mainText);
+}
+
+#topBar>span /* for changes to spacer spans, scroll down since they're nested */
+{
+	display: flex;
+	align-items: center;  /* aligns via cross axis; since parent is row, this is vertical */
+	padding: 1rem;
+	
+	/*border-style: solid;border-width: 0.05rem;border-color: black;*/
+}
+
+#topBar>span>a /* title */
+{
+	text-decoration: none;
+}
+
+#topBar>span>span>a /* all other links */
+{
+	text-decoration: none;
+}
+
+#title
+{
+	width: 15%;
+	
+	font-size: 1.5rem;
+}
+
+#spacer
+{
+	width: 60%;
+	
+	display: flex;
+	flex-direction: row;
+	margin-left: 5%;
+	margin-right: 5%;
+	font-size: 1.25rem;
+}
+
+#spacer>span
+{
+	display: flex;
+	flex: 1;
+	height: 100%;
+	width: 100%;
+	justify-content: center;
+	align-items: center;
+	/*margin-left: 7.5%;
+	margin-right: 7.5%;*/
+}
+
+#extra
+{
+	width: 25%;
+}
+
+#extra>*
+{
+	height: 80%;
+	width: 100%;
+	outline: none; /* no ugly blue highlight when in focus */
+	
+	background-color: var(--white);
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	border-color: black;
+}
+
+a
+{
+	color: inherit;
+}
+
+a:hover
+{
+	cursor: pointer;
+}
+
+button:hover
+{
+	cursor: pointer;
+}
+
+.selected
+{
+	border-top-width: 0rem;
+	border-right-width: 0rem;
+	border-left-width: 0rem;
+	border-bottom-width: 0.2rem;
+	border-style: solid;
+	border-color: var(--white);
+}
+
+#filterButton
+{
+	display: flex;
+	flex: 0;
+	height: 100%;
+	width: 100%; 
+	padding: 0.5%;
+	
+	background-color: var(--white); 
+	color: var(--altText);
+	align-items: center; /* aligns via cross axis; since parent is row, this is vertical */
+	justify-content: center; /* aligns via main axis; since parent is row, this is horizontal */
+	
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	border-color: black;
+}

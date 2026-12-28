@@ -1,0 +1,118 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<title>Cards</title>
+		
+		<link rel="stylesheet" href="webPages/cards.css"> <!--For some reason, won't load if I exclude folder name-->	
+		<%-favicon%>
+	</head>
+	
+	<body>		
+		<div id="topBar">
+			<%-topBar%>
+		</div> 			
+		<div id="contentPane">		
+			<div id="filterHolder" style="grid-column-end: span 6;">
+				<button type="button" id="filterButton">View filter.</button>
+			</div>	
+			<%-content%>
+		</div>
+	</body>
+	<script>		
+		//enables search by name
+		document.getElementById("searchBar").addEventListener("keydown", (event)=>
+		{			
+			if (event.key==="Enter")
+			{
+				let name=document.getElementById("searchBar").value;
+				//rewrites url; search by tag and search by name are deliberately mutually exclusive
+				let url=window.location.origin+"/cards";
+				window.open(url+"?name="+name, "_self");
+			}
+		});
+		
+		//makes filter pop up on button click since it appearing at page load and blocking character view looks bad
+		let filter=
+		`
+		<div id="filter"> 
+			<form>			
+				<label><input type="radio" name="mode" value="or" checked>OR</label>
+				<label><input type="radio" name="mode" value="and">AND</label>
+			    <fieldset>
+			        <legend>Main Roles</legend>
+					<label><input type="checkbox" name="tag" value="Damage"> Damage</label>
+			        <label><input type="checkbox" name="tag" value="Tank"> Tank</label>
+			        <label><input type="checkbox" name="tag" value="Support"> Support</label>			        
+					<label><input type="checkbox" name="tag" value="Summon"> Summon</label>
+			    </fieldset>
+				<fieldset>
+			        <legend>Secondary Roles</legend>
+			        <label><input type="checkbox" name="tag" value="Champion"> Champion</label>
+			        <label><input type="checkbox" name="tag" value="Protector"> Protector</label>
+			        <label><input type="checkbox" name="tag" value="Vanguard"> Vanguard</label>
+					<label><input type="checkbox" name="tag" value="Assassin"> Assassin</label>
+					<label><input type="checkbox" name="tag" value="Duelist"> Duelist</label>
+					<label><input type="checkbox" name="tag" value="Finisher"> Finisher</label>
+					<label><input type="checkbox" name="tag" value="Survivor"> Survivor</label>
+					<label><input type="checkbox" name="tag" value="Controller"> Controller</label>
+					<label><input type="checkbox" name="tag" value="Disruptor"> Disruptor</label>					
+					<label><input type="checkbox" name="tag" value="Summoner"> Summoner</label>
+					<label><input type="checkbox" name="tag" value="Warden"> Warden</label>
+			    </fieldset>
+			    <fieldset>
+			        <legend>Powers</legend>
+			        <label><input type="checkbox" name="tag" value="Barrier"> Barrier</label>
+			        <label><input type="checkbox" name="tag" value="Bleed"> Bleed</label>
+			        <label><input type="checkbox" name="tag" value="Burden"> Burden</label>
+			        <label><input type="checkbox" name="tag" value="Daze"> Daze</label>
+			        <label><input type="checkbox" name="tag" value="Evade"> Evade</label>
+			        <label><input type="checkbox" name="tag" value="Intensify"> Intensify</label>
+			        <label><input type="checkbox" name="tag" value="Marked"> Marked</label>
+					<label><input type="checkbox" name="tag" value="Mend"> Mend</label>
+			        <label><input type="checkbox" name="tag" value="Protect"> Protect</label>
+					<label><input type="checkbox" name="tag" value="Stun"> Stun</label>
+			        <label><input type="checkbox" name="tag" value="Taunt"> Taunt</label>
+			        <label><input type="checkbox" name="tag" value="Tenacity"> Tenacity</label>
+			    </fieldset>
+				<fieldset>
+			        <legend>Version Created</legend>
+			        <label><input type="checkbox" name="tag" value="2.0"> 2.0: The Original</label>
+			    </fieldset>
+				<button type="submit" id="submitButton" method="get">Submit</button>
+			</form>
+		</div>	
+		`;		
+		document.getElementById("filterButton").onclick= ()=>
+		{
+			document.getElementById("filterHolder").innerHTML=filter;
+		};
+		
+		//enables clicking on tags to add them to filter
+		document.getElementById("contentPane").addEventListener("click", (event)=>
+		{
+			/*
+				Whenever any element in the contentPane is clicked, traverse up its family tree.
+				If the element has the .tag class or is the descendant of one that does, trigger the filter code.
+			*/
+			const tag=event.target.closest(".tag");
+			if (tag===null)
+			{
+				return; //the clicked element wasn't a tag
+			}
+			else if (window.location.href.includes("&tag="+tag.innerHTML)===false) //can't have duplicate tags in filter
+			{
+				let url=window.location.href;
+				//must be AND so it narrows search; OR literally does nothing with more than 2 tags
+				if (url.includes("?mode=and")===false) 
+				{
+					url=window.location.origin+"/cards?mode=and"
+				}
+				url+="&tag="+tag.innerHTML;
+				window.open(url, "_self");
+			}
+		});
+	</script>
+</html>

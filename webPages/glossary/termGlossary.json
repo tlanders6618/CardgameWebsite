@@ -1,0 +1,190 @@
+[
+	{
+		"name": "AoE",
+		"type": "Term",
+		"def": 
+		[
+			"This ability is used on all characters on the targeted team, one at a time.",
+			"This ignores targeting effects, Enigmatic, and Invisible."
+		]
+	},
+	{
+		"name": "Chain",
+		"type": "Term",
+		"def": 
+		[
+			"This ability repeats itself a number of times equal to the Chain's strength."
+		]
+	},
+	{
+		"name": "Channeled",
+		"type": "Term",
+		"def": 
+		[
+			"This ability activates at the start of the user's next turn, rather than when used.",
+			"Channeled abilities can be interrupted by Stun or the death of the user, in which case the ability does not activate."
+		]
+	},
+	{
+		"name": "Cooldown",
+		"type": "Term",
+		"def": 
+		[
+			"The number of turns the target must wait to use the specified ability again.",
+			"Cooldowns decrement at the end of the user's turn."
+		]
+	},
+	{
+		"name": "Counter",
+		"type": "Term",
+		"def": 
+		[
+			"Apply the following effect to the attacker, where a number indicates the amount of damage dealt, if any.",
+			"Damage dealt by Counter is always Elusive.",
+			"Characters cannot activate Counter while Stunned."
+		]
+	},
+	{
+		"name": "Defiance",
+		"type": "Term",
+		"def": 
+		[
+			"Repeat the following effect once for every X health the user is missing, where X is the Defiance's strength."
+		]
+	},
+	{
+		"name": "Effect",
+		"type": "Term",
+		"def": 
+		[
+			"A status effect that isn't considered to be of any type (Buff, Debuff, Heal, or Defense).",
+			"It otherwise behaves normally."
+		]
+	},
+	{
+		"name": "Elusive",
+		"type": "Term",
+		"def": 
+		[
+			"Enemies affected by this ability are not considered to have been attacked, and the damage this ability deals is unaffected by status effects and passives (e.g. Intensify or Weakness).",
+			"Elusive abilities do not ignore status effects or conditions that affect targeting."
+		]
+	},
+	{
+		"name": "Exploit",
+		"type": "Term",
+		"def": 
+		[
+			"If the target of this ability has the specified status, apply the following effect once for every X of the status it has, where X is the Exploit's strength (if the Exploit has no strength, only apply the effect once)."
+		]
+	},
+	{
+		"name": "Grit",
+		"type": "Term",
+		"def": 
+		[
+			"The user takes less damage from damaging attacks equal to the Grit's strength."
+		]
+	},
+	{
+		"name": "Immunity",
+		"type": "Term",
+		"def": 
+		[
+			"Characters cannot gain status effects they're immune to."
+		]
+	},
+	{
+		"name": "Inescapable",
+		"type": "Term",
+		"def": 
+		[
+			"This attack ignores Taunt, Protect, Terror, Provoke, Invisible, and Evade."
+		]
+	},
+	{
+		"name": "Mercy",
+		"type": "Term",
+		"def": 
+		[
+			"Repeat the following effect once for every X health the target is missing, where X is the Mercy's strength."
+		]
+	},
+	{
+		"name": "Might",
+		"type": "Term",
+		"def": 
+		[
+			"The user deals more damage on damaging attacks equal to the Might's strength."
+		]
+	},
+	{
+		"name": "Passive",
+		"type": "Term",
+		"def": 
+		[
+			"This ability cannot be used; its effects apply automatically.",
+			"Non-Persistent Passives lose their effects while their user is Stunned."
+		]
+	},
+	{
+		"name": "Persistent",
+		"type": "Term",
+		"def": 
+		[
+			"This passive remains in effect even while its user is Stunned. "
+		]
+	},
+	{
+		"name": "Prowess",
+		"type": "Term",
+		"def": 
+		[
+			"If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once)."
+		]
+	},
+	{
+		"name": "Resilience",
+		"type": "Term",
+		"def": 
+		[
+			"The user takes less damage from the specified status effects equal to the Resilience's strength (if the Resilience has no strength, the damage is reduced to 0).",
+			"If the Resilience strength is negative, the user takes more damage instead."
+		]
+	},
+	{
+		"name": "static",
+		"type": "Term",
+		"def": 
+		[
+			"Any status effect that has no strength is considered static."
+		]
+	},
+	{
+		"name": "Status chance",
+		"type": "Term",
+		"def": 
+		[
+			"The chance the user has of successfully applying a status chance or utility.",
+			"If an ability has no status chance given, the user has a 500% chance to apply its effects.",
+			"Status chance below 0% has no additional effect, nor does status chance above 100%."
+		]
+	},
+	{
+		"name": "targeting effects",
+		"type": "Term",
+		"def": 
+		[
+			"Status effects that prevent a character from targeting another: Taunt, Protect, Provoke, and Terror.",
+			"Invisible is deliberately excluded for balancing reasons."
+		]
+	},
+	{
+		"name": "Unbound",
+		"type": "Term",
+		"def": 
+		[
+			"After using an Unbound ability, the user's turn does not end; they may use another non-Unbound ability."
+		]
+	}
+]

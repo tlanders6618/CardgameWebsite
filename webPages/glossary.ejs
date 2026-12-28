@@ -1,0 +1,151 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<title>Glossary</title>
+		
+		<link rel="stylesheet" href="webPages/glossary.css">
+		<%-favicon%>	
+	</head>
+	
+	<body>		
+		<div id="topBar">
+			<%-topBar%>
+		</div> 
+		<div id="contentPane">	
+			<div id="filterHolder">
+				<select id="filterButton" autocomplete="off"> <!--Disabling autocomplete resets value on page reload-->
+					<option value="All" default>All</option>
+					<option value="Status Effects">Status Effects</option>
+					<option value="Debuff">Debuff</option>
+					<option value="Buff">Buff</option>
+					<option value="Defense">Defense</option>
+					<option value="Heal">Heal</option>
+					<option value="Utility">Utility</option>
+					<option value="Concepts">Concepts</option>
+					<option value="Term">Term</option>
+					<option value="Role">Role</option>
+				</select>
+			</div>		
+			<div id="key">
+				<div class="header">
+					Key
+				</div>
+				<hr>			
+				<div style="color: var(--Debuff);">
+					Debuff: Hinders the target in some way.
+				</div>
+				<div style="color: var(--Buff);">
+					Buff: Helps the target in some way.
+				</div>
+				<div style="color: var(--Defense);">
+					Defense: Allows the target to avoid or reduce damage.
+				</div>
+				<div style="color: var(--Heal);">
+					Heal: Allows the target to regain health.
+				</div>
+				<div style="color: var(--Utility);">
+					Utility: Manipulates the target's existing status effects in some way.
+				</div>
+				<div style="color: var(--Term);">
+					Term: An important game concept, describing how an ability works.
+				</div>
+				<div style="color: var(--Role);">
+					Role: Describes a character's playstyle.
+				</div>
+				<div style="color: var(--Note);">
+					Status effects stack unless indicated by an underline. 
+					When a non-stacking status effect is applied to a character who already has it, 
+					the newer instance replaces the older one.
+				</div>
+				<div style="color: var(--Note);">
+					Note: Attacking an enemy refers to using any ability on an enemy, not just attack abilities. 
+					Using an attack ability on an ally is never considered to be attacking them.
+				</div>
+			</div>	
+			<%-content%>
+		</div>
+	</body>
+	<script>
+		//allows filter by type
+		const entries=document.querySelectorAll(".entry");
+		const filter=document.getElementById("filterButton");
+		filter.addEventListener("change", ()=>
+		{
+			let display=filter.value;
+			if (display==="All")
+			{
+				for (let entry of entries)
+				{
+					entry.style.display="";
+				}
+			}
+			else if (display==="Status Effects") 
+			{
+				for (let entry of entries)
+				{
+					if (entry.style.color.includes("Term")===false&&entry.style.color.includes("Role")===false)
+					{
+						entry.style.display="";
+					}
+					else
+					{
+						entry.style.display="none";
+					}					
+				}
+			}
+			else if (display==="Concepts") //terms + roles
+			{
+				for (let entry of entries)
+				{
+					if (entry.style.color.includes("Term")||entry.style.color.includes("Role"))
+					{
+						entry.style.display="";
+					}
+					else
+					{
+						entry.style.display="none";
+					}					
+				}
+			}
+			else //filter by individual type
+			{
+				for (let entry of entries)
+				{
+					if (entry.style.color.localeCompare("var(--"+display+")")===0)
+					{
+						entry.style.display="";
+					}
+					else
+					{
+						entry.style.display="none";
+					}					
+				}
+			}
+		});
+		
+		//allows filter by name/substring
+		const bar=document.getElementById("searchBar");
+		bar.addEventListener("keydown", (event)=>
+		{			
+			if (event.key==="Enter")
+			{
+				let name=bar.value;
+				for (let entry of entries)
+				{
+					if (entry.innerHTML.includes(name))
+					{
+						entry.style.display="";
+					}
+					else
+					{
+						entry.style.display="none";
+					}					
+				}
+				bar.value="";
+			}
+		});
+	</script>
+</html>

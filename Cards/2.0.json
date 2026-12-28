@@ -1,0 +1,1584 @@
+[
+    {
+        "characterIndex": 1,
+        "characterName": "Moon Knight",
+        "characterVariant": "Modern",
+        "characterHealth": 230,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Crescent Dart",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "keyword",
+                                "target": "self",
+                                "status": "Elusive"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 616,
+                        "status": "Stun",
+                        "power":
+                        [
+                            {
+                                "type": "keyword",
+                                "target": "self",
+                                "status": "Elusive"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once).\" class=\"tooltip\">Prowess</span> (<span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>): <span title=\"Term: Enemies affected by this ability are not considered to have been attacked, and the damage this ability deals is unaffected by status effects and passives (e.g. Intensify or Weakness).\" class=\"tooltip\">Elusive</span>.<br> <span title=\"Term: If the target of this ability has the specified status, apply the following effect once for every X of the status it has, where X is the Exploit's strength (if the Exploit has no strength, only apply the effect once).\" class=\"tooltip\">Exploit</span> (<span title=\"Debuff: On the target's next turn, they cannot take any actions; their turn ends instantly and Stun is removed.\" class=\"tooltip\">Stun</span>): <span title=\"Term: Enemies affected by this ability are not considered to have been attacked, and the damage this ability deals is unaffected by status effects and passives (e.g. Intensify or Weakness).\" class=\"tooltip\">Elusive</span>.<br> "
+            },
+            {
+                "abilityName": "Lunar Protector",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Evade",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Protect",
+                        "strength": 616,
+                        "target": "ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense",
+                "abilityDesc": "100% chance to apply <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span> to self for 1 turn.<br> Apply <span title=\"Defense: When the Protected character would be targeted by a single target attack, the Protector instead becomes the attack's target.\" class=\"tooltip\">Protect</span> to ally for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Khonshu’s Guardian",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On ally attacked",
+                        "condition": "with Protect",
+                        "power":
+                        [
+                            {
+                                "type": "counter",
+                                "strength": 50
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On ally attacked",
+                        "condition": "with Protect",
+                        "power":
+                        [
+                            {
+                                "type": "cooldownReduction",
+                                "condition": "Fist of Khonshu",
+                                "target": "self",
+                                "strength": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "On ally attacked (with <span title=\"Defense: When the Protected character would be targeted by a single target attack, the Protector instead becomes the attack's target.\" class=\"tooltip\">Protect</span>), <span title=\"Term: Apply the following effect to the attacker, where a number indicates the amount of damage dealt, if any.\" class=\"tooltip\">Counter</span>: 50.<br> On ally attacked (with <span title=\"Defense: When the Protected character would be targeted by a single target attack, the Protector instead becomes the attack's target.\" class=\"tooltip\">Protect</span>), Reduce the cooldown of Fist of Khonshu by 1.<br> "
+            },
+            {
+                "abilityName": "Fist of Khonshu",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 100,
+                                "status": "Stun",
+                                "strength": 616,
+                                "target": "enemy",
+                                "duration": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 70,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once).\" class=\"tooltip\">Prowess</span> (<span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>): 100% chance to apply <span title=\"Debuff: On the target's next turn, they cannot take any actions; their turn ends instantly and Stun is removed.\" class=\"tooltip\">Stun</span> to enemy for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Mooncopter Barrage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Evade",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 80,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span> to self for 1 turn.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Tank",
+            "Champion",
+            "Protector",
+            "Vanguard",
+            "Evade",
+            "Protect",
+            "Stun"
+        ],
+        "characterColor": "lightgrey"
+    },
+    {
+        "characterIndex": 2,
+        "characterName": "Gamora",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Pommel Smash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Intensify",
+                        "strength": 5,
+                        "target": "self",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 40,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span> 5 to self for 2 turns.<br> "
+            },
+            {
+                "abilityName": "Deadliest Woman in the Galaxy",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "boost",
+                                "strength": 25,
+                                "status": "status chance"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "targeting effects"
+                            },
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "Counter"
+                            },
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "Evade"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "condition": "self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "applyWith",
+                                "target": "self",
+                                "status": "Bleed",
+                                "condition": "Effect"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "<span title=\"Term: This passive remains in effect even while its user is Stunned. \" class=\"tooltip\">Persistent</span>.<br> While self has <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>, Gain 25% status chance.<br> While self has <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>, Ignore <span title=\"Term: Status effects that prevent a character from targeting another: Taunt, Protect, Provoke, and Terror.\" class=\"tooltip\">targeting effects</span> and <span title=\"Term: Apply the following effect to the attacker, where a number indicates the amount of damage dealt, if any.\" class=\"tooltip\">Counter</span> and <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>.<br> On attack (self has <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>), <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span> is applied with <span title=\"Term: A status effect that isn't considered to be of any type (Buff, Debuff, Heal, or Defense).\" class=\"tooltip\">Effect</span>.<br> "
+            },
+            {
+                "abilityName": "Lethal Technique",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Bleed",
+                        "strength": 25,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 40,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span> 25 to enemy for 2 turns.<br> "
+            },
+            {
+                "abilityName": "Bladed Finesse",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "Bleed"
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 40,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Utility: Increase the duration of the specified status effects on the target by the Extend's strength (if the Extend has no strength, the status effects are converted to last indefinitely).\" class=\"tooltip\">Extend</span> 1 (<span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span>) to enemy for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Assassinate",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 616,
+                        "status": "Bleed",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 25
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 80,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the target of this ability has the specified status, apply the following effect once for every X of the status it has, where X is the Exploit's strength (if the Exploit has no strength, only apply the effect once).\" class=\"tooltip\">Exploit</span> (<span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span>): <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 25.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Damage",
+            "Duelist",
+            "Bleed",
+            "Intensify"
+        ],
+        "characterColor": "darkgreen"
+    },
+    {
+        "characterIndex": 4,
+        "characterName": "Iron Man",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Repulsor Blast",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "self",
+                        "duration": 1,
+                        "condition": "Intensify"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack",
+                "abilityDesc": "Apply <span title=\"Utility: Increase the duration of the specified status effects on the target by the Extend's strength (if the Extend has no strength, the status effects are converted to last indefinitely).\" class=\"tooltip\">Extend</span> 1 (<span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>) to self for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Power Boost",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "Self",
+                        "strength": 30
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Intensify",
+                        "strength": 30,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Buff",
+                "abilityDesc": "Self loses 30 health.<br> Apply <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span> 30 to self for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Recharge",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Intensify",
+                        "strength": 10,
+                        "target": "self",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Extend",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 616,
+                        "condition": "Intensify"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Amplify",
+                        "strength": 10,
+                        "target": "self",
+                        "duration": 616,
+                        "condition": "Intensify"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility",
+                "abilityDesc": "Apply <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span> 10 to self for 1 turn.<br> Apply <span title=\"Utility: Increase the duration of the specified status effects on the target by the Extend's strength (if the Extend has no strength, the status effects are converted to last indefinitely).\" class=\"tooltip\">Extend</span> (<span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>), <span title=\"Utility: Increase the strength of the specified status effects on the target by the Amplify's strength.\" class=\"tooltip\">Amplify</span> (<span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>) 10 to self.<br> "
+            },
+            {
+                "abilityName": "Arc Reactor",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When losing a buff",
+                        "condition": "Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Intensify Effect",
+                                "strength": 1,
+                                "target": "self",
+                                "duration": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "When losing a buff (<span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>), Apply <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span> <span title=\"Term: A status effect that isn't considered to be of any type (Buff, Debuff, Heal, or Defense).\" class=\"tooltip\">Effect</span> with equal strength to self for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Unibeam",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 1,
+                        "status": "Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "strength": 1,
+                                "target": "self",
+                                "status": "Intensify"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 100,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once).\" class=\"tooltip\">Prowess</span> 1 (<span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span>): <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> equal to <span title=\"Buff: The target does additional damage on damaging attacks equal to the Intensify's strength.\" class=\"tooltip\">Intensify</span> strength.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Damage",
+            "Assassin",
+            "Extend",
+            "Intensify"
+        ],
+        "characterColor": "darkred"
+    },
+    {
+        "characterIndex": 18,
+        "characterName": "Spider-Man",
+        "characterVariant": "Peter Parker",
+        "characterHealth": 220,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Web Swing",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once).\" class=\"tooltip\">Prowess</span> (<span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>): <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 15.<br> "
+            },
+            {
+                "abilityName": "Distracting Quip",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Inescapable"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff",
+                "abilityDesc": "<span title=\"Term: This attack ignores Taunt, Protect, Terror, Provoke, Invisible, and Evade.\" class=\"tooltip\">Inescapable</span>.<br> Apply <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span> to enemy for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Spider Sense",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When targeted by enemy",
+                        "condition": "if ability is AoE",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Evade",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn end",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Evade",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "When targeted by enemy (if ability is <span title=\"Term: This ability is used on all characters on the targeted team, one at a time.\" class=\"tooltip\">AoE</span>), Apply <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span> to self.<br> On turn end, Apply <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span> to self.<br> "
+            },
+            {
+                "abilityName": "Web Barrage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 70,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span> to enemy for 2 turns.<br> "
+            },
+            {
+                "abilityName": "Great Responsibility",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn start",
+                        "condition": "if self has Evade",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Taunt",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When attacked",
+                        "condition": "if self has Taunt",
+                        "power":
+                        [
+                            {
+                                "type": "counter",
+                                "target": "enemy",
+                                "power":
+                                [
+                                    {
+                                        "type": "apply",
+                                        "chance": 616,
+                                        "status": "Daze",
+                                        "strength": 616,
+                                        "target": "enemy",
+                                        "duration": 1
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "On turn start (if self has <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>), Apply <span title=\"Defense: The target must be targeted by single target attacks, but when attacked, Taunt is removed.\" class=\"tooltip\">Taunt</span> to self.<br> When attacked (if self has <span title=\"Defense: The target must be targeted by single target attacks, but when attacked, Taunt is removed.\" class=\"tooltip\">Taunt</span>), <span title=\"Term: Apply the following effect to the attacker, where a number indicates the amount of damage dealt, if any.\" class=\"tooltip\">Counter</span>: Apply <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span> to enemy for 1 turn.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Tank",
+            "Vanguard",
+            "Daze",
+            "Evade",
+            "Taunt"
+        ],
+        "characterColor": "blue"
+    },
+    {
+        "characterIndex": 26,
+        "characterName": "MODOK",
+        "characterVariant": "Classic",
+        "characterHealth": 100,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Brain Blast",
+                "abilityPowers":
+                [
+                    {
+                        "type": "ignore",
+                        "target": "self",
+                        "status": "targeting effects"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "any static debuff",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "excluding Stun"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack",
+                "abilityDesc": "Ignore <span title=\"Term: Status effects that prevent a character from targeting another: Taunt, Protect, Provoke, and Terror.\" class=\"tooltip\">targeting effects</span>.<br> Apply any <span title=\"Term: Any status effect that has no strength is considered static.\" class=\"tooltip\">static</span> debuff (excluding <span title=\"Debuff: On the target's next turn, they cannot take any actions; their turn ends instantly and Stun is removed.\" class=\"tooltip\">Stun</span>) to enemy for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Mental Focus",
+                "abilityPowers":
+                [
+                    {
+                        "type": "empower",
+                        "status": "Brain Blast",
+                        "target": "self",
+                        "power":
+                        [
+                            {
+                                "type": "Chain",
+                                "target": "self",
+                                "strength": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility",
+                "abilityDesc": "<span title=\"Utility: The specified ability belonging to the target gains the following effect on its next use.\" class=\"tooltip\">Empower</span> \"Brain Blast\": <span title=\"Term: This ability repeats itself a number of times equal to the Chain's strength.\" class=\"tooltip\">Chain</span> 1.<br> "
+            },
+            {
+                "abilityName": "AIM Overlord",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Summon",
+                        "target": "self",
+                        "status": "AIM Rocket Trooper"
+                    },
+                    {
+                        "type": "Summon",
+                        "target": "self",
+                        "status": "AIM Crushbot"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility",
+                "abilityDesc": "Summon AIM Rocket Trooper and AIM Crushbot.<br> "
+            },
+            {
+                "abilityName": "Organic Computer",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Barrier",
+                        "power":
+                        [
+                            {
+                                "type": "boost",
+                                "power":
+                                [
+                                    {
+                                        "type": "Immunity",
+                                        "target": "self",
+                                        "status": "Debuffs"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "<span title=\"Term: This passive remains in effect even while its user is Stunned. \" class=\"tooltip\">Persistent</span>.<br> While self has <span title=\"Defense: While Barrier is active, it takes damage in place of the target, up to the Barrier's strength.\" class=\"tooltip\">Barrier</span>, Gain <span title=\"Term: Characters cannot gain status effects they're immune to.\" class=\"tooltip\">Immunity</span>: Debuffs.<br> "
+            },
+            {
+                "abilityName": "Doomsday Chair",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On fight start",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Barrier",
+                                "strength": 100,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "On fight start, Apply <span title=\"Defense: While Barrier is active, it takes damage in place of the target, up to the Barrier's strength.\" class=\"tooltip\">Barrier</span> 100 to self.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Support",
+            "Disruptor",
+            "Summoner",
+            "Barrier"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": -2,
+        "characterName": "AIM Rocket Trooper",
+        "characterVariant": "Summon",
+        "characterHealth": 50,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "RPG",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Chain",
+                        "target": "self",
+                        "strength": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "random static debuff",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 10,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: This ability repeats itself a number of times equal to the Chain's strength.\" class=\"tooltip\">Chain</span> 1.<br> 100% chance to apply random <span title=\"Term: Any status effect that has no strength is considered static.\" class=\"tooltip\">static</span> debuff to enemy for 1 turn.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Summon",
+            "Disruptor"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": -3,
+        "characterName": "AIM Crushbot",
+        "characterVariant": "Summon",
+        "characterHealth": 50,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Crush",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "static debuff excluding Stun"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 20,
+                "abilityType": "Attack",
+                "abilityDesc": "100% chance to apply <span title=\"Utility: Increase the duration of the specified status effects on the target by the Extend's strength (if the Extend has no strength, the status effects are converted to last indefinitely).\" class=\"tooltip\">Extend</span> 1 (<span title=\"Term: Any status effect that has no strength is considered static.\" class=\"tooltip\">static</span> debuff excluding <span title=\"Debuff: On the target's next turn, they cannot take any actions; their turn ends instantly and Stun is removed.\" class=\"tooltip\">Stun</span>) to enemy for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Metal Body",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Bleed"
+                    },
+                    {
+                        "type": "Resilience",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Wither"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "<span title=\"Term: This passive remains in effect even while its user is Stunned. \" class=\"tooltip\">Persistent</span>.<br> <span title=\"Term: Characters cannot gain status effects they're immune to.\" class=\"tooltip\">Immunity</span>: <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span>.<br> <span title=\"Term: The user takes less damage from the specified status effects equal to the Resilience's strength (if the Resilience has no strength, the damage is reduced to 0).\" class=\"tooltip\">Resilience</span>: Wither.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Summon",
+            "Controller"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": 29,
+        "characterName": "Dr. Strange",
+        "characterVariant": "Classic",
+        "characterHealth": 220,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Bolt of Balthakk",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Tenacity",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "strength": 0.5,
+                                "target": "self",
+                                "status": "Tenacity"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the user has the specified status, apply the following effect once for every X of the status it has, where X is the Prowess's strength (if the Prowess has no strength, only apply the effect once).\" class=\"tooltip\">Prowess</span> (<span title=\"Defense: The target receives less damage from damaging attacks equal to the Tenacity's strength.\" class=\"tooltip\">Tenacity</span>): <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> equal to half <span title=\"Defense: The target receives less damage from damaging attacks equal to the Tenacity's strength.\" class=\"tooltip\">Tenacity</span> strength.<br> "
+            },
+            {
+                "abilityName": "Eye of Agamotto",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Unbound"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Purify",
+                        "strength": 616,
+                        "target": "self or ally",
+                        "duration": 1,
+                        "condition": "Sunder"
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Utility",
+                "abilityDesc": "<span title=\"Term: After using an Unbound ability, the user's turn does not end; they may use another non-Unbound ability.\" class=\"tooltip\">Unbound</span>.<br> 100% chance to apply Purify (Sunder) to self or ally for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Seven Rings of Raggadorr",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Tenacity",
+                        "strength": 30,
+                        "target": "self or ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense",
+                "abilityDesc": "100% chance to apply <span title=\"Defense: The target receives less damage from damaging attacks equal to the Tenacity's strength.\" class=\"tooltip\">Tenacity</span> 30 to self or ally for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Shield of the Seraphim",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Channeled"
+                    },
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "AoE"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Tenacity",
+                        "strength": 30,
+                        "target": "self or ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense",
+                "abilityDesc": "<span title=\"Term: This ability activates at the start of the user's next turn, rather than when used.\" class=\"tooltip\">Channeled</span>.<br> <span title=\"Term: This ability is used on all characters on the targeted team, one at a time.\" class=\"tooltip\">AoE</span>.<br> 100% chance to apply <span title=\"Defense: The target receives less damage from damaging attacks equal to the Tenacity's strength.\" class=\"tooltip\">Tenacity</span> 30 to self or ally for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Sorcerer Supreme",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Unbound"
+                    },
+                    {
+                        "type": "cooldownReduction",
+                        "condition": "all",
+                        "target": "self",
+                        "strength": 1
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 0,
+                "abilityType": "Utility",
+                "abilityDesc": "<span title=\"Term: After using an Unbound ability, the user's turn does not end; they may use another non-Unbound ability.\" class=\"tooltip\">Unbound</span>.<br> Reduce the cooldown of all of self's abilities by 1.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Support",
+            "Warden",
+            "Tenacity"
+        ],
+        "characterColor": "lightblue"
+    },
+    {
+        "characterIndex": 31,
+        "characterName": "Hulk",
+        "characterVariant": "Classic",
+        "characterHealth": 250,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Pummel",
+                "abilityPowers":
+                [
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack",
+                "abilityDesc": "N/A.<br>"
+            },
+            {
+                "abilityName": "Hulk Smash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "Self",
+                        "strength": 40
+                    }
+                ],
+                "abilityCooldown": 2,
+                "abilityDamage": 55,
+                "abilityType": "Attack",
+                "abilityDesc": "Self loses 40 health.<br> "
+            },
+            {
+                "abilityName": "Furious Roar",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Taunt",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense",
+                "abilityDesc": "Apply <span title=\"Defense: The target must be targeted by single target attacks, but when attacked, Taunt is removed.\" class=\"tooltip\">Taunt</span> to self for 1 turn.<br> "
+            },
+            {
+                "abilityName": "Rage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Terror"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Wither"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "power":
+                        [
+                            {
+                                "type": "Defiance",
+                                "strength": 40,
+                                "power":
+                                [
+                                    {
+                                        "type": "Might",
+                                        "target": "self",
+                                        "strength": 5
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attacked",
+                        "power":
+                        [
+                            {
+                                "type": "Defiance",
+                                "strength": 40,
+                                "power":
+                                [
+                                    {
+                                        "type": "Grit",
+                                        "target": "self",
+                                        "strength": 5
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "<span title=\"Term: This passive remains in effect even while its user is Stunned. \" class=\"tooltip\">Persistent</span>.<br> <span title=\"Term: Characters cannot gain status effects they're immune to.\" class=\"tooltip\">Immunity</span>: Terror, Wither.<br> On attack, <span title=\"Term: Repeat the following effect once for every X health the user is missing, where X is the Defiance's strength.\" class=\"tooltip\">Defiance</span> 40: <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 5.<br> On attacked, <span title=\"Term: Repeat the following effect once for every X health the user is missing, where X is the Defiance's strength.\" class=\"tooltip\">Defiance</span> 40: <span title=\"Term: The user takes less damage from damaging attacks equal to the Grit's strength.\" class=\"tooltip\">Grit</span> 5.<br> "
+            },
+            {
+                "abilityName": "Strongest There Is",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Defiance",
+                        "strength": 200,
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 200
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 85,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: Repeat the following effect once for every X health the user is missing, where X is the Defiance's strength.\" class=\"tooltip\">Defiance</span> 200: <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 200.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Damage",
+            "Assassin",
+            "Survivor"
+        ],
+        "characterColor": "green"
+    },
+    {
+        "characterIndex": 33,
+        "characterName": "Deadpool",
+        "characterVariant": "Classic",
+        "characterHealth": 220,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Bang Bang",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Chain",
+                        "target": "self",
+                        "strength": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 15,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: This ability repeats itself a number of times equal to the Chain's strength.\" class=\"tooltip\">Chain</span> 1.<br> "
+            },
+            {
+                "abilityName": "Hack and Slash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "Self",
+                        "strength": 40
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Bleed",
+                        "strength": 15,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 15,
+                "abilityType": "Attack",
+                "abilityDesc": "Self loses 40 health.<br> 100% chance to apply <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span> 15 to enemy for 2 turns.<br> "
+            },
+            {
+                "abilityName": "World’s Best Healing Factor",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn start",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Mend",
+                                "strength": 20,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On damaged",
+                        "condition": "from Bleed",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Mend",
+                                "strength": 1,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On damaged",
+                        "condition": "from Wither",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Mend",
+                                "strength": 1,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "On turn start, Apply <span title=\"Heal: The target gains health equal to the Mend's strength.\" class=\"tooltip\">Mend</span> 20 to self.<br> On damaged (from <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span> or from Wither), Apply <span title=\"Heal: The target gains health equal to the Mend's strength.\" class=\"tooltip\">Mend</span> with equal strength to self.<br> "
+            },
+            {
+                "abilityName": "Merc for Money",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "condition": "enemy has Bleed",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "condition": "enemy is Summon",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On kill",
+                        "power":
+                        [
+                            {
+                                "type": "cooldownReduction",
+                                "condition": "all",
+                                "target": "self",
+                                "strength": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive",
+                "abilityDesc": "On attack (enemy has <span title=\"Debuff: When this debuff ticks down, the target takes damage equal to its strength.\" class=\"tooltip\">Bleed</span> or enemy is Summon), <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 15.<br> On kill, Reset the cooldown of all of self's abilities.<br> "
+            },
+            {
+                "abilityName": "Awesome Finisher",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Inescapable"
+                    },
+                    {
+                        "type": "Mercy",
+                        "strength": 50,
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 10
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 80,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: This attack ignores Taunt, Protect, Terror, Provoke, Invisible, and Evade.\" class=\"tooltip\">Inescapable</span>.<br> <span title=\"Term: Repeat the following effect once for every X health the target is missing, where X is the Mercy's strength.\" class=\"tooltip\">Mercy</span> 50: <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 10.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Damage",
+            "Duelist",
+            "Finisher",
+            "Bleed",
+            "Mend"
+        ],
+        "characterColor": "lightred"
+    },
+    {
+        "characterIndex": 34,
+        "characterName": "Red Skull",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Aimed Shot",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 1,
+                        "status": "static debuffs",
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 5
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack",
+                "abilityDesc": "<span title=\"Term: If the target of this ability has the specified status, apply the following effect once for every X of the status it has, where X is the Exploit's strength (if the Exploit has no strength, only apply the effect once).\" class=\"tooltip\">Exploit</span> 1 (<span title=\"Term: Any status effect that has no strength is considered static.\" class=\"tooltip\">static</span> debuffs): <span title=\"Term: The user deals more damage on damaging attacks equal to the Might's strength.\" class=\"tooltip\">Might</span> 5.<br> "
+            },
+            {
+                "abilityName": "Dust of Death",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff",
+                "abilityDesc": "100% chance to apply <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span>, <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span> to enemy for 2 turns.<br> "
+            },
+            {
+                "abilityName": "Master Tactician",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff",
+                "abilityDesc": "100% chance to apply <span title=\"Debuff: Does nothing.\" class=\"tooltip\">Burden</span>, <span title=\"Debuff: Does nothing.\" class=\"tooltip\">Burden</span>, <span title=\"Debuff: Does nothing.\" class=\"tooltip\">Burden</span> to enemy for 3 turns.<br> "
+            },
+            {
+                "abilityName": "Storm Assault",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Marked",
+                        "strength": 0,
+                        "target": "enemy",
+                        "duration": 2
+                    },
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 1,
+                        "status": "static debuffs",
+                        "power":
+                        [
+                            {
+                                "type": "applyWith",
+                                "target": "self",
+                                "status": "Marked",
+                                "condition": "+5 strength"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 2,
+                "abilityDamage": 0,
+                "abilityType": "Debuff",
+                "abilityDesc": "Apply <span title=\"Debuff: The target takes additional damage from damaging attacks equal to the Marked's strength.\" class=\"tooltip\">Marked</span> 0 to enemy for 2 turns.<br> <span title=\"Term: If the target of this ability has the specified status, apply the following effect once for every X of the status it has, where X is the Exploit's strength (if the Exploit has no strength, only apply the effect once).\" class=\"tooltip\">Exploit</span> 1 (<span title=\"Term: Any status effect that has no strength is considered static.\" class=\"tooltip\">static</span> debuffs): <span title=\"Debuff: The target takes additional damage from damaging attacks equal to the Marked's strength.\" class=\"tooltip\">Marked</span> is applied with +5 strength.<br> "
+            },
+            {
+                "abilityName": "Cosmic Cube Unleashed",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Channeled"
+                    },
+                    {
+                        "type": "ignore",
+                        "target": "self",
+                        "status": "Evade"
+                    },
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "AoE"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 0,
+                "abilityType": "Debuff",
+                "abilityDesc": "<span title=\"Term: This ability activates at the start of the user's next turn, rather than when used.\" class=\"tooltip\">Channeled</span>.<br> Ignore <span title=\"Defense: The next attack against the target does half damage (rounded up) and applies no status effects to it.\" class=\"tooltip\">Evade</span>.<br> <span title=\"Term: This ability is used on all characters on the targeted team, one at a time.\" class=\"tooltip\">AoE</span>.<br> Apply <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span>, <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span>, <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span>, <span title=\"Debuff: The target loses 25% status chance.\" class=\"tooltip\">Daze</span> to enemy for 1 turn.<br> "
+            }
+        ],
+        "characterTags":
+        [
+            "2.0",
+            "Support",
+            "Disruptor",
+            "Burden",
+            "Daze",
+            "Marked"
+        ],
+        "characterColor": "darkred"
+    }
+]

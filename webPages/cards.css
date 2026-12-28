@@ -1,0 +1,113 @@
+@import url("global.css");
+
+#contentPane
+{
+	display: grid;
+	grid-template-columns: repeat(6, 1fr); 
+	grid-template-rows: auto;
+	grid-auto-rows: auto;
+	row-gap: 2%;
+	column-gap: 1%;
+	flex: 1; 
+	align-content: start; /* Needed so filter button doesn't grow massive if no cards found */
+	text-align: center; /* Needed so error message displays in middle of screen */
+
+	width: 100%;
+	padding: 2.5%; 
+	background-color: var(--background);
+
+	overflow-y: auto;
+}
+
+#filter
+{
+	width: 100%;
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	background-color: var(--altBackground);
+	color: var(--altText);
+	padding: 1%;
+}
+
+#submitButton
+{
+	margin-top: 0.5%;
+}
+
+.card
+{
+	display: grid;
+	grid-template-rows: 3fr 0.5fr 1fr; /* Works way better than trying to make flex expand itself */
+	border-style: solid;
+	border-width: 0.05rem; 
+	border-radius: 0rem;
+	
+	width: 100%; /* Expands to take up 100% of parent, which is spot in parent grid */
+}
+
+.image
+{
+	background-color: var(--topBar); color: var(--white); /* Only for if image fails to load, so text looks nice */
+	display: flex;
+	flex: 0;
+	flex-direction: column;
+	
+	text-align: center;
+	justify-content: center;
+}
+
+img
+{
+	/* size limited relative to parent/container block */
+	width: 100%;
+	height: 100%;
+}
+
+.name
+{
+	background-color: white;
+	display: flex;
+	flex: 0; /* Doesn't need to grow as it's 2 lines maximum and doesn't need much space */
+	flex-direction: column;
+	padding-left: 2.5%;
+	padding-right: 2.5%;
+	
+	text-align: center;
+	justify-content: center;
+}
+
+.tagSection /* Tags displayed in a grid so it looks nicer */
+{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr); 
+	grid-template-rows: auto;
+	row-gap: 5%;
+	column-gap: 1%;
+
+	width: 100%;
+	background-color: white;
+	padding: 5%;
+	
+	text-align: center;
+	align-content: start;
+}
+
+.tag
+{
+	margin: 0;
+	padding: 5%;
+	font-size: 0.75rem;
+	
+	border-style: solid;
+	border-width: 0.1rem;
+	border-radius: 2rem;
+	
+	width: 100%;
+	height: 100%;
+}
+
+.tag:hover
+{
+	cursor: pointer;
+}

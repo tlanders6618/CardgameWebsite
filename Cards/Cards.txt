@@ -1,0 +1,6175 @@
+Gameplay Explanation
+-Two players independently select teams of 3 characters each by typing in their index numbers. An individual team may not have duplicate characters, but it’s okay if the same character is used by both teams.
+-A coin is flipped to decide which team goes first. The two teams alternate taking turns until the game is over. Characters on a team take turns in the order they were chosen, so whichever character a player picks first for their team will go first; the second pick will go second, and the third pick will go third. After all characters on a team have taken one turn, that team’s turn order loops back to the first character.
+-On every character’s turn, the player chooses an ability for it to use. This continues until all characters on one team have had their health reduced to 0 and died. The surviving team wins.
+Character Index: Name (Variant)
+Health: Current Health/Maximum Health
+Abilities:
+Character Appearance
+Ability 1 Name
+Ability 1 description
+Ability 1 Type
+Ability 2 Name
+Ability 2 description
+Ability 2 Type
+Ability 3 Name
+Ability 3 description
+Ability 3 Type
+Ability 4 Name
+Ability 4 description
+Ability 4 Type
+Ability 5 Name
+Ability 5 description
+Ability 5 Type
+Mechanics Clarification
+-If two characters have the same index number, they are considered the same character and only one may be selected. If a character has no index number, it cannot be selected. Summon index numbers are displayed solely for completeness; they cannot be selected.
+-Status effects have their duration decreased at the end of a character’s turn, unless otherwise specified. Status effects with no listed duration last indefinitely.
+-Summons are always added to the end of the turn order, and the maximum team size is 6.
+-Rounding is always done to the nearest multiple of 5, and damage cannot go below 0.
+2.x Table of Contents
+2.x Table of Contents
+2.0: The Original.
+2.1: The Sinister Six.
+2.2: Enter The X-Men.
+2.3: Vicious Villains.
+2.4: Meet The Fantastic Four.
+2.5: Thanos Arrives.
+2.6: The U-Foes.
+2.7: The Thunderbolts.
+2.8: The Defenders.
+2.9: Foes of Spider-Man.
+2.10: Marvellous Mutants.
+3.x Table of Contents
+3.x Table of Contents
+3.1: Most Wanted.
+3.2: Brotherhood of Evil Mutants.
+3.3: Hulks Smash.
+3.4: Avengers Assemble.
+3.5: Young Avengers.
+3.6: Mercs For Hire.
+3.7: Greatest Villains.
+3.8: Squadron Supreme.
+3.9: Guardians of the Galaxy.
+3.10: Deicide.
+3.x Table of Contents, Cont.
+3.x Table of Contents, Cont.
+3.11: Winter Guard.
+3.12: Animal Allies.
+3.13: Most Wanted 2.
+4.x Table of Contents
+4.x Table of Contents
+4.0: Boss Battles.
+4.1: Heroes For Hire.
+4.2: Force Works.
+4.3: Midnight Sons.
+4.4: The Annihilators.
+4.5: Elders of the Universe.
+4.6: Fantastic Foes.
+4.7: Into the Spider-Verse.
+2.0: The Original.
+1: Moon Knight (Modern)
+Health: 230/230
+Abilities:
+“Crescent Dart”
+Prowess (Evade): Elusive.
+Exploit (Stun): Elusive.
+35
+“Lunar Protector”
+100% chance to apply Evade to self for 1 turn. Apply Protect to ally for 1 turn.
+3 turn cooldown.
+Defense
+“Khonshu’s Guardian”
+On ally attacked (with Protect), Counter: 50 and reduce cooldown of “Fist of Khonshu” self ability by 1.
+Passive
+“Fist of Khonshu”
+Prowess (Evade): 100% chance to apply Stun to enemy for 1 turn.
+3 turn cooldown.
+70
+“Mooncopter Barrage”
+100% chance to apply Evade to self for 1 turn.
+4 turn cooldown.
+80
+2: Gamora (Classic)
+Health: 230/230
+Abilities:
+“Pommel Smash”
+100% chance to apply Intensify 5 to self for 2 turns.
+40
+“Deadliest Woman in the Galaxy”
+Persistent.
+While self has Intensify, gain +25% status chance and ignore targeting effects, Counter, Evade.
+On attack (self has Intensify), applied Bleed is Effect.
+Passive
+“Lethal Technique”
+100% chance to apply Bleed 25 to enemy for 2 turns.
+3 turn cooldown.
+40
+“Bladed Finesse”
+100% chance to apply Extend 1 (Bleed) to enemy for 1 effect.
+3 turn cooldown.
+40
+“Assassinate”
+Exploit (Bleed): Might: 25.
+5 turn cooldown.
+80
+<Punisher (Classic)
+HP: 230/230
+Abilities:
+Molotov Cocktail
+50% chance to apply Burn: 10 for 2 turns and Disrupt for 1 turn (separate)
+3 turn cooldown
+75
+Punished
+50% chance to apply Bleed: 10 for 2 turns and Neutralise for 1 turn (separate)
+3 turn cooldown
+75
+Suppressing Fire
+AoE
+3 turn cooldown
+55
+Weapons Expert
+100% chance to gain Intensify: 15 and a Focus Effect for 2 turns (separate)
+Buff
+Retribution
+50% chance to apply Wound for 1 turn
+5 turn cooldown
+120>
+4: Iron Man (Classic)
+Health: 230/230
+Abilities:
+“Repulsor Blast”
+Apply Extend 1 (Intensify) to self for 1 effect.
+30
+“Power Boost”
+Self loses 30 health.
+Apply Intensify 30 to self for 1 turn.
+Buff
+“Recharge”
+Apply Intensify 10 to self for 1 turn.
+Apply Extend (Intensify) to self for all effects.
+Apply Amplify 10 (Intensify) to self for all effects.
+Utility
+“Arc Reactor”
+When losing a buff (Intensify), apply Intensify Effect to self for 1 turn with equal strength.
+Passive
+“Unibeam”
+Prowess 1 (Intensify): Might: equal to self Intensify strength.
+5 turn cooldown.
+100
+<War Machine (Classic)
+HP: 230/230
+Abilities:
+Plasma Cutter
+N/A
+45
+Gatling Guns
+AoE
+30
+Heat Signature Detection
+Inescapable
+On War Machine’s first turn, apply a Target: 5 Effect to a chosen enemy and remove their Invisible. While active, they are immune to Invisible. This is removed if War Machine dies
+Passive
+Flamethrower
+100% chance to apply Burn: 25 for 1 turn
+3 turn cooldown
+80
+Army of One
+Quick
+100% chance to Nullify all buffs on the target (together)
+4 turn cooldown
+120
+Captain America (Steve Rogers)
+HP: 220/220
+Abilities:
+Shield Throw
+Ricochet
+40
+Shield Bash
+100% chance to apply Stun
+3 turn cooldown
+90
+Vibranium Shield
+At the start of the fight and on turn, apply Shield: 20 to self
+Passive
+Star Spangled Avenger
+Gain Taunt and Resistance: 20 for 1 turn
+3 turn cooldown
+Defence
+Sentinel of Liberty
+Channelled
+Apply Confidence: 30 to self and all allies
+4 turn cooldown
+Heal
+Falcon (Classic)
+HP: 230/230
+Abilities:
+Divebomb
+100% chance to apply Weakness: 15 for 1 turn
+35
+Redwing
+At the start of the fight, apply a Redwing Effect to self or a chosen ally. The first time they would take 120 or more damage from an attack, they instead take half damage (rounded up) and gain no debuffs
+Passive
+Loyal Ally
+When a Redwing Effect is consumed, apply Mend with strength equal to half the damage prevented
+Passive
+Eagle Eyed
+100% chance to apply Target: 20 and Neutralise for 1 turn (together)
+3 turn cooldown
+Debuff
+Bird Swarm
+AoE
+50% chance to apply Daze for 1 turn (separate)
+4 turn cooldown
+60
+Winter Soldier (Classic)
+HP: 230/230
+Abilities:
+Precise Shot
+N/A
+45
+Grenade Lob
+100% chance to apply Countdown: 60 for 2 turns. The Countdown damage Ricochets
+Debuff
+Expert Marksman
+Extend 2 random Countdowns on the target by 1 turn.
+100% chance to apply Countdown: 40 for 2 turns
+2 turn cooldown
+40
+Detonator
+Inescapable.
+Activates all Countdown debuffs on a chosen enemy, and deal +60 Elusive damage for each
+2 turn cooldown
+Other
+Sharpshooter
+All attacks ignore Defence
+Passive
+Star-Lord (Modern)
+HP: 220/220
+Abilities:
+Jet Slam
+N/A
+45
+Pump It Up
+Apply Recovery: 10 to self and all allies for 2 turns
+Heal
+Dance Break
+Every second turn, apply Confidence: 15 to self and all allies
+Passive
+Element Gun (Clarice): Fire or Ice
+Choose one effect:
+100% chance to apply Burn: 10 for 2 turns
+100% chance to apply Stun
+3 turn cooldown
+90
+Element Gun (Terry): Earth or Air
+Choose one effect:
+100% chance to apply Wound for 1 turn
+100% chance to apply Disrupt for 1 turn
+3 turn cooldown
+90
+Nick Fury (Classic)
+HP: 220/220
+Abilities:
+SMG
+AoE
+30
+Tactical Advantage
+100% chance to apply Speed to self or a chosen ally for 2 turns
+Buff
+Hidden Weapons Cache
+100% chance to apply Intensify: 15 to self or a chosen ally for 1 turn
+Buff
+Life Model Decoy
+Once per fight, upon dropping below 95 HP, summon a Nick Fury LMD
+Passive
+Airstrike
+Channelled
+AoE
+This attack cannot miss
+5 turn cooldown
+80
+Nick Fury LMD (Summon)
+HP: 40/40
+Abilities:
+Concealed Pistol
+N/A
+35
+Hidden Weapons Cache
+100% chance to apply Intensify: 15 to self or a chosen ally for 1 turn
+Buff
+Metal Body
+Nick Fury LMD is immune to Bleed, Poison, and Copy. Nick Fury LMD loses no health from Wither
+Passive
+Body Double
+On summon, gain a Protect Effect, targeting Nick Fury (Classic)
+Passive
+Nick Fury (Modern)
+HP: 230/230
+Abilities:
+Body Slam
+Ignores Disarm
+45
+Combat Knife
+50% chance to apply Bleed: 20 for 1 turn
+35
+Cloaking Tech
+100% chance to gain Invisible and Speed for 1 turn (together)
+3 turn cooldown
+Buff
+Kill Mode
+Single-use
+Unbound
+While active, gain +50% status chance and deal +15 damage, but lose 15 health on self and non-summoned allies’ turns, even if Stunned.
+Can be deactivated on turn (does not end turn)
+Other
+Double Tap
+Multihit
+In Kill Mode, this attack cannot miss
+2 turn cooldown
+40+40
+Drax (Classic)
+HP: 240/240
+Abilities:
+Cosmic Blast
+Does +5 damage for each Obsession on the target
+45
+Finishing Blow
+Remove all Obsessions on the target and do +35 damage for each
+35
+Single Purpose
+At the start of each fight, place an Obsession Effect on a chosen enemy. Every time Drax attacks an enemy with Obsession, he adds another Obsession to them (max 3)
+Passive
+One Track Mind
+Drax’s attacks ignore targeting effects. Drax is immune to buffs and Persuaded
+Passive
+Undying Rage
+When Drax would die before the end of his turn, he instead dies at the end of his turn
+Passive
+Drax (Modern)
+HP: 240/240
+Abilities:
+Headbutt
+N/A
+40
+Twin Blades
+Drax’s next attack that would activate The Destroyer activates it twice (does not stack)
+Other
+Knife Slash
+100% chance to apply Bleed: 35 for 2 turns
+3 turn cooldown
+35
+Slice and Dice
+AoE
+3 turn cooldown
+55
+The Destroyer
+When attacking an enemy with at least 75% HP (rounded up), do +15 damage and increase the strength of applied debuffs by 15
+Passive
+X-23 (Classic)
+HP: 220/220
+Abilities:
+Precision Slash
+100% chance to gain Precision for 2 turns
+35
+Bleed Them Out
+100% chance to apply Bleed: 35 for 2 turns
+3 turn cooldown
+35
+Finish Them Off
+When attacking an enemy with less than 90 HP, gain 50% increased crit chance on all attacks
+Passive
+Mutant Weapon
+On crit, 50% chance to gain Regen: 15 for 1 turn
+Passive
+Triple Slash
+Multihit
+If the target dies before the final hit, continue the attack on a random enemy
+4 turn cooldown
+30+30+30
+Wolverine (Classic)
+HP: 240/240
+Abilities:
+X-Slash
+50% chance to apply Bleed: 15 for 1 turn
+45
+Primal Punch
+50% chance to Purify a random debuff on self
+45
+Savage Healing
+After being attacked, gain Regen: 15 for 1 turn
+Passive
+Berserker Frenzy
+After taking 180 total damage, enter Berserker Frenzy for the rest of the fight. Gain an Intensify: 15 Effect and a Focus Effect, immunity to Persuaded and Control, and take -15 damage from all sources, but all attacks become Random Target
+Passive
+Best There Is
+When entering Berserker Frenzy, remove all status effects from self, except Regen
+Passive
+Venom (Eddie Brock)
+HP: 240/240
+Abilities:
+Tendril Whip
+N/A
+40
+Maul
+100% chance to apply Bleed: 25 for 2 turns
+2 turn cooldown
+40
+Klyntar Disposition
+Venom’s attacks ignore Evade. Venom takes +5 damage for each Burn on him.
+Passive
+Lethal Protector
+At the start of the fight, select an ally to watch over. They gain a Resistance: 10 Effect, and when attacked, Venom counterattacks the attacker for 40 damage. The Resistance is removed if Venom dies
+Passive
+We Are Venom
+100% chance to apply Terror for 1 turn
+4 turn cooldown
+110
+Venom (Mac Gargan)
+HP: 240/240
+Abilities:
+Deadly Maw
+50% chance to apply Bleed: 20 for 1 turn
+35
+Play With Your Food
+100% chance to apply Snare for 1 turn
+2 turn cooldown
+70
+Symbiote Surge
+Venom’s attacks ignore Evade. Venom takes +5 damage for each Burn on him.
+On kill, gain Focus for 1 turn
+Passive
+Come to Me
+Does +20 damage if the target is Stunned
+3 turn cooldown
+90
+Devour
+On kill, Venom gains Regen: 45 for 2 turns and reduces Devour’s cooldown by 2 turns
+4 turn cooldown
+90>
+18: Spider-Man (Peter Parker)
+Health: 220/220
+Abilities:
+“Web Swing”
+Prowess (Evade): Might: 15.
+30
+“Distracting Quip”
+Inescapable.
+Apply Daze to enemy for 1 turn.
+Debuff
+“Spider Sense”
+When targeted by enemy (if ability is AoE), apply Evade to self. On turn end, apply Evade to self.
+Passive
+“Web Barrage”
+100% chance to apply Daze to enemy for 2 turns.
+3 turn cooldown.
+70
+“Great Responsibility”
+On turn start (if self has Evade), apply Taunt to self. When attacked (if self has Taunt), Counter: apply Daze to enemy for 1 turn.
+Passive
+<Spider-Man (Miles Morales)
+HP: 220/220
+Abilities:
+Venom Blast
+100% chance to apply Shock: 5 for 3 turns
+35
+Spider Camouflage
+Unbound
+100% chance to gain Invisible and Evasion for 2 turns (together)
+3 turn cooldown
+Buff
+Sneak Attack
+If Invisible, do +20 damage
+3 turn cooldown
+90
+Anything a Spider Can
+If the target is Shocked, apply Undermine for 1 turn
+3 turn cooldown
+90
+Ultimate Spider-Man
+If Invisible, do +20 damage.
+If the target is Shocked, do +20 damage
+5 turn cooldown
+110
+Spider-Man (Superior)
+HP: 230/230
+Abilities:
+Talon Slash
+100% chance to apply a Tracer Effect and Bleed: 5 for 2 turns (separate)
+35
+Web Assault
+Tracer: do +15 damage
+2 turn cooldown
+75
+Spider-Bot Swarm
+AoE
+100% chance to apply Countdown: 55 for 1 turn (separate).
+Tracer: instead apply Countdown: 65
+3 turn cooldown
+Debuff
+Superior Spider
+Unbound
+Summon a Spiderling
+Other
+Great Power
+Spider-Man’s attacks against enemies with Tracer Effects are Inescapable and gain Tracer bonuses
+Passive
+Spiderling (Summon)
+HP: 60/60
+Abilities:
+Deploy Spider-Tracers
+100% chance to apply a Tracer Effect and Debilitate: 5 for 2 turns (separate)
+30
+Anti-Symbiote Duty
+100% chance to apply 2 Burn: 5 debuffs for 2 turns (separate)
+20
+Pilot Arachnaught
+Single-use
+Channelled
+Transform (Greater) into an Arachnaught
+Other
+Arachnaught (Summon)
+HP: 80/80
+Abilities:
+Railgun
+100% chance to apply a Tracer Effect and Bleed: 5 for 2 turns (separate)
+30
+Mortar Fire
+100% chance to apply Provoke and Weakness: 5 for 1 turn, or 2 turns if the target was Summoned (together)
+30
+Personal Defences
+Arachnaught is immune to Copy, Bleed, and Poison, and loses no health from Wither
+Passive
+Ejector Seat
+Single-use
+Channelled
+Transform (Greater) into a Spiderling
+Other
+Storm (Modern)
+HP: 220/220
+Abilities:
+Lightning Strike
+100% chance to apply Shock: 35 for 1 turn
+Debuff
+Flash Freeze
+100% chance to apply Stun
+2 turn cooldown
+Debuff
+Hail Barrage
+Ignores Counter
+100% chance to apply  Bleed: 55 for 2 turns
+3 turn cooldown
+Debuff
+Acid Rain
+Ignores Evade
+AoE
+100% chance to apply Poison: 30 for 2 turns (separate)
+3 turn cooldown
+Debuff
+Tornado
+Sealed: 1
+Single-use
+Channelled
+AoE
+Elusive
+90
+Ms. Marvel (Kamala Khan)
+HP: 240/240
+Abilities:
+Morpho Punch
+N/A
+45
+Embiggened Bash
+With Evasion, Drain: Half. With Mighty Blows, 100% chance to Nullify
+2 turn cooldown
+80
+Grow
+100% chance to gain Mighty Blows and Focus for 2 turns (together)
+3 turn cooldown
+Buff
+Shrink
+100% chance to gain Evasion and Focus for 2 turns (together)
+3 turn cooldown
+Buff
+Marvellous Finish
+With Evasion, 100% chance to apply Stun. With Mighty Blows, 100% chance to apply Wound for 1 turn
+4 turn cooldown
+120
+Captain Marvel (Carol Danvers)
+HP: 230/230
+Abilities:
+Mighty Punch
+N/A
+45
+Photonic Blast
+100% chance to apply Shatter
+2 turn cooldown
+80
+Energy Absorption
+Captain Marvel can gain Energy (E). On turn, gain 1 E. On attack, gain 1 E. Taking over 80 damage from an attack grants 1 E.
+Passive
+Energy Manipulation
+Captain Marvel is immune to Poison and takes no damage from Burn or Shock
+Passive
+Enter Binary
+Upon reaching 5 E, Transform into Binary and remove all E from self, even if Stunned
+Passive
+Binary (Carol Danvers)
+HP: 230/230
+Abilities:
+Megaton Punch
+N/A
+60
+Photonic Wave
+AoE
+40
+Pure Energy
+Binary is immune to status effects. If she has any on her when Transforming, she removes them.
+On Transformation into Binary, gain 5 Energy (E)
+Passive
+Energy Overload
+At the start of any character’s turn, lose 1 E and deal 10 Elusive damage to the enemy team
+Passive
+Venom (Flash Thompson)
+HP: 230/230
+Abilities:
+Covering Fire
+Gain 5 C
+50% chance to Nullify
+40
+Symbiotic Assault
+Lose 5 C
+40
+In Check
+At the start of the fight, gain 10 Control Points (C). Max 10. Lose 3 C when attacked. Gain +50% status chance while above 5 C. Venom ignores Evade
+Passive
+Losing Control
+While below 6 C, attacks deal +10 damage to the target and self and gain a 100% chance to apply Bleed: 15 for 1 turn. Venom takes +5 damage for each Burn on him
+Passive
+Shock and Awe
+Above 5 C: 100% chance to apply Undermine for 1 turn
+2 turn cooldown
+80>
+26: MODOK (Classic)
+Health: 100/100
+Abilities:
+“Brain Blast”
+Ignore targeting effects.
+Apply any static debuff (excluding Stun) to enemy for 1 turn.
+35
+“Mental Focus”
+Empower “Brain Blast”: Chain: 1.
+Utility
+“AIM Overlord”
+Summon: AIM Rocket Trooper, AIM Crushbot.
+Utility
+“Organic Computer”
+Persistent.
+While self has Barrier, gain Immunity: Debuffs.
+Passive
+“Doomsday Chair”
+On fight start, apply Barrier 100 to self.
+Passive
+-2: AIM Rocket Trooper (Summon)
+Health: 50/50
+Abilities:
+“RPG”
+Chain: 1.
+100% chance to apply random static debuff to enemy for 1 turn.
+10
+-3: AIM Crushbot (Summon)
+Health: 50/50
+Abilities:
+“Crush”
+100% chance to apply Extend 1 (static debuff excluding Stun) to enemy for 1 effect.
+20
+“Metal Body”
+Persistent.
+Immunity: Bleed.
+Resilience: Wither.
+Passive
+<Ultron (Classic)
+HP: 240/240
+Abilities:
+Encephalo Ray
+100% chance to Steal 1 random buff
+40
+Disintegration Beam
+100% chance to Extend all buffs on self by 1 turn (together), excluding Immortality
+40
+Adamantium Shell
+Ultron is immune to Bleed, Poison, Copy, Snare, Steal, and Control. Ultron loses no health from Wither
+Passive
+Summon Drones
+Summon an Ultron Drone and gain Safeguard for 1 turn
+Other
+Annihilate
+Ignores Defence.
+Deals +20 damage for unique buff on self. On kill, Extend all buffs on self by 1 turn
+3 turn cooldown
+70
+Ultron Drone (Summon)
+HP: 100/100
+Abilities:
+Laser Beam
+100% chance to Copy 1 random buff. If the target has no buffs, randomly gain one of the following buffs for 2 turns: Bulwark, Focus, or Placebo
+30
+Core Meltdown
+Ignores Disarm.
+Remove all buffs on Ultron Drone and do +10 damage for each.
+Ultron Drone dies
+60
+Metal Husk
+Ultron Drone is immune to Bleed, Poison, Control, Persuaded, and Copy. Ultron Drone loses no health from Wither
+Passive
+We Are Ultron
+Whenever Ultron Drone gains a buff, its summoner also gains a copy of it
+Passive
+Dr. Doom (Classic)
+HP: 240/240
+Abilities:
+Magical Blast
+Ignores Invisible
+45
+Personal Force Field
+Gain Barrier: 80 for 2 turns and Seal Magical Blast for 2 turns
+4 turn cooldown
+Defence
+Titanium Battlesuit
+Dr. Doom is immune to Burn, Shock, Freeze, Persuaded, and Control. When attacked for the first time, apply Shock: 20 for 1 turn (resets on turn)
+Passive
+Master Summoner
+Multiuse: 1
+Summon a Doombot or a Lesser Demon
+4 turn cooldown
+Other
+Time Platform
+Channelled
+Restore self or a chosen ally to full health
+5 turn cooldown
+Heal
+Doombot (Summon)
+HP: 50/50
+Abilities:
+Electric Blast
+Ignores Invisible
+35
+Self Destruct
+Ignores Disarm.
+Doombot dies
+60
+Metal Body
+Doombot is immune to Bleed, Poison, Persuaded, Control, and Copy. Doombot loses no health from Wither
+Passive
+Robotic Connection
+When Dr. Doom dies, Doombot also dies
+Passive
+Lesser Demon (Summon)
+HP: 60/60
+Abilities:
+Unnerving Strike
+100% chance to apply Provoke for 1 turn
+25
+Rend
+N/A
+35
+Unsettling Presence
+Flat 50% chance to apply Provoke to a random enemy for 1 turn upon being Summoned
+Passive
+Demonic Constitution
+Lesser Demon is immune to Persuaded.
+When attacked by a Provoked enemy, take -10 damage from their attack
+Passive>
+29: Dr. Strange (Classic)
+Health: 220/220
+Abilities:
+“Bolt of Balthakk”
+Prowess (Tenacity): Might: equal to half self Tenacity strength.
+35
+“Eye of Agamotto”
+Unbound.
+100% chance to apply Purify (Sunder) to self or ally for 1 effect.
+3 turn cooldown.
+Utility
+“Seven Rings of Raggadorr”
+100% chance to apply Tenacity 30 to self or ally for 1 turn.
+3 turn cooldown.
+Defense
+“Shield of the Seraphim”
+Channeled.
+AoE.
+100% chance to apply Tenacity 30 to self or ally for 1 turn.
+3 turn cooldown.
+Defense
+“Sorcerer Supreme”
+Unbound.
+Reduce cooldown of all self ability by 1.
+4 turn cooldown.
+Utility
+<Amadeus Cho (Brawn)
+HP: 240/240
+Abilities:
+Calculated Smash
+Quick
+50% chance to Nullify
+40
+Totally Awesome
+Amadeus is immune to Poison and Control
+Passive
+Mastermind Excello
+Amadeus’s Nullifies can remove Heal and Defence status effects as well as buffs.
+When Nullifying a status effect, gain a copy of it (excluding Protect and Taunt)
+Passive
+Brains
+Unbound
+Elusive
+Nullify 1 chosen status effect on the target
+3 turn cooldown
+Other
+Brawn
+Do +40 damage if the target has no buffs or Heal or Defence effects
+3 turn cooldown
+80>
+31: Hulk (Classic)
+Health: 250/250
+Abilities:
+“Pummel”
+N/A.
+35
+“Hulk Smash”
+Self loses 40 health.
+2 turn cooldown.
+55
+“Furious Roar”
+Apply Taunt to self for 1 turn.
+3 turn cooldown.
+Defense
+“Rage”
+Persistent.
+Immunity: Terror, Wither.
+On attack, Defiance 40: Might: 5.
+On attacked, Defiance 40: Grit: 5.
+Passive
+“Strongest There Is”
+Defiance 200: Might: 200.
+5 turn cooldown.
+85
+<Black Bolt (Classic)
+HP: 240/240
+Abilities:
+Kingly Blow
+N/A
+50
+Electron Channeling
+Every second turn, gain an Electron (E). When using an ability, lose all E and do +20 damage for each
+Passive
+Electron Blast
+Ignores Disarm.
+Do +20 damage for each E
+3 turn cooldown
+80
+Quasi-Sonic Whisper
+Ignores Disarm.
+100% chance to apply Shatter. +50% status chance and +1 duration for each E
+3 turn cooldown
+100
+The Silent King
+Black Bolt is immune to Control
+Passive>
+33: Deadpool (Classic)
+Health: 220/220
+Abilities:
+“Bang Bang”
+Chain: 1.
+15
+“Hack and Slash”
+Self loses 40 health.
+100% chance to apply Bleed 15 to enemy for 2 turns.
+15
+“World’s Best Healing Factor”
+On turn start, apply Mend 20 to self.
+On damaged (from Bleed or from Wither), apply Mend to self with equal strength.
+Passive
+“Merc for Money”
+On attack (enemy has Bleed or enemy is Summon), Might: 15. On kill, reset cooldown of all self ability.
+Passive
+“Awesome Finisher”
+Inescapable.
+Mercy 50: Might: 10.
+4 turn cooldown.
+80
+34: Red Skull (Classic)
+Health: 230/230
+Abilities:
+“Aimed Shot”
+Exploit 1 (static debuffs): Might: 5.
+30
+“Dust of Death”
+100% chance to apply Daze, Daze to enemy for 2 turns.
+Debuff
+“Master Tactician”
+100% chance to apply Burden, Burden, Burden to enemy for 3 turns.
+Debuff
+“Storm Assault”
+Apply Marked 0 to enemy for 2 turns.
+Exploit 1 (static debuffs): Applied Marked has +5 strength.
+2 turn cooldown.
+Debuff
+“Cosmic Cube Unleashed”
+Channeled.
+Ignore Evade.
+AoE.
+Apply Daze, Daze, Daze, Daze to enemy for 1 turn.
+5 turn cooldown.
+Debuff
+<Juggernaut (Classic)
+HP: 240/240
+Abilities:
+Staggering Blow
+If at 5 M, do +20 damage
+45
+Rampage
+100% chance to gain Taunt
+3 turn cooldown
+80
+Cyttorak’s Blessing
+While above 100 health, Juggernaut is immune to Control and takes -15 damage from all sources
+Passive
+Avatar of Cyttorak
+Juggernaut is immune to Stun and Copy. While below 5 Momentum (M), gain 1 M on turn, and all attacks grant 1 M. While at 5 M, gain immunity to debuffs
+Passive
+Unstoppable Charge
+If at 5 M, ignore Protect and Taunt, remove all M, and do +50 damage
+5 turn cooldown
+100>
+2.1: The Sinister Six.
+Vulture (Classic)
+HP: 220/220
+Abilities:
+Wing Swipe
+N/A
+40
+Fight and Flight
+100% chance to randomly apply Afflicted, Neutralise, or Undermine for 1 turn
+3 turn cooldown
+80
+Circling Prey
+When attacking an enemy below 120 health, 50% chance to apply Wound for 1 turn
+Passive
+Aerial Attack
+Choose a status effect to have a 100% chance to apply for 1 turn:
+Afflicted
+Neutralise
+Undermine
+3 turn cooldown
+80
+One Fell Swoop
++50% status chance
+3 turn cooldown
+80
+Mysterio (Classic)
+HP: 220/220
+Abilities:
+Disappearing Act
+100% chance to gain Invisible for 1 turn
+40
+Pyrotechnics
+100% chance to apply Burn: 40 for 2 turns
+2 turn cooldown
+Debuff
+Hallucinogenic Gas
+Control
+The target enemy performs an Assist on a chosen enemy. The attack does +40 damage and has +50% status chance
+3 turn cooldown
+Other
+Master of Illusions
+Channelled
+Summon 3 Holographic Decoys
+4 turn cooldown
+Other
+Light Spectacle
+Channelled
+AoE
+100% chance to apply Blind for 1 turn (separate)
+5 turn cooldown
+70
+Holographic Decoy (Summon)
+HP: 5/5
+Abilities:
+Temporary Distraction
+On Summon, gain Taunt
+Passive
+Merely an Illusion
+Holographic Decoy is Stunned and immune to status effects (excluding those applied to self)
+Passive
+Doctor Octopus (Classic)
+HP: 240/240
+Abilities:
+Tentacle Punch
+N/A
+45
+Sinister Plan
+100% chance for self and a chosen ally to gain Focus for 2 turns (separate)
+2 turn cooldown
+Buff
+Superior Intellect
+Extend a chosen buff on self or a chosen ally by 1 turn
+2 turn cooldown
+Other
+Armed and Dangerous
+100% chance to apply Disarm for 1 turn
+3 turn cooldown
+90
+Four Armed Fury
+Multihit
+50% chance to apply a Placebo debuff for 2 turns
+4 turn cooldown
+25+25+25+25
+Electro (Max Dillon)
+HP: 230/230
+Abilities:
+Ball Lightning
+100% chance to apply Shock: 40 for 1 turn
+Debuff
+Shocking Touch
+Multiuse: 2
+Remove a random Intensify Effect on self and apply a Shock debuff with +10 strength and equal duration
+Debuff
+Supercharge
+When gaining Shock, instantly convert it into an Intensify Effect with equal strength and duration
+Passive
+Electrical Surge
+Multiuse: 2
+Gain Shock: 20 for 2 turns and a Target: 5 Effect for 1 turn
+Other
+Electric Discharge
+AoE
+Do +5 damage for each Intensify on self and remove them all
+35
+Sandman (Classic)
+HP: 230/230
+Abilities:
+Sand Blast
+AoE
+30
+Sand Wave
+AoE
+3 turn cooldown
+50
+Shifting Sands
+Sandman is immune to Bleed and Shock. If Sandman has 2 Burns, remove them and gain a Stun Effect for 1 turn
+Passive
+Quicksand
+Sandman is immune to Disarm and Snare.
+Sandman cannot be counterattacked
+Passive
+Sandstorm
+Single-use
+Elusive
+Clear all status effects from self and gain Safeguard for 1 turn. Apply Blind to all other characters for 1 turn. On the next 4 friendly turns, all other characters take 20 Elusive damage
+Other
+Rhino (Classic)
+HP: 240/240
+Abilities:
+Ram
+50% chance to apply Provoke for 1 turn
+35
+Rhino Hide
+At the start of the fight, gain a Resistance: 15 Effect.
+Rhino takes -15 damage from Bleed
+Passive
+Rhino Might
+Rhino is immune to Suppression, Terror, and Vulnerable.
+Rhino’s max health cannot be decreased
+Passive
+Rhino Charge
+100% chance to gain Taunt for 1 turn
+4 turn cooldown
+100
+Stampede
+Channelled
+AoE
+100% chance to apply Provoke for 1 turn (separate)
+4 turn cooldown
+60
+2.2: Enter The X-Men.
+Cyclops (Classic)
+HP: 230/230
+Abilities:
+Attack Combo
+50% chance to gain Intensify: 10 for 1 turn
+45
+Optic Adjustment
+Unbound
+Change visor modes
+Other
+Visor Versatility
+Cyclops can switch his visor between Focused and Wide modes, affecting his abilities. Focused is the default mode. In Wide mode, gain AoE but do -50 damage. Cyclops takes no damage from Havok’s or his own abilities, even if Stunned
+Passive
+Banked Shot
+3 turn cooldown
+110
+Mega Optic Blast
+100% chance to apply Shatter for 1 turn (separate)
+3 turn cooldown
+100
+Rogue (Classic)
+HP: 230/230
+Abilities:
+Skin to Skin
+Unbound
+If the target is not immune to Copy, Copy all buffs on them, apply Weakness: 30 for 1 turn, and Extend all buffs on self by 1 turn
+3 turn cooldown
+Other
+Power Absorption
+Unbound
+If the target is not immune to Copy, choose one of the target’s non-Other abilities to replace this ability with
+Other
+Gloves Off
+Drain: Half
+3 turn cooldown
+90
+Belle Ringer
+Do +10 damage for each buff on Rogue
+3 turn cooldown
+90
+Marvellous Physique
+Rogue is immune to Nullify and Poison
+Passive
+Iceman (Classic)
+HP: 230/230
+Abilities:
+Snowball
+50% chance to apply Snare for 1 turn
+40
+Chill Out
+100% chance to apply Stun
+2 turn cooldown
+70
+Deep Freeze
+When Iceman would successfully apply Stun, he instead applies a Freeze Effect for 1 turn. When Iceman would fail to apply Freeze, he instead applies Stun. Freeze Stuns the target and applies Weakness: 40 for 1 turn upon expiry
+Passive
+Ice Armour
+Iceman is immune to Bleed and Freeze. Iceman takes +10 damage from Burn
+Passive
+Whiteout
+AoE
+Channelled
+50% chance to apply Stun (separate)
+5 turn cooldown
+70
+Iceman (Modern)
+HP: 230/230
+Abilities:
+Cold Shoulder Bash
+If Iceman has Ice Shield on him, remove it and do +45 damage
+45
+Ice Shield
+Apply Guard: 30 to self or a chosen ally for 2 attacks
+Defence
+Organic Ice
+Iceman is immune to Bleed, Freeze, Shock, and Poison. Iceman takes +15 damage from Burn but takes no damage from Wither
+Passive
+Ice Wall
+Apply Shield: 60 to self and all allies
+3 turn cooldown
+Defence
+Ice Golem
+Summon an Ice Golem
+4 turn cooldown
+Other
+Ice Golem (Summon)
+HP: 70/70
+Abilities:
+Frozen Punch
+N/A
+35
+Snow Cone
+Apply Resistance: 25 to a chosen ally for 1 turn
+Defence
+Icy Guardian
+On Summon and on every second turn, Protect a chosen ally for 1 turn
+Passive
+Living Ice
+Ice Golem is immune to Bleed, Poison, Freeze, and Shock. Ice Golem takes +15 damage from Burn but takes no damage from Wither
+Passive
+Jean Grey (Modern)
+HP: 230/230
+Abilities:
+Telekinetic Slam
+N/A
+55
+Levitation
+100% chance to apply Precision for 1 turn and Evade to self or a chosen ally (together)
+Defence
+Empathetic Link
+Control
+100% chance to apply Reflect: Full to a chosen ally for 1 turn
+3 turn cooldown
+Buff
+Telekinetic Barrier
+If an enemy AoE attack would do over 50 damage, reduce its damage by 30
+Passive
+Psychic Rapport
+When an enemy would use a Control ability on Jean or one of her allies, they take 80 damage
+Passive
+Jean Grey (Phoenix)
+HP: 200/200
+Abilities:
+Telekinetic Blast
+100% chance to Steal Taunt
+40
+Self Sacrifice
+Transfer all debuffs from a chosen ally to self
+2 turn cooldown
+Other
+Bestow Life
+Apply Regen: 25 for 3 turns to a chosen ally
+3 turn cooldown
+Heal
+Phoenix Force
+On ally Taunt, gain Taunt for 1 turn.
+Jean Grey is immune to Control and Resurrect.
+Jean Grey’s max health cannot be decreased
+Passive
+Phoenix Rising
+When Jean Grey would take lethal damage, instead Transform (Greater) into Jean Grey (Dark Phoenix)
+Passive
+Jean Grey (Dark Phoenix)
+HP: 200/200
+Abilities:
+Firebird
+AoE
+Apply Burn: 10 for 3 turns
+30
+Phoenix Unleashed
+AoE
+Do +10 damage for each stack of Phoenix Flame on the target
+30
+From The Ashes
+On Transform or Resurrect, Use Firebird
+Passive
+Psychic Flames
+Instead of Burn, Phoenix applies Phoenix Flame Effects, which behave like Burn. Phoenix is immune to Control and Copy
+Passive
+Cycle of Rebirth
+2 non-summoned ally turns after dying, Resurrect with full health. This cannot be prevented, but Phoenix cannot be Resurrected any other way. Phoenix’s max health cannot be decreased.
+Passive
+Professor X (Classic)
+HP: 200/200
+Abilities:
+To Me, My X-Men
+Call 2 random allies to perform an Assist. Their attacks each do -15 damage
+Other
+Mind Read
+Control
+Nullify all Counter and Reflect buffs on the target.
+Apply Target: 15 for 1 turn
+Other
+Psychic Blind Spot
+Professor X is untargetable while he has living allies
+Passive
+Mental Link
+On Professor X’s first turn, choose an ally who is not immune to Control. Both gain immunity to Provoke, Terror, and Control for the rest of the fight
+Passive
+Memory Wipe
+Control
+Nullify all buffs on the target and apply Disrupt for 1 turn
+3 turn cooldown
+Other
+Professor X (Modern)
+HP: 230/230
+Abilities:
+Psychic Daggers
+N/A
+45
+Mental Bolt
+Control
+Apply Paralyse for 2 turns
+4 turn cooldown
+80
+Combat Telepathy
+After being attacked by an enemy who is not immune to Control, Professor X Evades their next attack against him.
+Professor X cannot be counterattacked
+Passive
+Psychic Blast
+Control
+If the target is Paralysed, do +30 damage
+3 turn cooldown
+90
+Synaptic Overload
+Control
+If the target is Paralysed, apply Suppression for 1 turn
+3 turn cooldown
+90
+2.3: Vicious Villains.
+Baron Strucker (Modern)
+HP: 230/230
+Abilities:
+Luger Pistol
+N/A
+45
+Satan Claw
+Drain: Half
+3 turn cooldown
+90
+Cut Off One Head
+When an ally dies, Summon 2 HYDRA Troopers. Baron Strucker is immune to Death Spores
+Passive
+Death Spore
+Apply a 2 turn Death Spore Effect to a random enemy and ally, dealing 200 damage upon expiry
+4 turn cooldown
+Debuff
+Hail HYDRA
+Call all HYDRA Trooper allies to perform an Assist on the target
+2 turn cooldown
+Other
+HYDRA Trooper (Summon)
+HP: 50/50
+Abilities:
+Burst Fire
+N/A
+30
+Hail of Bullets
+AoE
+20
+Unit Cohesion
+HYDRA Trooper does +5 damage for each living HYDRA Trooper ally
+Passive
+Nitro (Classic)
+HP: 200/200
+Abilities:
+Explosive Blast
+N/A
+45
+Explosive Punch
+Reduce the duration of a random Countdown on self by 1 turn
+35
+Living Bomb
+On death, do AoE damage to the enemy team equal to the amount of health Nitro had before dying. This occurs even if Stunned
+Passive
+Explode
+Gain Countdown: 200 for 3 turns
+2 turn cooldown
+Debuff
+Reconstitution
+4 non-summoned ally turns after dying, Nitro is Resurrected with the amount of health he had before dying
+Passive
+Super-Skrull (Classic)
+HP: 230/230
+Abilities:
+Elastic Haymaker
+Does +45 damage if the target is Paralysed
+45
+Hypnotic Gaze
+Control
+Channelled
+50% chance to apply Paralyse and Target: 10 for 2 turns (together)
+Debuff
+Absolutely Fantastic
+Super-Skrull takes -5 damage for each Burn on him. Super-Skrull takes -10 damage from Burn and Bleed and is immune to Freeze
+Passive
+Gain Invisibility
+100% chance to gain Invisible for 1 turn and Focus for 3 turns (together)
+3 turn cooldown
+90
+Invisible Firestorm
+50% chance to apply 2 Burn: 10 debuffs for 2 turns (separate)
+4 turn cooldown
+90
+Kingpin (Classic)
+HP: 240/240
+Abilities:
+Bear Hug
+N/A
+45
+Obliterator Cane
+100% chance to apply Disorient for 1 turn
+2 turn cooldown
+70
+Kingpin of Crime
+Kingpin is immune to Control. All allied Summons have +10 max health and do +10 damage on all attacks. This applies even if Stunned
+Passive
+Dirtying Your Hands
+100% chance to apply Undermine for 1 turn
+4 turn cooldown
+110
+Call Henchmen
+Multiuse: 2
+Summon a Thug
+3 turn cooldown
+Other
+Thug (Summon)
+HP: 40/40
+Abilities:
+Hip Fire
+N/A
+35
+Pickpocket
+Elusive
+100% chance to Steal a random buff from the target
+Other
+Loki (Classic)
+HP: 220/220
+Abilities:
+Sceptre Blast
+100% chance to Steal a random Heal status effect
+40
+Enchant
+Empower a chosen ally’s next ability to have +100% status chance
+Other
+Lord of Mischief
+Loki is immune to Control, Copy, and Wither
+Passive
+Mirror Images
+Self or a chosen ally Summons 2 Mirror Images
+4 turn cooldown
+Other
+Trickery
+Control
+Call 2 random enemies to perform an Assist on the target. They each do -15 damage and gain Weakness: 15 for 1 turn
+2 turn cooldown
+Other
+Mirror Image (Summon)
+HP: 5/5
+Abilities:
+Illusory Sceptre Blast
+50% chance to apply Provoke and Target: 5 for 1 turn (separate)
+Debuff
+Mischief
+On Summon, apply a Protect Effect to the summoner for 1 turn, and gain a Focus Effect for 1 turn
+Passive
+Mirage
+Mirror Image is immune to non-Other status effects
+Passive
+The Hood (Classic)
+HP: 220/220
+Abilities:
+Magic Pistols
+Multihit
+20+20
+Lightning Blast
+-50% crit damage.
+On crit, apply Shock: 20 for 1 turn
+2 turn cooldown
+70
+Vanish
+100% chance to gain Invisible and Precision for 2 turns (together)
+Buff
+Dormammu’s Gifts
+Hood’s attacks ignore Terror and Provoke. Hood is immune to Persuaded. While Invisible, gain +50% crit chance
+Passive
+Demonic Pact
+Single-use
+Unbound
+For the rest of the fight, attacks deal +30 damage, but lose 40 health on turn end, even if Stunned
+Other
+2.4: Meet The Fantastic Four.
+Mr. Fantastic (Classic)
+HP: 230/230
+Abilities:
+Stretch Punch
+100% chance to apply Weakness: 15 for 1 turn
+35
+Entangle
+Apply an Entangled Effect for 2 turns, making the target immune to Purify
+3 turn cooldown
+90
+Slingshot
+100% chance to apply Disarm for 1 turn
+3 turn cooldown
+90
+Elastic Skin
+Mr. Fantastic is immune to Bleed. Mr. Fantastic has a 50% chance to Evade enemy AoE abilities
+Passive
+Smartest Man in the World
+When an enemy gains a non-damaging debuff (excluding Stun and Banish), 50% chance to Extend it by 1 turn
+Passive
+Invisible Woman (Modern)
+HP: 230/230
+Abilities:
+Force Sphere
+100% chance to gain Invisible for 1 turn
+40
+Grant Invisibility
+100% chance to apply Invisible to a chosen ally for 1 turn
+Buff
+Bending Light
+On turn, remove a random enemy’s Invisible. When Invisible Woman would apply Invisible to someone who already has it, she instead Extends it by 1 turn
+Passive
+Durable Forcefields
+Invisible Woman’s status effects also grant debuff immunity and +50% status chance
+Passive
+Protective Forcefield
+100% chance to apply Barrier: 50 for 1 turn to self or a chosen ally
+3 turn cooldown
+Defence
+Human Torch (Johnny Storm)
+HP: 230/230
+Abilities:
+Fireball
+100% chance to apply Burn: 45 for 1 turn
+Debuff
+Turn Up the Heat
+100% chance to apply 2 Burn: 20 debuffs to self and the target for 2 turns (separate)
+2 turn cooldown
+Debuff
+Flame On
+Human Torch is immune to Freeze and takes no damage from Burn. Human Torch takes -5 damage for each Burn on him
+Passive
+Firestorm
+100% chance to apply Burn: 35 to self and the target for 3 turns
+3 turn cooldown
+Debuff
+Nova Flames
+On turn, if Human Torch has 3 or more Burns, remove them all and Empower his next attack to apply Burn: 60 to the target for 1 turn
+Passive
+Thing (Classic)
+HP: 240/240
+Abilities:
+Knuckle Sandwich
+50% chance to apply Provoke for 1 turn
+45
+Haymaker
+2 turn cooldown
+80
+Rock Solid
+Thing takes -15 damage from Bleed. When Thing takes over 50 damage from an attack, he has a 100% chance to gain a Resistance: 15 Effect for 3 turns
+Passive
+Ever-Lovin’ Blue Eyed Thing
+If an ally would be targeted by an attack that does 100 or more damage, Thing instead becomes the target and takes -30 damage from the attack
+Passive
+It’s Clobberin’ Time
+Does +15 damage for each Resistance on Thing
+3 turn cooldown
+80
+Namor (Classic)
+HP: 230/230
+Abilities:
+Puffer Fish Inflation
+N/A
+45
+Refreshing Soak
+Unbound
+Purify all Burn debuffs on Namor. Gain Intensify: 15 and Focus for 3 turns.
+3 turn cooldown
+Buff
+Cave Fish Sonar
+When an enemy gains an Invisible buff, 100% chance to Nullify it and apply Target: 10 to them for 1 turn (separate)
+Passive
+Electric Eel Aura
+Gain 3 Counter: 15 buffs. Each Counter applies Shock: 30 for 1 turn on activation
+3 turn cooldown
+Buff
+Great White Strength
+100% chance to apply Provoke for 2 turns
+4 turn cooldown
+110
+2.5: Thanos Arrives.
+Thanos (Classic)
+HP: 240/240
+Abilities:
+Titan Punch
+N/A
+45
+Energy Pillars
+AoE
+30
+Infinity Gems
+Thanos can gain Gems (G). Gain 1 G on turn and non summoned enemy death. On Thanos’s death, all enemies gain Confidence: 45
+Passive
+Titan Eternal
+Thanos is immune to Banish, Persuaded, Control, Wither, Heal, max health reduction, and health loss. Thanos takes -10 damage from all sources, plus another -5 for each G, and cannot take over 100 damage from any source. This cannot be ignored
+Passive
+The Infinity Gauntlet
+At 6 G, Transform (Greater) into Thanos (Infinity Gauntlet), ignoring immunities. All passives occur even if Stunned
+Passive
+Thanos (Infinity Gauntlet)
+HP: 240/240
+Abilities:
+Power
+AoE
+Chain
+200
+Time
+On Transformation, Thanos takes a bonus turn
+Passive
+Mind
+Thanos’s attacks are Inescapable and Elusive
+Passive
+Space
+Thanos’s max health cannot be decreased. Thanos is immune to status effects and health loss
+Passive
+Reality
+Unbound
+Remove all status effects from the enemy team
+3 turn cooldown
+Other
+Corvus Glaive (Classic)
+HP: 200/200
+Abilities:
+Quick Stab
+N/A.
+35
+Piercing Slash
+100% chance to apply Wound to enemy for 1 turn.
+3 turn cooldown.
+70
+Atom Slicing Blades
+On attack, gain +100% crit chance.
+On crit, this attack ignores Tenacity.
+Passive
+Glaive of Immortality
+Persistent.
+On lethal damage, gain -100% crit chance and apply Purify to self for all effects and apply Immortality to self for 1 turn and apply Evade to self.
+Passive
+Execute
+Inescapable.
+3 turn cooldown.
+60
+Proxima Midnight (Classic)
+HP: 230/230
+Abilities:
+Impale
+N/A
+45
+Poisonous Tip
+100% chance to apply a Poison: 20 Effect for 10 turns
+3 turn cooldown
+Debuff
+Black Light Tracers
+Proxima’s attacks ignore Evade
+Passive
+Infinite Mass Entanglement
+100% chance to apply a Stun Effect for 1 turn
+4 turn cooldown
+100
+Last Light
+100% chance to apply a Wound Effect for 1 turn
+4 turn cooldown
+100
+Supergiant (Classic)
+HP: 200/200
+Abilities:
+Command
+100% chance to apply Terror to enemy for 1 turn.
+30
+Dominate
+Channeled.
+Enemy loses 80 health. Enemy loses 80 max health.
+Other
+Mental Parasite
+On kill (enemy has less than 100 max health), apply Mend to self with strength equal to enemy max health.
+Passive
+Mind Games
+Inescapable
+On fight start, apply Terror to enemy for 1 turn.
+Passive
+Feast
+Channeled.
+This attack ignores Immortality.
+If enemy has less than 80 max health, enemy dies.
+Other
+Black Dwarf (Classic)
+HP: 240/240
+Abilities:
+Axe Slam
+If Black Dwarf is Provoked, do +45 damage
+45
+Axe Throw
+3 turn cooldown
+100
+Thick Skin
+100% chance to gain Resistance: 30 and Safeguard for 2 turns (separate)
+Buff
+Obsidian Guard
+Protect a chosen ally for 1 turn.
+The ally gains a copy of all buffs and Defence status effects on Black Dwarf (excluding Taunt and Protect)
+4 turn cooldown
+Defence
+Devastating Cleave
+50% chance to Ricochet
+4 turn cooldown
+100
+Ebony Maw (Classic)
+HP: 200/200
+Abilities:
+Insidious Whisper
+Apply 1 W
+Other
+Master Manipulator
+If the target is Persuaded,
+they Use an ability of your choice on a target of your choice
+Other
+Voice in Your Ear
+Ebony Maw’s abilities are Elusive and ignore targeting effects. The first time an enemy is Persuaded, Ebony Maw gains an Evasion Effect
+Passive
+Black Tongue
+Ebony Maw can apply Whisper Effects (W) to enemies. Enemies lose 1 W when attacked. At 2 W, remove all W and apply a Persuaded Effect, lasting until Ebony Maw dies
+Passive
+Persuasive Voice
+Persuaded enemies cannot use abilities
+Passive
+2.6: The U-Foes.
+Vector (Classic)
+HP: 220/220
+Abilities:
+Kinetic Blast
+N/A
+45
+Decelerate Matter
+100% chance to Empower a chosen enemy’s next attack skill to do -45 damage
+Other
+Block Matter
+100% chance to apply a Guard: 45 Effect to self or a chosen ally for 1 attack
+Other
+Repel Matter
+Vector is immune to Shock, Bleed, Burn, and Freeze
+Passive
+Repel Reality
+When Vector uses an ability on an ally or self, he has a 100% chance to Purify a random debuff on them. When Vector uses an ability on an enemy, he has a 100% chance to Nullify a random buff on them
+Passive
+X-Ray (Classic)
+HP: 220/220
+Abilities:
+Radiation Blast
+The target loses 45 health
+Attack
+Radiation Wave
+AoE
+All targets lose 45 health
+3 turn cooldown
+Attack
+Living Radiation
+X-Ray is immune to Bleed, Poison, and Heal, and takes no damage from Wither
+Passive
+Concentrated Radiation
+Apply Burn: 50 for 2 turns and Afflicted for 1 turn
+3 turn cooldown
+Debuff
+Heavy Radiation
+The target loses 90 health
+3 turn cooldown
+Attack
+Ironclad (Classic)
+HP: 240/240
+Abilities:
+Slam
+N/A
+35
+Metal Skin
+Ironclad is immune to Bleed, Freeze, and Burn, but takes +10 damage from Poison
+Passive
+Steel Defender
+When an ally takes 100 or more damage from an attack, gain Taunt for 1 turn.
+When attacked while Taunting, counterattack for 0 damage, affected by Ironclad’s status effects
+Passive
+Increase Density
+Gain an Intensify: 30 Effect and a Resistance: 30 Effect for 2 turns
+4 turn cooldown
+Buff
+Bruiser
+Gain Taunt for 1 turn and Use Increase Density
+4 turn cooldown
+Defence
+Vapor (Classic)
+HP: 220/220
+Abilities:
+Hydrogen Sulfide
+If the target has a Defence status effect, 100% chance to apply Poison: 60 for 1 turn
+Debuff
+Arsine
+100% chance to apply Poison: 30 for 2 turns
+Debuff
+Gaseous Form
+Vapor is immune to Bleed and Poison. Vapor’s attacks ignore Evade
+Passive
+Chlorine Trifluoride
+100% chance to apply a Chlorine Effect for 2 turns. When the target gains a Burn debuff, the Effect is removed to increase the Burn’s strength by 30
+Debuff
+Hydrogen
+100% chance to apply a Hydrogen Effect for 2 turns. When the target gains Burn, the Effect is removed and they take 60 Elusive damage
+Debuff
+2.7: The Thunderbolts.
+Baron Zemo (Helmut Zemo)
+HP: 230/230
+Abilities:
+Deadly Lunge
+100% chance to apply Precision to self.
+35
+Dominating Blow
+100% chance to apply Ferocity to self.
+35
+En Garde
+100% chance to apply Precision, Ferocity to self.
+Buff
+Parry
+Unbound
+100% chance to apply Safeguard, Evade to self for 1 turn.
+3 turn cooldown.
+Defence
+Master Swordsman
+Immunity: Disarm. On attack, this attack ignores Evade. On kill, gain a bonus turn.
+Passive
+Melissa Gold (Screaming Mimi)
+HP: 220/220
+Abilities:
+Enhanced Vocal Cords
+Non damaging debuffs applied by Screaming Mimi’s abilities are twice as strong (values are 100% instead of 50%)
+Passive
+E Minor: Dizziness
+100% chance to apply Disorient for 1 turn
+3 turn cooldown
+60
+B Flat: Euphoria
+100% chance to apply Daze for 1 turn
+3 turn cooldown
+60
+A Major: Blindness
+100% chance to apply Blind for 1 turn
+3 turn cooldown
+60
+F Minor: Nausea
+100% chance to apply a Nauseated Effect for 2 turns, preventing the target from applying Purify
+3 turn cooldown
+60
+Melissa Gold (Songbird)
+HP: 230/230
+Abilities:
+Acoustikinesis
+Apply Mend: 25 to the ally with the most missing health
+35
+Harmonic Tones
+On turn, gain a Precision Effect for 2 turns
+Passive
+Hitting The High Notes
+When Songbird applies Mend, there is a chance equal to her crit chance for it to be critical, increasing its strength by her crit damage
+Passive
+Serenade
+Apply Mend: 60 to a chosen ally
+3 turn cooldown
+Heal
+Uplifting Melody
+Unbound
+Purify a random Afflicted on self and gain Precision for 2 turns
+3 turn cooldown
+Buff
+Moonstone (Karla Sofen)
+HP: 230/230
+Abilities:
+Photon Blast
+Gain Intensify: 10 for 1 turn
+40
+Hypnotise
+Unbound
+Control
+Steal a chosen buff from the target and apply a Placebo buff with equal duration
+2 turn cooldown
+Other
+Manipulator
+Moonstone is immune to Steal and ignores Provoke and Terror
+Passive
+Forceful Personality
+If Moonstone would fail to gain a buff she already has, she Amplifies her existing buff by the other’s strength, and Extends it by 1 turn
+Passive
+Intangible Strike
+If the target has a Placebo buff, do +15 damage.
+If buffed, do +15 damage
+3 turn cooldown
+80
+Speedball (Classic)
+HP: 100/100
+Abilities:
+Bubble Blast
+Multihit
+20+20
+Clear The Way
+Ricochet
+100% chance to apply Provoke for 1 turn to each enemy hit (separate)
+2 turn cooldown
+40
+Rebound Intercept
+Protect a chosen ally for 1 turn
+2 turn cooldown
+Defence
+The Speedball Effect
+Speedball is immune to max HP reduction, Snare, health loss, Control, Heal, and takes no damage. At the start of the fight, gain a Reflect: Full Effect. On turn end, when attacked, and when Stunned, Speedball sacrifices 15 health, even if Stunned
+Passive
+Momentum Release
+Do +5 damage for every 15 HP Speedball has lost
+35
+Speedball (Penance)
+HP: 200/200
+Abilities:
+Penitent Punch
+100% chance to apply Provoke for 1 turn
+45
+Spike Rake
+Deal 60 damage to self
+Other
+Atonement Through Pain
+Penance is immune to Control and Heal, and takes half damage (rounded up) from all attacks. For every 20 damage Penance would take from an attack (before applying this passive’s damage reduction), gain 1 Pain (P), even if Stunned
+Passive
+Kinetic Explosion
+Requires at least 3 P to use.
+Lose 3 P.
+Ricochet
+100
+Explosive Shockwave
+AoE
+Remove all P and do +15 damage for each
+35
+Red Hulk (Classic)
+HP: 240/240
+Abilities:
+Searing Smash
+N/A
+45
+Overheat
+Multiuse: 2
+100% chance to gain a Burn: 0 Effect for 3 turns
+Other
+Burning Rage
+Red Hulk takes -10 damage for each Burn on him. Every total 40 damage taken, gain a Burn: 0 Effect for 3 turns; while he has 5 or more, Red Hulk loses 30 health every turn until he has less than 5. This occurs even if Stunned
+Passive
+Seeing Red
+Unbound
+Requires 3 or more Burn Effects to be used.
+Gain a Burn: 20 Aura and Intensify: 20 for 2 turns
+2 turn cooldown
+Other
+Blistering Assault
++100% status chance
+4 turn cooldown
+100
+Radioactive Man (Classic)
+HP: 230/230
+Abilities:
+Irradiated Touch
+50% chance to apply Poison: 20 for 1 turn
+35
+Radiation Poisoning
+Unbound
+If the target is Poisoned, 100% chance to apply Afflicted for 1 turn
+3 turn cooldown
+Debuff
+Contamination
+100% chance to apply Poison: 35 for 3 turns
+3 turn cooldown
+Debuff
+Radioactive Aura
+100% chance to gain a Poison: 30 Aura and Focus for 2 turns (separate)
+3 turn cooldown
+Other
+Meltdown
+All of the target’s Poison debuffs rapidly tick down until expiry
+35
+Scarecrow (Modern)
+HP: 220/220
+Abilities:
+Pitchfork Stab
+Ignores Disarm
+45
+Fright Pheromone
+Scarecrow is immune to Terror. Enemies immune to Terror cannot gain Fear Effects
+Passive
+Trained Crows
+AoE
+100% chance to apply a Fear Effect for 3 turns (separate)
+Other
+Terrify
+Unbound
+AoE
+100% chance to apply 1 Fear Effect for 3 turns for each Fear Effect or Terror already on the target (together)
+Other
+Feeding Off Fear
+Elusive
+Remove all Fear Effects and Terror from enemies and gain an Intensify: 5 Effect and a Regen: 5 Effect for each removed
+Other
+2.8: The Defenders.
+Daredevil (Matt Murdock)
+HP: 230/230
+Abilities:
+Billy Club Strike
+100% chance to gain a Counter: 20 Effect
+35
+Baton Throw
+Ricochet
+50% chance to gain a Counter: 30 Effect for each enemy hit (separate)
+2 turn cooldown
+50
+Radar Sense
+Daredevil’s attacks ignore Blind and Invisible. When attacked, Daredevil activates all Counters on him instead of only one
+Passive
+Hand to Hand
+100% chance to gain a Counter: 40 Effect
+3 turn cooldown
+70
+Blindside
+100% chance to apply Provoke for 1 turn and gain Evade (together)
+3 turn cooldown
+90
+Iron Fist (Danny Rand)
+HP: 230/230
+Abilities:
+Pressure Point Strike
+N/A
+45
+Focus Chi
+100% chance to apply Recovery: 20 and Intensify: 5 to self or a chosen ally for 2 turns (together)
+Heal
+Purifying Chi
+100% chance to Purify 1 chosen debuff from self or a chosen ally
+3 turn cooldown
+Other
+Healing Chi
+100% chance to apply Mend: 70 to self or a chosen ally
+3 turn cooldown
+Heal
+The Iron Fist
+Apply a Shatter Effect for 1 turn
+3 turn cooldown
+100
+Luke Cage (Modern)
+HP: 240/240
+Abilities:
+Uppercut
+N/A
+45
+Bring It On
+Gain Taunt and Resistance: 15 for 1 turn
+3 turn cooldown
+Defence
+Impenetrable Skin
+Luke Cage is immune to Bleed, Shock, and Burn
+Passive
+Unbreakable
+Luke Cage takes -25 damage from attacks that deal under 50 damage, even if Stunned
+Passive
+Beatdown
+100% chance to apply Undermine and Disrupt for 1 turn (separate)
+3 turn cooldown
+100
+Namor (Modern)
+HP: 230/230
+Abilities:
+Trident Stab
+100% chance to apply Bleed: 15 for 1 turn
+35
+Trident of Neptune
+If Giganto is an ally and not Stunned, call it to perform an Assist, and this attack becomes Elusive. Otherwise, do 45 damage
+Attack
+Imperius Rex
+Gain Safeguard, Intensify: 20, and Speed for 2 turns
+Buff
+Tidal Wave
+AoE
+Replace all Burn debuffs on enemies with Target: 5 Effects with equal duration
+4 turn cooldown
+60
+Horn of Proteus
+Channelled
+Summon Giganto
+5 turn cooldown
+Other
+Giganto (Summon)
+HP: 200/200
+Abilities:
+Chomp
+N/A
+60
+Aquatic Durability
+Giganto takes -20 damage from all sources.
+Giganto is immune to Persuaded.
+Giganto is counted as two characters for the purposes of the team size limit
+Passive
+Slumber
+After attacking, gain a Stun Effect and a Target: 40 Effect for 1 turn.
+While Stunned, the damage reduction from Aquatic Durability is negated
+Passive
+Silver Surfer (Classic)
+HP: 240/240
+Abilities:
+Suppress
+Channelled
+Apply Nullify to all effects on enemy. all buffs on the target and apply Suppression for 1 turn
+4 turn cooldown
+Other
+The Power Cosmic
+Channeled.
+Elusive.
+4 turn cooldown.
+100
+Perfect Being
+Immunity: Status Effects, Interrupt.
+Passive
+Restore
+Channeled.
+Apply Mend 100 to ally.
+4 turn cooldown.
+Heal
+Sentinel of the Spaceways
+Channelled
+Purify all debuffs from and apply Confidence: 35 to all allies
+4 turn cooldown
+Heal
+2.9: Fearsome Foes of Spider-Man.
+Kraven The Hunter (Classic)
+HP: 230/230
+Abilities:
+Savage Slash
+50% chance to apply Bleed: 20 for 1 turn
+35
+Booby Trap
+100% chance to apply a Disorient Effect for 2 turns and Disarm for 1 turn (together)
+2 turn cooldown
+35
+Master Tracker
+Kraven’s attacks against Disoriented enemies ignore Invisible, Blind, and Evade
+Passive
+Calypso Serum
+Unbound
+100% chance to gain Intensify: 15, Focus, and Drain: Half for 2 turns (separate)
+4 turn cooldown
+Buff
+Ambush
+If the target is Disoriented, ignore damage reduction. On kill, turn all Intensify and Focus buffs on self into indefinite Effects
+3 turn cooldown
+90
+Lizard (Classic)
+HP: 240/240
+Abilities:
+Bite
+N/A
+45
+Tooth and Claw
+Multihit
+3 turn cooldown
+45+45
+Reptilian Regeneration
+Unbound
+Gain Regen: 35 for 2 turns
+4 turn cooldown
+Heal
+Tail Whip
+100% chance to apply Afflicted for 1 turn
+3 turn cooldown
+90
+Reptile Supremacy
+Apply Confidence: 35 to self and gain Taunt for 1 turn
+3 turn cooldown
+Defence
+Scorpion (Classic)
+HP: 230/230
+Abilities:
+Tail Slam
+100% chance to apply Extend (Poison) to the target for 1 effect.
+35
+Acid Spray
+100% chance to apply Wither 25 to the target for 3 turns.
+3 turn cooldown.
+Debuff
+Stinger Barrage
+Chain: 2.
+100% chance to apply Wither 5 to the target for 3 turns.
+3 turn cooldown.
+Debuff
+Poisonous Barb
+100% chance to apply Amplify 10 (Wither) to the target for all effects.
+3 turn cooldown.
+Other
+Scorpion Sting
+This attack does additional damage to enemy’s Wither strength.
+3 turn cooldown.
+80
+Hydro-Man (Classic)
+HP: 230/230
+Abilities:
+Torrent
+AoE
+30
+Liquidate
+Extend all Soaked Effects on enemies by 1 turn. 100% chance to gain Evasion and Safeguard for 1 turn (together)
+2 turn cooldown
+Buff
+Living Water
+Hydro-Man is immune to Bleed, Burn, Soaked, and Snare, but takes +10 damage from Shock
+Passive
+Whirlpool
+Channelled
+Ignores Evade
+AoE
+Apply a Soaked Effect for 2 turns, removing all Evade and Evasion and granting immunity to Evade and Evasion
+4 turn cooldown
+60
+Drown
+If the target is Soaked, they lose 60 HP
+2 turn cooldown
+Other
+Carnage (Classic)
+HP: 230/230
+Abilities:
+Cleave
+Multitarget
+100% chance to apply Bleed: 5 for 2 turns
+20
+Hack
+100% chance to apply 2 Bleed: 5 debuffs for 2 turns (separate)
+2 turn cooldown
+70
+Bloodlust
+Carnage takes +10 damage for each Burn on him. When an enemy gains a Bleed debuff, gain an Intensify: 5 Effect with equal duration
+Passive
+Frenzy
+Carnage’s attacks ignore Evade. On kill, gain Focus for 1 turn
+Passive
+Slaughter
+Remove all Bleed debuffs on the target and do +5 damage for each
+4 turn cooldown
+100
+Green Goblin (Classic)
+HP: 220/220
+Abilities:
+Goblin Sparks
+100% chance to apply Shock: 35 for 1 turn
+Debuff
+Gas Ghost
+100% chance to apply Poison: 45 for 2 turns
+2 turn cooldown
+Debuff
+Bag of Tricks
+Green Goblin’s Pumpkin Bombs can apply Weakness: 20, Poison: 15, or Target: 10
+Passive
+Pumpkin Bomb
+100% chance to apply a chosen Pumpkin Bomb debuff for 2 turns
+3 turn cooldown
+80
+Pumpkin Bombing
+Random Target
+100% chance to apply a random Pumpkin Bomb debuff for 2 turns.
+Repeat this attack twice
+4 turn cooldown
+30
+Green Goblin (Red Goblin)
+HP: 230/230
+Abilities:
+Skewer
+50% chance to apply Bleed: 20 for 1 turn
+35
+Carnage Bombs
+Multihit
+100% chance to apply Bleed: 5 and Burn: 5 for 2 turns (separate)
+3 turn cooldown
+5+5
+Perfected Form
+Red Goblin is immune to Burn and Snare
+Passive
+Focused Bloodlust
+On attack, gain an Intensify: 5 Effect. With 3+, ignore Evade. With 5+, gain +50% status chance. On enemy death, lose all Intensify Effects, even if Stunned
+Passive
+Rain of Destruction
+Random Target
+100% chance to apply Bleed: 5 and Burn: 5 for 2 turns (separate)
+Repeat this attack twice
+5 turn cooldown
+5
+Hobgoblin (Roderick Kingsley)
+HP: 220/220
+Abilities:
+Glider Slam
+N/A
+40
+Shock Gloves
+100% chance to apply Blind and Provoke for 1 turn (separate)
+3 turn cooldown
+90
+Explosive Jack o’ Lantern
+100% chance to apply Target: 10 for 2 turns
+3 turn cooldown
+90
+Villain Franchisor
+Lose 60 health.
+Summon a Bruin, Ringer, or Squid Franchisee
+Other
+It Pays To Be Bad
+When a Franchisee gets a kill, Hobgoblin regains up to 120 missing health, resets his cooldowns, and gains a Focus Effect for 1 turn, even if Stunned
+Passive
+Bruin Franchisee (Summon)
+HP: 120/120
+Abilities:
+Body Slam
+N/A
+35
+Lacerate
+2 turn cooldown
+60
+Professional Criminal
+Bruin is counted as two characters for the purposes of the team size limit
+Passive
+Bellow
+100% chance to apply Provoke for 1 turn and gain Resistance: 15 for 1 turn (together)
+4 turn cooldown
+70
+Ringer Franchisee (Summon)
+HP: 120/120
+Abilities:
+Ring Shot
+N/A
+35
+Explosive Rings
+Multihit
+2 turn cooldown
+30+30
+Professional Criminal
+Ringer is counted as two characters for the purposes of the team size limit
+Passive
+Constrictor Rings
+4 turn cooldown
+80
+Squid Franchisee (Summon)
+HP: 120/120
+Abilities:
+Tentacle Whip
+N/A
+35
+Professional Criminal
+Squid is counted as two characters for the purposes of the team size limit
+Passive
+Ink Spray
+100% chance to apply Blind for 1 turn
+4 turn cooldown
+70
+Tentacle Crush
+100% chance to apply Disrupt for 1 turn
+4 turn cooldown
+70
+Hobgoblin (Phil Urich)
+HP: 230/230
+Abilities:
+Flying Punch
+N/A
+45
+Razor Bats
+Multihit
+100% chance to apply Bleed: 15 for 2 turns
+3 turn cooldown
+15+15
+Lunatic Laugh
+Random Target
+Prioritises Bleeding enemies.
+Ignores Disarm.
+100% chance to apply Amplify: 20 to all Bleed debuffs on the target
+3 turn cooldown
+40
+Flaming Sword
+100% chance to apply Burn: 30 and Wound for 2 turns (together)
+3 turn cooldown
+30
+Outburst
+Once per fight, when dropping below 130 HP, gain Drain: Full and a Focus Effect for 1 turn, and reset a chosen ability’s cooldown
+Passive
+2.10: Marvellous Mutants.
+Emma Frost (Classic)
+HP: 220/220
+Abilities:
+Imperious Command
+Control
+Elusive
+A random ally performs an Assist on the target, doing +10 damage
+Other
+Psychic Meddling
+Control
+Elusive
+Empower a chosen enemy’s next ability to have -100% status chance
+Other
+Mental Assault
+Control
+A random enemy and ally perform an Assist on the target, each doing +10 damage. Apply a Daze Effect for 1 turn
+3 turn cooldown
+Other
+White Queen
+Control
+Reduce all of a chosen ally’s cooldowns by 1 turn
+4 turn cooldown
+Other
+Girl’s Best Friend
+Transform into Emma Frost (Diamond Form)
+Other
+Emma Frost (Diamond Form)
+HP: 220/220
+Abilities:
+Glamorous Kick
+N/A
+30
+Dazzling Entrance
+100% chance to apply Taunt to self.
+Defense
+Tough As Diamond
+Desc.
+Type
+Diamond Skin
+Persistent.
+Immunity: Bleed, Stun, Heal.
+Resilience: Wither, Burn.
+On Transform, apply Purify (Immunities) to self for all effects.
+Passive
+Mind Over Matter
+Unbound.
+Transform into Emma Frost (Classic).
+1 turn cooldown.
+Other
+Angel (Modern)
+HP: 230/230
+Abilities:
+Swooping Blow
+N/A
+45
+Wing Swipe
+100% chance to apply Provoke for 1 turn
+2 turn cooldown
+70
+Guardian Angel
+Protect a chosen ally for 1 turn
+3 turn cooldown
+Defence
+Healing Blood
+After taking damage, gain a Bleed: 0 Effect for 2 turns. On turn, Angel regains up to 20 missing health for each Bleed on him. These both occur even if Stunned
+Passive
+Blood Transfusion
+Multiuse: 2
+Remove a Bleed from self to apply Mend: 35 to a chosen ally (except for Nightcrawler)
+Heal
+98: Angel (Archangel)
+Health: 230/230
+Abilities (1/3):
+Razorwing Strike
+This attack has +50% status chance.
+30
+Piercing Feathers
+On attack, 50% chance to apply Bleed: 5 to the target for 2 turns and if the target has 3+ Bleed, apply Sunder to the target for 1 turn.
+Passive
+Neurotoxin Coating
+On attack, 50% chance to apply Poison: 5 to the target for 2 turns and if the target has 3+ Poison, apply Wound to the target for 1 turn.
+Passive
+Feather Fling
+Chain: 2.
+Choose one effect:
+Apply Bleed: 15 to the target for 2 turns.
+Apply Poison: 15 to the target for 2 turns.
+5 turn cooldown
+Debuff
+Feather Barrage
+Chain: 2.
+4 turn cooldown
+15
+Colossus (Classic)
+HP: 240/240
+Abilities:
+Steel Fists
+N/A
+45
+Colossal Punch
+100% chance to apply Disorient for 1 turn
+3 turn cooldown
+90
+Organic Steel
+Colossus is immune to Bleed, Burn, and Freeze.
+While Colossus has Taunt, incoming attacks have -50% crit chance, even if Stunned
+Passive
+Stalwart Defender
+Gain Taunt and Resistance: 20 for 1 turn, and Bulwark for 2 turns
+3 turn cooldown
+Defence
+Fastball Special
+Channelled
+A chosen ally takes a bonus turn
+5 turn cooldown
+Other
+Elixir (Golden Skin)
+HP: 230/230
+Abilities:
+Healing Touch
+Apply Mend: 40 to self or a chosen ally
+Heal
+Healing Aura
+Apply Regen: 30 to self and all allies for 2 turns (separate)
+3 turn cooldown
+Heal
+Life Transfer
+Multitarget
+The first ally or self targeted sacrifices 40 health and the second ally or self regains up to 80 lost health
+3 turn cooldown
+Other
+Resurrect
+Channelled
+Apply Resurrect: 100 to a chosen ally. If used on Elixir, he instead Resurrects with 100 health after dying
+4 turn cooldown
+Heal
+Death Touch
+The target loses half of their current health (rounded down; max 150). Transform into Elixir (Black Skin)
+Other
+Elixir (Black Skin)
+HP: 230/230
+Abilities:
+Atrophy
+100% chance to apply Weakness: 40 for 1 turn
+Debuff
+Necrosis
+100% chance to apply Wither: 25 for 2 turns
+Debuff
+Decay
+100% chance to apply Debilitate: 15 for 2 turns
+Debuff
+Fester
+Apply Amplify: 20 to all Bleed, Poison, Burn, Shock, Countdown, and Wither debuffs on the target
+Other
+Focus
+Channelled
+Transform into Elixir (Golden Skin)
+Other
+Gambit (Classic)
+HP: 220/220
+Abilities:
+Bo Staff  Slam
+N/A
+45
+Stacked Deck
+Unbound
+Empower Gambit’s next two abilities to apply Burn: 5 for 1 turn on each hit
+3 turn cooldown
+Other
+Pick a Card
+On expiry, Gambit’s Countdowns apply a random disable debuff for 1 turn
+Passive
+Three of a Kind
+Multihit
+100% chance to apply Countdown: 25 for 1 turn
+3 turn cooldown
+5+5+5
+Full House
+AoE
+100% chance to apply Countdown: 25 for 1 turn (separate)
+3 turn cooldown
+30
+Nightcrawler (Modern)
+HP: 220/220
+Abilities:
+Sabre Slash
+100% chance to apply Bleed: 15 for 1 turn
+35
+Evasive Action
+100% chance to gain Evasion and Intensify: 10 for 2 turns (separate)
+Buff
+Behind You
+100% chance to apply Provoke for 1 turn and gain Evasion for 1 turn (together)
+2 turn cooldown
+70
+Bamf
+On Evade, counterattack the attacker for 25 damage and apply Bleed: 15 for 1 turn
+Passive
+Bamf Barrage
+Multihit
+100% chance to apply Bleed: 15 for 1 turn
+5 turn cooldown
+25+25+25
+Bishop (Classic)
+HP: 240/240
+Abilities:
+Laser Shot
+N/A
+45
+Careful Release
+If Bishop has at least 40 R, lose 40 R and do +40 damage
+40
+Energy Redirection
+Desc.
+Type.
+Fighting For The Future
+On turn, gain Taunt. When attacked (if self has Taunt), apply Regen: 30 to self for 1 turn.
+Passive
+Diffusion Wave
+Apply Sunder for 1 turn.
+Retribution 5: This attack does additional damage equal to 5. Reset self damage taken.
+3 turn cooldown
+60
+Mr. Immortal (Classic)
+HP: 100/100
+Abilities:
+Punch
+50% chance to apply Provoke for 1 turn
+40
+Human Shield
+100% chance to Protect a chosen ally for 1 turn
+4 turn cooldown
+Defence
+Aggravating Insults
+100% chance to gain Taunt for 1 turn
+4 turn cooldown
+Defence
+(Great Lakes) Avengers Assemble
+On death, apply Focus for 1 turn and Confidence: 30 to all allies
+Passive
+Homo Supreme
+Mr. Immortal’s max HP cannot be reduced below 5.
+2 ally turns after death, Resurrect with full health. This cannot be prevented
+Passive
+3.1: Most Wanted.
+Punisher (War Machine)
+HP: 230/230
+Abilities:
+Rocket Launcher
+On kill, Ricochet
+50
+Walking Armoury
+100% chance to gain Precision and Intensify: 10 for 2 turns (separate)
+Buff
+HYDRA Killing Machine
+Punisher’s attacks ignore Invisible.
+After killing a Summon, take a bonus turn
+Passive
+Bulletstorm
+Multihit
+On crit, apply Bleed: 15 for 1 turn
+3 turn cooldown
+5+5+5+5
+One Man Army
+AoE
+Apply Burn: 40 for 1 turn
+5 turn cooldown
+30
+Iron Man (Infamous)
+HP: 230/230
+Abilities:
+Magnetic Repulsors
+On crit, Extend all buffs on self by 1 turn (excluding Immortality)
+45
+Mystical Upgrades
+Iron Man’s attacks ignore Evasion.
+Iron Man is immune to Nullify and Control
+Passive
+Power Cycle
+Gain Stun and Target: 15 for 1 turn.
+Gain Safeguard for 1 turn and 2 Precision buffs for 3 turns
+3 turn cooldown
+Other
+Cloaked Mode
+Gain Invisible and Regen: 30 for 2 turns
+3 turn cooldown
+Buff
+Tribeam
+On crit, apply Shatter and Wound for 1 turn
+4 turn cooldown
+100
+Mandarin (Modern)
+HP: 230/230
+Abilities:
+Influence or Spectral
+Choose one effect:
+Do 45 damage.
+Do 100 damage and place this ability on a 3 turn cooldown
+Attack
+Spin
+100% chance to apply Precision to self or a chosen ally for 2 turns
+Buff
+Liar
+100% chance to apply Ferocity to self or a chosen ally for 1 turn
+Buff
+Daimonic
+100% chance to apply Vulnerable for 2 turns
+3 turn cooldown
+80
+Remaker
+Extend 2 random Precision or Ferocity buffs on self or a chosen ally by 1 turn
+2 turn cooldown
+Other
+Iron Man (Hulkbuster)
+HP: 240/240
+Abilities:
+Repulsor Punch
+100% chance to apply Provoke to the target for 1 turn.
+30
+Overdrive
+Lose 40 health.
+Gain Tenacity: 20 and Intensify: 20 for 2 turns.
+Buff
+Hulk Proofed
+When attacked, damage taken cannot exceed 100.
+When attacked (by an enemy with Provoke), reduce the damage taken by 10.
+Passive
+Heavy Duty
+When this character applies Provoke, 100% chance to apply Safeguard to self with equal duration.
+Passive
+Iron Smash
+Ignores damage reduction.
+4 turn cooldown.
+50
+Anti-Venom (Eddie Brock)
+HP: 240/240
+Abilities:
+Antiseptic
+100% chance to apply Regen: 25 to a chosen ally for 2 turns
+Heal
+Purge
+Purify all debuffs from the target
+2 turn cooldown
+45
+Cleansing Touch
+Purify all debuffs from a chosen ally
+3 turn cooldown
+Other
+Aggressive Antibodies
+When Purifying a debuff from an ally, also apply Regen: 20 for 2 turns.
+Anti-Venom is immune to Burn
+Passive
+Deadly Cure
+When Purifying a debuff from an enemy, they take 25 damage.
+Anti-Venom’s attacks ignore Evade
+Passive
+Sentry (Classic)
+HP: 230/230
+Abilities:
+Solar Burst
+2 turn cooldown
+100
+Molecular Repair
+Apply Mend: 80 to a chosen ally. Gain a Defender Effect
+2 turn cooldown
+Heal
+Inner Struggle
+On turn end, Transform into Void, even if Stunned. Sentry is immune to Banish and Wither, and his max health cannot be decreased
+Passive
+Golden Guardian
+The first time an ally is attacked, Sentry reduces the damage by half (rounded down). He takes damage equal to half the amount reduced and gains a Defender Effect (resets on turn)
+Passive
+Power of a Million Suns
+On taking lethal damage, gain an Immortality Effect for 1 turn
+Passive
+The Void (Classic)
+HP: 230/230
+Abilities:
+Umbral Spike
+Transfer all Phobia Effects from self to the target
+40
+Infini-Tendrils
+Apply a Phobia Effect
+40
+Inner Struggle
+On end of turn, Transform into Sentry, even if Stunned. Void is immune to Banish and Wither, and his max health cannot be decreased
+Passive
+The Void Stares Back
+On turn, convert all Defender Effects on self to Phobia Effects.
+Passive
+All Consuming Void
+On turn, all characters with a Phobia Effect gain a Phobia Effect.
+Once an enemy gains 5 or more Phobia Effects, Void removes them all and they lose 250 health
+Passive
+Legion (The Legion)
+HP: 220/220
+Abilities:
+Drexel
+N/A
+50
+Sally
+Gain Taunt for 1 turn and Resistance: 10 for 2 turns
+3 turn cooldown
+Defence
+Skinsmith
+Apply Guard: 50 for 2 attacks to self or a chosen ally
+3 turn cooldown
+Defence
+Bleeding Image
+Gain a Reflect: Full Effect for 2 turns
+4 turn cooldown
+Other
+We Are Many
+Unbound
+Transform into Legion (Gestalt) or Legion (The Weaver)
+Other
+Legion (Gestalt)
+HP: 220/220
+Abilities:
+The Cowboy
+Multihit
+2 turn cooldown
+40+40
+Cyndi
+100% chance to apply Burn: 50 for 2 turns
+3 turn cooldown
+Debuff
+Pukatus Jr.
+100% chance to apply Poison: 55 for 2 turns
+3 turn cooldown
+Debuff
+Kirbax the Kraklar
+100% chance to apply Shock: 45 for 2 turns
+3 turn cooldown
+Debuff
+We Are Many
+Unbound
+Transform into Legion (The Legion) or Legion (The Weaver)
+Other
+Legion (The Weaver)
+HP: 220/220
+Abilities:
+The Vampire
+Drain: Half
+50
+Wormhole Wodo
+Single-use
+Channelled
+Apply Banish for 2 turns
+Other
+The Nazi Doctor
+Single-use
+Channelled
+Apply Suppression and Disarm for 1 turn
+Other
+Endgame
+Single-use
+Remove all status effects from self and become immune to damage and status effects for 1 turn
+Other
+We Are Many
+Unbound
+Transform into Legion (The Legion) or Legion (Gestalt)
+Other
+3.2: Brotherhood of Evil Mutants.
+Blob (Classic)
+HP: 240/240
+Abilities:
+Swat
+N/A
+45
+Bellyflop
+100% chance to apply Daze for 1 turn
+3 turn cooldown
+90
+Protective Fat
+Blob takes -10 damage from all sources except Poison, even if Stunned
+Passive
+Meat Shield
+Gain Taunt for 1 turn
+3 turn cooldown
+Defence
+Immovable Object
+While Blob has Taunt, increase the damage reduction from Protective Fat by 10. On Taunt, gain Safeguard
+Passive
+Toad (Classic)
+HP: 220/220
+Abilities:
+Tongue Lash
+50% chance to apply Weakness: 20 for 1 turn
+35
+Leapfrog
+Random Target
+Ricochet
+50% chance to apply Weakness: 30 for 1 turn to each enemy damaged (separate)
+3 turn cooldown
+70
+Acid Spit
+100% chance to apply Weakness: 20 for 1 turn and Poison: 45 for 2 turns (separate)
+3 turn cooldown
+Debuff
+Paralysing Resin
+100% chance to apply Weakness: 30 and a Placebo debuff for 1 turn (together)
+3 turn cooldown
+Debuff
+Prehensile Tongue
+Disarms on Toad have -1 duration
+Passive
+Pyro (Classic)
+HP: 230/230
+Abilities:
+Spark
+100% chance to apply Burn: 15 for 3 turns
+Debuff
+Stoke The Flames
+Unbound
+If the target has at least one Burn debuff, split a random one into two with equal duration but half strength (rounded down)
+Other
+Insulated Suit
+Pyro takes -20 damage from Burn debuffs
+Passive
+Blaze
+Apply Amplify: 5 to all Burn debuffs on the target and deal +5 damage for each
+3 turn cooldown
+70
+Wildfire
+Deal damage equal to the aggregate strength of the target’s Burn debuffs, plus +5 damage for each Burn, then remove them all
+3 turn cooldown
+Attack
+Scarlet Witch (Classic)
+HP: 220/220
+Abilities:
+Hex Wave
+Extend a random status effect on the target by 1 turn
+Other
+Hex Bolt
+Randomly apply Blind, Daze, or Stun for 1 turn
+Debuff
+Supportive Hex
+Randomly grant self or a chosen ally Safeguard, Focus, or Speed for 2 turns
+Buff
+Rejuvenating Hex
+Randomly grant self or a chosen ally Confidence: 30, Mend: 60, or Recovery: 30 for 2 turns
+Heal
+Protective Hex
+Randomly grant self or a chosen ally Evade, Barrier: 60 for 1 turn, or Guard: 60 for 1 attack
+Defence
+Quicksilver (Classic)
+HP: 220/220
+Abilities:
+Idle Hands
+N/A
+25
+On Your Left
+100% chance to apply Provoke for 1 turn
+4 turn cooldown
+60
+Supersonic
+On turn, take a bonus turn.
+50% chance to Evade attacks from Provoked enemies
+Passive
+Hypersonic Beatdown
+Multihit
+6 turn cooldown
+30+30+30
+Terminal Velocity
+Does +10 damage for each turn or bonus turn Quicksilver has taken this fight
+10 turn cooldown
+100
+Mystique (Classic)
+HP: 200/200
+Abilities:
+Backstab
+Does +30 damage if Mystique is Disguised
+50
+Bullet Spray
+AoE
+35
+Shapeshifter
+Mystique is immune to Poison and Control
+Passive
+Infiltrate
+Mystique gains a Disguised Effect, making her untargetable by both teams. When attacked with a single target ability, this ability is Sealed for 1 turn
+Other
+Surprise Attack
+Mystique may skip her turn while Disguised, granting her next attack +35 damage. After attacking, remove all Disguised Effects from self
+Passive
+3.3: Hulks Smash.
+She-Hulk (Classic)
+HP: 240/240
+Abilities:
+Opening Statement
+N/A
+45
+Controlled Rage
+Transfer all debuffs on self to the target (excluding Banish, Provoke, and Terror)
+3 turn cooldown
+80
+Objection
+When a teammate would gain Taunt, She-Hulk removes it and gains Taunt and Resistance: 40 for 1 turn instead
+Passive
+Injunction
+100% chance to apply Taunt and Disarm to the target for 1 turn (together)
+3 turn cooldown
+Debuff
+Case Closed
+If the target has any Defence status effects, do +30 damage
+4 turn cooldown
+100
+Rick Jones (A-Bomb)
+HP: 240/240
+Abilities:
+Pound
+50% chance to apply Shatter
+40
+Camouflage Strike
+100% chance to gain Invisible for 1 turn
+3 turn cooldown
+90
+Protective Scales
+A-Bomb takes -10 damage from Bleed.
+After taking more than 100 damage from any attack, gain Intensify: 20 for 1 turn
+Passive
+Thunderclap
+50% chance to apply Stun
+4 turn cooldown
+120
+Gamma Bomb
+Sealed: 1
+50% chance to apply Shatter for 2 turns
+5 turn cooldown
+120
+Hulk (Immortal)
+HP: 240/240
+Abilities:
+Crushing Blow
+Do 60 damage to self
+30
+Furious Charge
+Apply Provoke for 1 turn.
+Do 90 damage to self
+2 turn cooldown
+60
+Reckless Smash
+Do 120 damage to self
+3 turn cooldown
+90
+Makes Me Stronger
+On Resurrect, lose 60 max health but do +30 damage on all attacks
+Passive
+The Green Door
+Store all self-inflicted damage as Gamma Power. On death, Resurrect with health equal to Hulk’s Gamma Power. This cannot be prevented or reduced
+Passive
+Abomination (Classic)
+HP: 240/240
+Abilities:
+Scaly Strike
+N/A
+35
+Irridiate
+Gain a Gamma Poison Effect: 15 Aura and Focus for 2 turns
+2 turn cooldown
+Buff
+Gamma Poisoning
+Abomination can apply Gamma Poison Effects, which last 2 turns and behave like Poison, but also reduce the target’s damage dealt by 10
+Passive
+Monstrous Wrath
++50% status chance
+3 turn cooldown
+80
+Grotesque Rage
+If the target has Gamma Poison, do +15 damage and apply Weakness: 15 for 1 turn
+4 turn cooldown
+80
+Hulk (Maestro)
+HP: 240/240
+Abilities:
+Intimidation
+Apply a non-stacking Intimidate Effect to the target and self, Provoking each into attacking the other and reducing damage dealt by 10
+60
+Cornered Animal
+While at or below 80 health, Maestro cannot apply status effects but does +40 damage on all attacks
+Passive
+Older and Wiser
+Maestro is immune to Terror and Control
+Passive
+Retaliation
+Becomes usable for 1 turn after being attacked by an Intimidated enemy.
+Apply Shatter for 1 turn
+100
+Exploitation
+Remove all Intimidate Effects from self and the target, dealing +30 damage for each removed
+Attack
+Leader (Classic)
+HP: 200/200
+Abilities:
+So Predictable
+Apply Daze, Daze to enemy for 1 turn.
+2 turn cooldown.
+Debuff
+Escape Plan
+A chosen ally Protects Leader for 1 turn
+4 turn cooldown
+Defence
+Master Plan
+On turn start, gain 1 Genius. For every 200 max health enemies had at the start of the fight, raise the Genius required by Gamma Genius by 1.
+Passive
+Backup Plan
+When an enemy fails to apply a status effect, Leader gains Safeguard for 1 turn. If he already had it, he gains Speed for 1 turn. If he already had it, he gains Evade
+Passive
+Gamma Genius
+If self has 2 Genius, win the game.
+Utility
+Zzzax (Classic)
+HP: 240/240
+Abilities:
+Zap
+N/A
+45
+Incinerating Touch
+3 turn cooldown
+100
+Electrifying Presence
+At the start of the fight, gain a Shock: 20 Aura
+Passive
+Sentient Electric Field
+Zzzax is immune to Bleed, Poison, and Persuaded. Zzzax takes no damage from Wither.
+When gaining Shock, instantly convert it to a Regen Effect with equal strength and duration
+Passive
+Psionic Absorption
+On kill, gain +15 max health, recover up to 15 lost health, and do +15 damage on all attacks for the rest of the fight.
+Enemies killed by Zzzax cannot be Resurrected
+Passive
+3.4: Avengers Assemble.
+Thor (Thor Odinson)
+HP: 240/240
+Abilities:
+Hammer Slam
+N/A
+40
+Thunderbolt
+100% chance to apply Shock: 20 for 2 turns
+2 turn cooldown
+40
+God of Thunder
+Thor is immune to Control and Wither.
+Thor’s attacks do +20 damage to Shocked enemies
+Passive
+Hammer Throw
+3 turn cooldown
+100
+Call the Storm
+Channelled
+AoE
+Apply Shock: 65 for 1 turn
+5 turn cooldown
+Debuff
+Ant-Man (Scott Lang)
+HP: 220/220
+Abilities:
+Ant Uppercut
+50% chance to Steal a random buff
+40
+Pym Particle Disk
+100% chance to apply Debilitate: 15 for 1 turn
+3 turn cooldown
+80
+Ant Infestation
+100% chance to apply Amplify: 15 to all Weakness, Target, and Debilitate debuffs on the target (separate)
+3 turn cooldown
+80
+Ant Swarm
+100% chance to Extend a chosen non-damaging debuff on the target (excluding Stun) by 1 turn
+4 turn cooldown
+80
+Tiny Takedown
+On kill, spread all non-damaging debuffs on the target (excluding Stun) to their allies
+4 turn cooldown
+80
+Giant-Man (Hank Pym)
+HP: 240/240
+Abilities:
+Giant Slam
+N/A
+45
+Bug Squashing
++50% status chance
+3 turn cooldown
+100
+Growing Pains
+At the start of the fight, gain a Mighty Blows Effect. While active, attacks also have a separate 50% chance to Nullify a Fortify buff
+Passive
+Goliath Stomp
+AoE
+4 turn cooldown
+60
+Maximum Size
+Gain Intensify: 20, Bulwark, and Snare for 2 turns, and take -10 damage from all sources for 2 turns
+5 turn cooldown
+Buff
+Wasp (Janet Van Dyne)
+HP: 220/220
+Abilities:
+Bioenergy Blast
+100% chance to apply Target: 10 for 1 turn
+35
+Distracting Sting
+100% chance to apply Provoke for 1 turn and gain Evade (together)
+2 turn cooldown
+70
+Sting Like A Wasp
+On Evade, 100% chance to apply Target: 10 to the attacker for 1 turn
+Passive
+Inspiration
+100% chance to apply Recovery: 15 and Fortify: 15 to self and all allies for 1 turn (together)
+3 turn cooldown
+Buff
+Wasp Sting
+100% chance to apply Amplify: 10 to all Targets on the target and Extend them by 1 turn (together)
+4 turn cooldown
+100
+Vision (Classic)
+HP: 200/200
+Abilities:
+Solar Beam
+N/A
+50
+Density Strike
+Quick
+With Density: Light, apply Disrupt for 1 turn
+With Density: Heavy, apply Shatter
+2 turn cooldown
+80
+Synthezoid Physiology
+Vision is immune to Bleed, Poison, and Copy. Vision takes no damage from Wither
+Passive
+Density: Light
+Unbound
+Remove all Resistance and Evasion from self. Gain an Evasion Effect
+2 turn cooldown
+Other
+Density: Heavy
+Unbound
+Remove all Resistance and Evasion from self. Gain a Resistance: 15 Effect
+2 turn cooldown
+Other
+Hawkeye (Clint Barton)
+HP: 230/230
+Abilities:
+Arrow Stab
+50% chance to apply Bleed: 20 for 1 turn
+35
+Sonic Arrow
+100% chance to apply Debilitate: 20 for 1 turn
+Debuff
+I Never Miss
+Hawkeye’s attacks ignore Evade and Blind
+Passive
+Rocket Arrow
+100% chance to apply a Placebo debuff for 2 turns
+3 turn cooldown
+90
+EMP Arrow
+100% chance to apply Vulnerable for 1 turn and interrupt the target’s Channelled ability (together)
+4 turn cooldown
+110
+Black Widow (Classic)
+HP: 220/220
+Abilities:
+Flying Kick
+N/A
+45
+Espionage
+Multitarget
+Steal 1 chosen buff from an enemy and grant it to a chosen ally
+2 turn cooldown
+Other
+Sabotage
+When attacking a Stunned enemy, Empower their next ability to have -100% status chance
+Passive
+Acrobatic Takedown
+On kill, Steal all of the target’s buffs and randomly transfer them to Black Widow’s allies
+4 turn cooldown
+100
+Widow’s Sting
+100% chance to apply Paralyse and Shock: 50 for 2 turns (together)
+5 turn cooldown
+Debuff
+Ronin (Clint Barton)
+HP: 230/230
+Abilities:
+Ruthless Slash
+100% chance to apply Bleed: 5 for 3 turns
+35
+Exposing Blow
+100% chance to apply Vulnerable for 2 turns
+3 turn cooldown
+70
+No Mercy
+Ronin has +50% crit chance against enemies with Bleed.
+On kill, gain a Precision Effect
+Passive
+Relentless Assault
+Multihit
+If the target dies before the final hit, continue the attack on a random enemy
+4 turn cooldown
+30+30+30
+No Escape
+Ronin’s attacks ignore Defence if the target’s health is below 90
+Passive
+3.5: Young Avengers.
+Wiccan (Classic)
+HP: 220/220
+Abilities:
+Chain Lightning
+AoE
+Apply Shock: 10 for 1 turn
+3 turn cooldown
+50
+Dispel
+100% chance to Purify a random debuff from self and all allies (together)
+3 turn cooldown
+Other
+Magical Barrier
+Channelled
+100% chance to apply a Aegis Effect to self and all allies for 1 turn (together). Enemies cannot apply status effects to characters with Aegis
+3 turn cooldown
+Other
+Restore
+100% chance to apply Mend: 60 to self and all allies (together)
+3 turn cooldown
+Heal
+Invigorate
+100% chance to apply Drain: Half to self and all allies for 1 turn (together)
+3 turn cooldown
+Heal
+Hulkling (Modern)
+HP: 240/240
+Abilities:
+Shapeshift Slam
+N/A
+40
+King’s Decree
+Copy all Intensify and Resistance on the enemy team
+Other
+Metamorphic Adaptation
+After being attacked, gain a Resistance: 10 Effect for 5 turns. On attack, gain an Intensify: 10 Effect for 5 turns
+Passive
+King of Space
+Choose one effect:
+Gain 2 Resistance: 5 Effects for 5 turns.
+Gain 2 Intensify: 10 Effects for 5 turns
+Buff
+Star Sword Strike
+If Hulkling has 3 or more Intensify, ignore damage reduction. If Hulkling has 3 or more Resistance, apply Daze for 2 turns
+35
+Iron Lad (Classic)
+HP: 220/220
+Abilities:
+Repulsor Burst
+Reduce Iron Lad’s cooldowns by 1 turn
+50
+Repulsor Shield
+At the start of the fight, make self or a chosen ally immune to Steal for the rest of the fight
+Passive
+Neurokinetic Armour
+At the start of the fight, apply Reflect: Half to self or a chosen ally
+Passive
+Deflector Systems
+Whenever Iron Lad or one of his allies activates Reflect, apply Mend to them with strength equal to half the damage Reflected
+Passive
+Upgrade
+Channelled
+Apply Safeguard and Reflect: Full to self or a chosen ally for 1 turn
+3 turn cooldown
+Buff
+Patriot (Elijah Bradley)
+HP: 230/230
+Abilities:
+Heroic Charge
+Purify a random debuff from Patriot and all Steadfast allies
+50
+Steadfast Protector
+Protect a chosen ally for 1 turn, and apply a Steadfast Effect to them for 2 turns
+3 turn cooldown
+Defence
+Super Soldier Blood
+Patriot is immune to Paralyse.
+Debuffs on Patriot have -1 duration
+Passive
+Hold the Line
+When a Steadfast ally would gain a debuff, Patriot gains it instead
+Passive
+Unbeatable Spirit
+Channelled
+Apply Immortality and a Steadfast Effect to self and all allies for 1 turn
+5 turn cooldown
+Buff
+Cassie Lang (Stature)
+HP: 230/230
+Abilities:
+Towering Strike
+Reduce the target’s max health by 20
+40
+Size Matters
+If Stature’s max health is greater than the target’s, reduce the target’s max health by half the difference
+2 turn cooldown
+70
+Standing Tall
+On Evade, Stature increases her max health by 20
+Passive
+Pym Particle Activation
+When self or an ally consumes an Evade, apply Mend: 35 to them
+Passive
+The Biggest Hero
+Gain Taunt and 2 Evade
+3 turn cooldown
+Defence
+Hawkeye (Kate Bishop)
+HP: 220/220
+Abilities:
+Sure Shot
+N/A
+35
+Take Aim
+100% chance to gain 2 Precision buffs for 1 turn (separate)
+Buff
+Expert Archer
+Hawkeye’s attacks ignore Evade.
+Hawkeye is immune to Disrupt and Undermine.
+On turn, gain Precision
+Passive
+Boomerang Arrow
+Apply a Countdown: 75 Effect for 1 turn.
+The Countdown damage has crit chance and crit damage equal to Hawkeye’s at the time of application
+3 turn cooldown
+Attack
+Bullseye
++50% crit damage
+3 turn cooldown
+60
+America Chavez (Modern)
+HP: 240/240
+Abilities:
+Power Stomp
+100% chance to apply Provoke and Weakness: 35 for 1 turn (together)
+35
+Starstruck
+Apply a Starstruck Effect for 2 turns
+35
+Dimensional Dash
+After a Starstruck enemy attacks America, she is Banished for 1 turn. When America would skip her turn due to Banish, she instead removes it, gains Intensify: 35 for 1 turn, and takes a turn
+Passive
+Shooting Star
+Gain Banish and Safeguard for 1 turn and Mighty Blows for 2 turns
+3 turn cooldown
+Other
+Star Burst
+Usable while America is below 100 health
+Channelled
+80
+3.6: Mercs For Hire.
+<Bullseye (Classic)
+HP: 230/230
+Abilities:
+Throwing Knife
+-50% crit chance
+35
+Lethal Precision
+Bullseye’s base crit chance is 100%, but his critical hits ignore crit damage. When one of Bullseye’s attacks would fail to crit, it does extra damage proportionate to his crit damage
+Passive
+Card Trick
+Quick
+100% chance to apply Bulwark for 2 turns
+3 turn cooldown
+70
+Trickshot
+-50% crit chance
+3 turn cooldown
+70
+Killshot
+On kill, gain a Ferocity Effect
+4 turn cooldown
+75
+Taskmaster (Classic)
+HP: 230/230
+Abilities:
+Photographic  Reflexes
+At the start of the fight, replace this with a Memory Bank ability of of your choice
+Passive
+Photographic  Reflexes
+At the start of the fight, replace this with a Memory Bank ability of of your choice
+Passive
+Master Combatant
+Taskmaster’s attacks ignore Evade and cannot be counterattacked
+Passive
+Photographic  Reflexes
+At the start of the fight, replace this with a Memory Bank ability of of your choice
+Passive
+Photographic  Reflexes
+At the start of the fight, replace this with a Memory Bank ability of of your choice
+Passive
+Taskmaster’s Memory Bank
+Deadly Lunge
+100% chance to gain Precision
+35
+Take Aim
+100% chance to gain 2 Precision for 1 turn (separate)
+Buff
+Bullseye
++50% crit damage
+3 turn cooldown
+60
+Dominating Blow
+100% chance to gain Ferocity. On kill, take a bonus turn
+3 turn cooldown
+60
+Blindside
+100% chance to apply Provoke for 1 turn and gain Evade (together)
+3 turn cooldown
+90
+Soviet Slam
+100% chance to apply Disarm for 1 turn
+3 turn cooldown
+90
+Shield Bash
+100% chance to apply Stun
+3 turn cooldown
+90
+Ruthless Slash
+100% chance to apply Bleed: 5 for 3 turns
+35
+Katana Slash
+100% chance to apply Bleed: 20 for 3 turns
+Debuff
+Flashing Blade
+100% chance to apply Bleed: 40 for 3 turns
+3 turn cooldown
+Debuff
+Bullet Spray
+AoE
+35
+Bombs and Bullets
+AoE
+Randomly deal 35-70 damage to each target and randomly take 15-50 damage
+Attack
+Slice and Dice
+AoE
+3 turn cooldown
+50
+Grapnel Kick
+On kill, reduce self and all allies’ cooldowns by 1 turn
+3 turn cooldown
+80
+Sabretooth (Classic)
+HP: 240/240
+Abilities:
+Primal Pounce
+If the target Evades this attack, repeat it
+45
+Wild Heart
+On attack, gain Regen: 15 for 2 turns
+Passive
+Untamed Beast
+Sabretooth’s attacks do extra damage equal to the target’s Resistance strength
+Passive
+Claw Rake
+Quick
+If the target has Barrier, apply Bleed for 1 turn with strength equal to half its value
+2 turn cooldown
+80
+Block This, Runt
+If the target activated Guard, apply Bleed for 1 turn with strength equal to half its value
+2 turn cooldown
+80>
+148: Ghost (Classic)
+Health: 200/200
+Abilities:
+“Spectral Strike”
+Prowess (Invisible): Apply Extend -5 (Buffs) to enemy for 1 effect.
+35
+“Undermine”
+Prowess (Invisible): Apply Extend -1 (Buffs) to enemy for all effects.
+35
+“Disappear”
+Unbound.
+100% chance to apply Invisible to self for 1 turn.
+3 turn cooldown.
+Buff
+“Ghost In The Machine”
+While Invisible, self gains Enigmatic and self gains Immunity: Extend.
+Passive
+“Intangible Assault”
+Exploit (no Buffs): Might 30.
+5 turn cooldown.
+90
+149: Crossbones (Classic)
+Health: 240/240
+Abilities:
+“Open Fire”
+Defiance 30: 100% chance to apply Tenacity 5 to self for 1 turn.
+30
+“Overpower”
+Self loses 60 health.
+60
+“Payback”
+Defiance 20: Might: 5.
+30
+“Determination”
+On turn start, 100% chance to apply Purify to self for 1 effect.
+Passive
+“Wrath”
+On lethal damage, 100% chance to apply Immortality to self for 1 turn.
+Passive
+150: Omega Red (Classic)
+Health: 240/240
+Abilities:
+“Tentacle Lash”
+Apply Wither 0 to enemy for 3 turns.
+30
+“Coil Crush”
+Apply Amplify 5 (Wither) to enemy for all effects.
+30
+“Death Spores”
+Immunity: Afflicted, Neutralize, Disarm.
+On attacked, apply Wither 0 to enemy for 3 turns.
+Passive
+“Death Factor”
+On turn end, self loses 25 health. On attack (enemy has Wither), enemy loses 15 health and apply Mend 15 to self.
+Passive
+“Carbonadium Carnage”
+Unbound.
+Choose one effect:
+Empower “Tentacle Lash”: Chain: 1.
+Empower “Coil Crush”: Chain: 1.
+2 turn cooldown.
+Utility
+3.7: Greatest Villains.
+Apocalypse (Classic)
+HP: 240/240
+Abilities:
+The First One
+Ignores Defence
+45
+Final Judgement
+Gain 2 Focus Effects for 1 turn
+35
+Total Molecular Control
+Apocalypse’s max health cannot be decreased. When Apocalypse gains Bleed, Poison, Shock, Wither, or Burn, he also gains a Regen Effect with equal strength and duration
+Passive
+Horseman of Apocalypse
+At the start of the fight, choose an ally to gain +20 max HP and become immune to max HP reduction
+Passive
+Survival of the Fittest
+On any character’s turn, 50% chance for the character with the lowest max HP to take 10 Elusive damage
+Passive
+Kang (Classic)
+HP: 230/230
+Abilities:
+Future Weaponry
+Ignores Guard
+50
+Chrono Shield
+Sealed: 1
+The target becomes immune to Other status effects for 1 turn
+3 turn cooldown
+Other
+Time Chair
+At the start of the fight, take a turn. Kang is immune to Banish, Rewind, and Stasis
+Passive
+Rewind
+Apply a Rewind Effect to the target for 1 turn. On expiry or death, undo all changes made to their health bar while active
+3 turn cooldown
+Other
+Stasis
+Apply a Stasis Effect to the target for 1 turn. While active, their cooldowns and status effects do not tick down
+3 turn cooldown
+Other
+Dormammu (Classic)
+HP: 240/240
+Abilities:
+Dark Rain
+AoE
+45
+The Dread One
+On fight start, apply Invisible Effect to self for 2 turns.
+Passive
+Endless Legions
+On ally death, Summon a Mindless One
+Passive
+Dark Sacrifice
+100% chance to apply Taunt to a chosen ally for 1 turn. If they die while it’s active, apply Regen: 40 for 1 turn to self and all allies
+3 turn cooldown
+Defence
+Impending Doom
+Sealed: 1
+AoE
+Channelled
+Apply Target: 40 for 1 turn
+5 turn cooldown
+Debuff
+Mindless One (Summon)
+HP: 80/80
+Abilities:
+Eye Beam
+N/A
+50
+Batter
++50% status chance
+35
+Unfeeling Creature
+Mindless One’s max health cannot be decreased. Mindless One is immune to Bleed, Poison, Provoke, Terror, Persuaded, and Control
+Passive
+Abyssal Stare
+On Summon, gain a Weakness: 15 Aura
+Passive
+Mephisto (Classic)
+HP: 230/230
+Abilities:
+Call Flame
+Apply a Burn: 40 Effect for 1 turn
+Other
+King of Hell
+Mephisto takes no damage from Burn and takes -15 damage for each Burn on him
+Passive
+Hellfire Inferno
+Apply a Burn: 0 Effect to self for 2 turns and gain a Burn: 30 Effect Aura for 2 turns
+3 turn cooldown
+Other
+Soul Contract
+Sealed: 1
+Single-use
+A chosen character is restored to full health. After their next two ability uses or attacks, they die
+Other
+Devil’s Bargain
+Sealed: 1
+Single-use
+A chosen character does +40 damage on all attacks but sacrifices 80 health after attacking
+Other
+Magneto (Classic)
+HP: 230/230
+Abilities:
+Magnetised Projectiles
+Apply Bleed: 45 for 1 turn
+Debuff
+Magnetic Field
+Magneto takes no damage from Shock, Bleed, or Burn
+Passive
+Master of Magnetism
+If one of Magneto’s Bleeds would fail to apply due to a Bleed immunity, he does damage equal to its aggregate strength instead. Magneto is immune to Control
+Passive
+Magnetic Vortex
+Apply Wound and Bleed: 50 for 2 turns
+3 turn cooldown
+Debuff
+Magnetic Mayhem
+AoE
+Apply Wound and Bleed: 70 for 1 turn
+5 turn cooldown
+Debuff
+Count Nefaria (Classic)
+HP: 240/240
+Abilities:
+Ionic Beam
+N/A
+60
+Devastating Strike
+2 turn cooldown
+90
+Supercharged Form
+Count Nefaria takes -10 damage from all sources. When attacked, gain a Target: 20 Effect for 2 turns
+Passive
+Overwhelming Power
+Count Nefaria’s attacks ignore Evade and damage reduction. Disarms on Count Nefaria have -1 duration
+Passive
+Earth Shattering Blow
+Channelled
+3 turn cooldown
+120
+Count Nefaria (Modern)
+HP: 240/240
+Abilities:
+Ionic Explosion
+AoE
+Ignores Disarm
+60
+Energy Reserves
+On turn end, lose 80 health, even if Stunned
+Passive
+Invulnerable Body
+Count Nefaria takes -50 damage from all sources and is immune to Heal, Defence, and Wither
+Passive
+Ionic Vampire
+On turn end, all allied Thralls lose 40 health and Count Nefaria recovers missing health equal to the amount lost. At the start of the fight, use Ionic Thralls
+Passive
+Ionic Thralls
+Multiuse: 1
+Summon an Atlas Thrall or Wonder Man Thrall (max 1 of each)
+Other
+Atlas Thrall (Summon)
+HP: 80/80
+Abilities:
+Gigantic Charge
+N/A
+40
+Intimidate
+100% chance to apply Terror for 1 turn
+30
+Energy State
+Atlas is immune to Bleed, Poison, and Wither
+Passive
+Ionic Thrall
+Atlas is immune to Control and Persuaded
+Passive
+Wonder Man Thrall (Summon)
+HP: 80/80
+Abilities:
+Ionic Burst
+AoE
+30
+Energy Flare
+100% chance to apply Weakness: 40 for 1 turn
+Debuff
+Energy State
+Wonder Man is immune to Bleed, Poison, and Wither
+Passive
+Ionic Thrall
+Wonder Man is immune to Control and Persuaded
+Passive
+Graviton (Classic)
+HP: 230/230
+Abilities:
+Crushing Force
+Does +5 damage for each ability the target has on cooldown
+40
+Gravity Control
+Reduce the cooldowns of all of a chosen ally’s abilities that are currently on cooldown by 1 turn
+4 turn cooldown
+Other
+Weight of the World
+All of the target’s abilities that are on cooldown have their cooldowns increased by 1 turn
+4 turn cooldown
+100
+Singularity
+Increase the base cooldowns of all of the target’s abilities by 1 turn for the rest of the fight
+4 turn cooldown
+100
+Gravity Well
+Channelled
+Apply a Stun Effect for 1 turn to all enemies except the target
+4 turn cooldown
+Other
+3.8: Squadron Supreme.
+Hyperion (Classic)
+HP: 240/240
+Abilities:
+Super Strength
+Ignores Defence
+45
+Super Speed
+When an ally begins Channeling an ability, apply Taunt, Guard: 40 to self for 1 turn.
+Passive
+Impervious
+Hyperion is immune to Bleed, Poison, and Wither. Hyperion takes no extra damage from critical hits
+Passive
+I’ll Take The Hits
+Gain Taunt and Resistance: 30 for 1 turn
+3 turn cooldown
+Defence
+Atomic Vision
+AoE
+Apply Target: 30 for 1 turn
+5 turn cooldown
+Debuff
+Nighthawk (Classic)
+HP: 230/230
+Abilities:
+Precise Strikes
+N/A
+45
+Smoke Bomb
+Choose an ally’s ability that is on cooldown, and set its cooldown to 2 turns. Then Seal Smoke Bomb for a number of turns equal to the ability’s base cooldown
+Other
+Titanium Talons
+Choose an enemy’s ability that is on cooldown, and set its cooldown to 3 turns
+4 turn cooldown
+100
+Grapnel Kick
+On kill, reduce self and all allies’ cooldowns by 1 turn
+4 turn cooldown
+80
+Tactical Support
+Reduce all allies’ cooldowns by 1 turn
+4 turn cooldown
+Other
+Power Princess (Modern)
+HP: 240/240
+Abilities:
+Shield Slash
+50% chance to apply Bleed: 20 for 1 turn
+35
+Call to Arms
+If self and all allies are all debuffed, Purify a random debuff on self and all allies. If self and all allies have no debuffs, all allies perform an Assist on the target
+2 turn cooldown
+Other
+Utopian Physiology
+Power Princess is immune to Control, Wither, and Paralyse
+Passive
+Warrior Training
+On attack and when attacked, transfer a random debuff on self to the target/attacker
+Passive
+Utopian Might
+Extend a random non-damaging debuff on the target (excluding Stun) by 1 turn
+3 turn cooldown
+90
+Doctor Spectrum (Classic)
+HP: 220/220
+Abilities:
+Prism Blast
+Ignores Shield
+40
+Hard Light Smash
+Quick
+Remove the target’s Shield
+3 turn cooldown
+90
+Light Barrier
+Every second turn, apply Shield: 50 to self and all allies
+Passive
+Prism Protection
+When self or an ally drops below 90 health, apply Shield: 50 to them (max once per character)
+Passive
+Power Prism’s Might
+Multitarget
+Increase self or a chosen ally’s Shield by 50 and then deal damage to an enemy equal to twice the amount increased
+4 turn cooldown
+Attack
+Blur (Modern)
+HP: 220/220
+Abilities:
+Supersonic Strikes
+AoE
+20
+Need For Speed
+Unbound
+100% chance to gain Precision
+Buff
+Gift of Speed
+Whenever Blur gains Precision, he also gains Ferocity for 1 turn and Speed for 2 turns. Blur is immune to Nullify and Steal
+Passive
+Fist Flurry
+AoE
+3 turn cooldown
+30
+Fastest Man Alive
+AoE
+If Blur’s crit chance is at or above 100%, this attack always crits
+5 turn cooldown
+40
+3.9: Guardians of the Galaxy.
+Rocket Raccoon (Modern)
+HP: 220/220
+Abilities:
+Rocket Rifle
+Extend a random Intensify buff on self by 1 turn
+35
+Reload
+Multiuse: 3
+Activate Tinkering
+Buff
+Tinkering
+On turn or when activated: if Rocket has no Intensify buffs, gain Intensify: 5 for 5 turns. Otherwise, increase the strength of all Intensify buffs on Rocket by 5 and reduce their duration by 1 turn.
+Rocket is immune to Steal
+Passive
+Furrocity
+Quick
+Activate Tinkering
+3 turn cooldown
+90
+Maximum Damage
+Do extra damage equal to the strength of Rocket’s Intensify buffs
+5 turn cooldown
+100
+Groot (Modern)
+HP: 240/240
+Abilities:
+Root Swipe
+50% chance to apply Provoke for 1 turn
+35
+Healing Spores
+All allies gain Regen: 20 for 2 turns
+Heal
+Bloom
+Self and all allies gain Recovery: 15 for 1 turn
+2 turn cooldown
+Heal
+Overgrowth
+Gain Taunt and Regen: 60 for 1 turn
+3 turn cooldown
+Defence
+I Am Groot
+Groot is immune to Bleed and Poison but takes +15 damage from Burn.
+On taking lethal damage, Use Healing Spores and Transform (Greater) into Groot (Baby), even if Stunned
+Passive
+Groot (Baby)
+HP: 60/60
+Abilities:
+Growth Spurt
+Channelled
+Transform (Greater) into Groot (Classic)
+Other
+Moral Support
+Apply Confidence: 15 to a chosen ally
+Heal
+Noble Sacrifice
+Apply a Protect Effect to a chosen ally
+Other
+I Am Groot
+Groot is immune to Bleed and Poison but takes +15 damage from Burn. 3 turns after Transforming, Transform (Greater) into Groot (Classic), even if Stunned
+Passive
+Mantis (Classic)
+HP: 220/220
+Abilities:
+Pinpoint Strike
+100% chance to apply an Unbalanced Effect for 1 turn, reducing crit damage by 50%
+40
+Vital Strike
+Choose one of the target’s abilities that’s on cooldown. 50% chance to apply a 1 turn disable debuff based on its type
+40
+Deadly Hands
+100% chance to Seal  one the target’s abilities for 1 turn
+2 turn cooldown
+70
+Meditation
+Purify all debuffs from self and increase status chance by +50% for the rest of the fight
+Other
+Celestial Madonna
+After dropping to or below 120 health for the first time, use Meditation, even if Stunned
+Passive
+Mantis (Modern)
+HP: 230/230
+Abilities:
+Kick
+N/A
+50
+Panic
+Control
+Empower a chosen ally’s next attack to apply Terror and Target: 10 for 1 turn
+Other
+Soothe
+Control
+Apply Amplify: -20 to all of a chosen ally’s damaging status effects, and apply Regen: 15 for 2 turns
+Heal
+Sleep
+Control
+The chosen character gains a Sleep Effect for 1 turn, Paralysing them and making them untargetable. If allied, they also gain Regen: 45 for 2 turns
+2 turn cooldown
+Other
+Empathy
+Control
+Apply Mend: 35 to self and a chosen ally, and swap healthbars
+2 turn cooldown
+Heal
+Moondragon (Classic)
+HP: 220/220
+Abilities:
+Psionic Assault
+AoE
+100% chance that each enemy performs an Assist on another (separate)
+2 turn cooldown
+Other
+Mental Invasion
+Choose one effect to have a 100% chance to apply:
+Terror for 2 turns
+Provoke for 1 turn
+40
+Psychic Protection
+100% chance to apply a Guidance Effect to an ally for 1 turn, preventing their Channelling from being interrupted
+Other
+Psychic Discipline
+Moondragon and her allies are permanently immune to Control. On attack or attacked, gain 1 Corruption (C)
+Passive
+Dragon’s Corruption
+If C is over 4, Transform into the Dragon of the Moon
+Other
+Moondragon (Dragon of the Moon)
+HP: 220/220
+Abilities:
+Primeval Power
+Do 35 damage to all other characters
+Attack
+Rampaging Darkness
+Random Target
+This attack can target allies.
+Repeat this attack
+50
+Scent of Death
+The Dragon of the Moon is immune to Persuaded.
+On kill, regain missing health equal to the attack’s base damage and do +5 damage on all attacks for the rest of the fight
+Passive
+Yondu (Classic)
+HP: 230/230
+Abilities:
+Quick Shot
+Always targets the enemy with the most missing health
+30
+Mystic Sense
+Yondu can target untargetable enemies
+Passive
+Centaurian Archery
+Yondu’s attacks ignore Evade.
+Yondu’s attacks do +5 damage for every 40 missing health the target has
+Passive
+Arrow Barrage
+Multihit
+3 turn cooldown
+30+30+30
+Yaka Assault
+Chain
+3 turn cooldown
+80
+Yondu (Modern)
+HP: 220/220
+Abilities:
+Yaka Strike
+Multihit
+5+35
+Boarding Party
+Summon a Ravager Master-at-Arms or a Ravager Gunner
+Other
+Ravager’s Ruse
+When an enemy would Steal a buff from Yondu, he instead keeps it and they gain a Placebo buff and Countdown: 20 with equal duration instead
+Passive
+Yaka Attacka
+Multihit
+3 turn cooldown
+5+45+45
+Doublecross
+Quick
+The target Steals all of Yondu’s buffs.
+Does +10 damage for each buff on the target
+4 turn cooldown
+75
+Ravager Master-at-Arms (Summon)
+HP: 70/70
+Abilities:
+Cutlass Swipe
+100% chance to apply Bleed: 35 for 1 turn
+Debuff
+Slag Blast
+Apply Focus to Yondu for 1 turn
+25
+Seasoned Fighter
+On Summon, apply Mighty Blows to Yondu for 3 turns
+Passive
+Ravager Gunner (Summon)
+HP: 70/70
+Abilities:
+Full Blast
+N/A
+35
+Heavy Artillery
+Apply Speed to Yondu for 2 turns
+25
+Improvised Ordnance
+On Summon, apply Intensify: 5 to Yondu for 3 turns
+Passive
+Nova (Richard Rider)
+HP: 240/240
+Abilities:
+Lightspeed Strike
+Ignores Defence
+Gain Guard: 20 for 1 attack
+40
+Nova Burst
+Multiuse: 4
+Requires 1 N for each use.
+Consumes 1 N
+65
+Xandar Worldmind
+Channelled
+Gain 1 N and Purify all debuffs from self
+Other
+Nova Prime
+Nova is immune to Persuaded.
+When an ally is attacked, gain a Nova Surge (N) (max once per attack). Max 5 N
+Passive
+Supernova
+Requires 5 N to use.
+Consumes 5 N.
+AoE
+This attack cannot miss
+200
+Nova (Sam Alexander)
+HP: 230/230
+Abilities:
+Finger Laser
+Ignores Disarm.
+Gain 1 S
+45
+Nova Punches
+Gain 2 S
+2 turn cooldown
+80
+Human Rocket
+On turn, gain 1 Speed (S). Max 5. While at 5 S, Nova is immune to debuffs
+Passive
+Flyby
+Gain 1 S.
+100% chance to apply Vulnerable for 1 turn
+3 turn cooldown
+90
+Lightspeed Collision
+Requires 5 S to use.
+Consumes 5 S.
++50% crit chance if the target is Vulnerable.
++50% crit damage
+120
+Adam Warlock (Modern)
+HP: 200/200
+Abilities:
+Karmic Staff
+Interrupt the target’s Channelled ability
+50
+Quantum Magic
+Apply any Heal status effect to apply to ally for 2 turns with strength 25.
+Heal
+Soul Gem Bond
+Desc.
+Type.
+Avatar of Life
+Desc.
+Type.
+Rebirth Cocoon
+3 ally turns after dying, Resurrect with full health and a random static buff (excluding Immortality).
+Passive
+3.10: Deicide.
+Hercules (Classic)
+HP: 240/240
+Abilities:
+Adamantine Mace
+N/A
+55
+Pankration Prowess
+Apply Provoke for 1 turn. The target’s next single target attack is Empowered to do +55 damage
+Debuff
+Love of Battle
+When attacked by an enemy he Provoked, Hercules takes -55 damage and gains an Intensify: 5 Effect and a Resistance: 5 Effect
+Passive
+Son of Zeus
+Hercules is immune to Bleed and Terror, and takes no damage from Wither
+Passive
+God of Strength
+Becomes usable for 1 turn after Hercules survives an attack that would do 100 or more damage
+125
+Thor (Jane Foster)
+HP: 240/240
+Abilities:
+Mjolnir’s Might
+100% chance to apply Amplify: 10 to the target’s Shock debuffs
+35
+Thunderous Might
+100% chance to gain Focus and Immortality for 2 turns (separate)
+Buff
+Lightning Storm
+AoE
+100% chance to apply Shock: 25 for 2 turns (separate)
+3 turn cooldown
+Debuff
+Flash of Lightning
+Quick
+On attack, 50% chance to apply Shock: 5 for 1 turn
+Passive
+Goddess of Thunder
+Thor is immune to Wither. While Thor has Immortality, she is immune to Other status effects
+Passive
+Heimdall (Classic)
+HP: 230/230
+Abilities:
+Hofund Slash
+N/A
+50
+Vigilance
+When an ally gains a buff, 50% chance to Extend it by 1 turn
+Passive
+All Seeing
+Heimdall is immune to Wither. While Heimdall is alive, he and his allies ignore Invisible
+Passive
+Foresight
+Apply a Cleanse Effect to self and all allies. When receiving a debuff, Cleanse is removed to Purify it
+Other
+Call Bifrost
+Channelled
+Gain Guard: 50 for 2 attacks and Banish all allies for 1 turn. On expiry, they gain a Cleanse Effect and 2 random Myriad buffs for 1 turn
+5 turn cooldown
+Other
+Hela (Classic)
+HP: 230/230
+Abilities:
+Nightsword
+Ignores Immortality
+50
+Blades of Hel
+AoE
+Does +15 damage to Summons
+3 turn cooldown
+50
+Hand of Glory
+Channelled
+This attack ignores Wither immunity.
+Apply a Wither: 100 Effect for 1 turn
+3 turn cooldown
+Other
+Undead Army
+Channelled
+Summon all dead Summons as allies with 40 health
+Other
+Queen of the Dead
+Hela is immune to Wither.
+Enemy characters cannot be Resurrected
+Passive
+Odin (Classic)
+HP: 240/240
+Abilities:
+Odinsleep
+On fight start, apply Stun Effect to self for 2 turns.
+While self has Stun, gain Enigmatic. When losing a debuff (Stun), apply Safeguard to self.
+Passive
+King of Asgard
+Immunity: Wither, Immortality. When gaining a buff, apply Extend to it for 1 effect.
+Passive
+Gungnir Gouge
+Prowess 1 (Buffs): This attack does additional damage equal to 10.
+50
+Odin’s Blessing
+Channelled
+If Odin has any Effects from King of Asgard, apply them (as buffs) to all allies for 2 turns
+Buff
+Allfather’s Might
+Channelled
+Resurrect all dead allies with half health
+Heal
+Knull (Classic)
+HP: 240/240
+Abilities:
+All-Black Stab
+Apply 2 Placebo debuffs
+50
+Living Abyss
+AoE
+Apply a Placebo debuff
+Debuff
+King in Black
+When an enemy Purifies a debuff, they gain a Placebo debuff with equal duration. Immunity: Neutralize.
+Passive
+Encroaching Darkness
+Exploit 4 (Debuffs): 100% chance to apply Wound, Disrupt, Sunder to enemy for 2 turns.
+Debuff
+God of Symbiotes
+Exploit 9 (Debuffs): Summon Grendel.
+Utility
+Grendel (Summon)
+HP: 150/150
+Abilities:
+Tendril Flurry
+Multihit
+50% chance to apply a Placebo debuff for 2 turns
+15+15+15
+Dragon’s Descent
+Does +10 damage for each debuff on the target
+35
+Sentient Abyss
+Grendel is immune to Heal and Persuaded.
+When gaining Wither, instantly convert it into an Intensify Effect with equal strength and duration
+Passive
+Symbiotic Physiology
+Shocks on Grendel have +1 duration.
+If Grendel has 3 Shocks on it, remove them all and gain a Stun Effect for 1 turn
+Passive
+Gorr (Classic)
+HP: 220/220
+Abilities:
+Necroslash
+100% chance to apply Wither: 5 for 3 turns
+35
+Slicing Darkness
+100% chance to apply 2 Wither: 10 debuffs for 1 turn (separate)
+3 turn cooldown
+80
+The God Butcher
+If one of Gorr’s Withers would fail to apply due to a Wither immunity, he does damage equal to double its aggregate strength instead
+Passive
+All-Black Spawn
+On kill, flat 50% chance to Summon a Black Berserker
+Passive
+Deicide
+If the target is immune to Wither, this attack is Inescapable and ignores Evade
+3 turn cooldown
+100
+Black Berserker (Summon)
+HP: 75/75
+Abilities:
+Predatory Strike
+100% chance to apply Wither: 5 for 3 turns
+30
+Ferocious Pursuit
+Interrupt the target’s Channelled ability
+25
+Reckless Lunge
+Take 25 damage
+45
+Atum (Amon Ra)
+HP: 230/230
+Abilities:
+Supreme Blast
+Deals damage equal to a sixth of max health
+Attack
+Rising Sun
+Unbound
+Gain max health equal to half the target’s missing health. The target’s max health is reduced by half their missing health
+3 turn cooldown
+Other
+Brilliance of the Sun
+Deals damage equal to a third of max health
+3 turn cooldown
+Attack
+God of the Sun
+Amon Ra is immune to Wither. On gaining Burn, remove it and gain 10 max health
+Passive
+God-Eater’s Feast
+On kill, gain 1 Power (P). If the killed enemy was immune to Wither, gain another P. If at or above 3 P, Transform into the Demogorge
+Passive
+Atum (Demogorge)
+HP: 230/230
+Abilities:
+Feed
+Drain: Half
+Deals damage equal to a third of max health
+Attack
+Consume
+If the target is at or below 50 health, or if the target is immune to Wither and at or below 80 health, kill them.
+Ignores Immortality
+Attack
+Absolute Power
+Channelled
+Deal damage equal to half of max health
+Attack
+Gorged on Gods
+The Demogorge can’t take damage and is immune to Persuaded. On turn end, lose 1 P, even if Stunned. On kill, lose 2 P
+Passive
+Exhaustion
+When the Demogorge reaches 0 P, Transform into Amon Ra
+Passive
+3.11: Winter Guard.
+Red Guardian (Alexei Shostakov)
+HP: 230/230
+Abilities:
+Shield Charge
+N/A
+45
+Soviet Slam
+100% chance to apply Disarm for 1 turn
+3 turn cooldown
+90
+Steel Shield
+At the start of the fight and on turn, apply Guard: 25 to self for 1 attack
+Passive
+For The Motherland
+Gain Taunt for 1 turn and Guard: 35 for 2 attacks
+3 turn cooldown
+Defence
+Iron Curtain
+Apply Resistance: 20 to self and all allies for 1 turn
+3 turn cooldown
+Defence
+Darkstar (Classic)
+HP: 220/220
+Abilities:
+Darkforce Blast
+The target loses 40 health
+Attack
+Darkforce Barrier
+A chosen ally gains an Umbral Effect for 1 turn. When attacked, their attacker loses 30 health
+3 turn cooldown
+Other
+Walk Through The Shadows
+Channeled.
+Lose 80 health. Apply Mend 80 to ally.
+Heal
+Darkforce Manipulation
+When Darkstar makes herself or an enemy lose health, she applies Mend with strength equal to half the amount lost to her lowest health ally
+Passive
+Shadow Assault
+Channelled
+Siphon: 80
+3 turn cooldown
+Heal
+Ursa Major (Classic)
+HP: 240/240
+Abilities:
+Furry Assault
+Gain Counter: 20
+35
+Grizzly Strength
+Gain Counter: 50
+Buff
+Bear Armed Brawler
+When an ally is attacked, Ursa Major’s Counter buffs trigger on the attacker. When attacked, remove a Counter buff on self without it triggering
+Passive
+Ursine Temper
+When affected by Nullify or Steal, or when taking over 80 damage from an attack, gain Taunt and 3 Counter: 40 Effects for 1 turn
+Passive
+Badass Bear
+Purify all debuffs on self and gain Reflect: Half for 2 turns
+3 turn cooldown
+Other
+Crimson Dynamo (Gennady Gavrilov)
+HP: 240/240
+Abilities:
+Homing Rockets
+N/A.
+45
+Electric Flux
+100% chance to apply Fortify: 20 to self and all allies for 2 turns
+3 turn cooldown
+Buff
+Disruption Field
+100% chance to apply Bulwark to self and all allies for 2 turns (separate)
+3 turn cooldown
+Buff
+Ironclad Red Line
+100% chance to apply
+3 turn cooldown
+Buff
+Iron Will
+When gaining a Defence status effect (excluding Taunt and Protect), gain Taunt for 1 turn.
+At the start of the fight, gain a Fortify: 20 Effect
+Passive
+3.12: Animal Allies.
+Howard the Duck (Classic)
+HP: 220/220
+Abilities:
+Quack Fu
+Reduce the target’s max health by 50
+Attack
+Big Freaking Gun
+Channelled
+Reduce the target’s max health by 80
+Attack
+Shield of the Seraphim
+Howard is immune to Disarm, Suppression, and Terror, and his max health reductions are affected by damage increases and decreases
+Passive
+Just An Ordinary Duck
+While Howard has at least 2 allies, incoming attacks have a flat 50% chance to miss
+Passive
+Howard T. Duck Private Investigations
+At the start of the fight, a random enemy gains an Investigation Effect, which applies Wound for 1 turn when Howard reduces an enemy’s max health
+Passive
+Moon Girl (Classic)
+HP: 200/200
+Abilities:
+Sneeze Powder Gun
+100% chance to apply Daze for 2 turns
+Debuff
+Soda Bomb
+100% chance to apply Wound for 2 turns
+Debuff
+Brilliant Inventor
+Apply a random buff (of strength 20 or Half) to self and Devil Dinosaur for 1 turn.
+Repeat this ability
+Buff
+Inseparable Friends
+At the start of the fight, Summon Devil Dinosaur. If Moon Girl dies, so does Devil Dinosaur
+Passive
+Brain Swap
+Apply a Brain Swap Effect to Devil Dinosaur. While active, Moon Girl is Stunned
+Other
+Devil Dinosaur (Summon)
+HP: 200/200
+Abilities:
+Prehistoric  Bite
+If the target has Wound, apply Bleed: 20 for 1 turn
+40
+Devil Roar
+Siphon: 40
+If the target has Daze, repeat this attack
+3 turn cooldown
+Heal
+Cretaceous Swipe
+Choose one effect:
+Apply Provoke for 2 turns and gain Guard: 30 for 2 attacks
+Apply Terror and Target: 15 for 2 turns
+Debuff
+Inseparable Friends
+If Devil Dinosaur dies, so does Moon Girl. While Brain Swap is active, Devil Dinosaur’s status effects apply regardless of the target’s debuffs, and have double strength
+Passive
+Brain Swap
+Remove all Brain Swap Effects from self
+Other
+Lockjaw (Classic)
+HP: 200/200
+Abilities:
+Royal Escort
+Apply a Teleport Effect to self or a chosen ally. When attacked, Teleport is removed to make the attack miss
+Other
+Guard Dog
+Channelled
+Apply a Teleport Effect to self and all allies
+3 turn cooldown
+Other
+Good Boy
+When self or an ally consumes a Teleport Effect, apply Confidence: 25 to them
+Passive
+Last Minute Save
+The first time a non-summoned ally would take lethal damage from an enemy attack, apply a Teleport Effect to them first
+Passive
+Dimensional Tracking
+When Lockjaw or an ally gains a Banish debuff, instantly remove it
+Passive
+Throg (Classic)
+HP: 240/240
+Abilities:
+Frogjolnir
+Does +5 damage for every 20 HP Throg has above 120
+35
+Unfrogettable Blow
+Does +5 damage for every 15 HP Throg is missing below 120
+35
+Lightning Rod
+Choose one effect:
+Gain Immortality for 1 turn and lose 40 HP.
+Regain up to 20 lost health and gain Regen: 20 and Resistance: 10 for 2 turns
+Other
+Thunderblow
+Does +10 damage for every +5 damage granted from Frog of Thunder
+35
+Frog of Thunder
+After attacking, all attacks do +5 damage for the rest of the fight
+Passive
+Cosmo the Space Dog (Classic)
+HP: 220/220
+Abilities:
+Ruff Them Up
+Control
+AoE
+100% chance to Nullify
+40
+Fetch
+Control
+AoE
+If the target is untargetable, they’re no longer untargetable and gain Target: 20 for 1 turn
+Other
+Coordinated Comrade
+Control
+Elusive
+Extend a Stun debuff on the target by 1 turn
+Other
+Telepathic Defence
+Control
+Apply a Concealed Effect to self and all allies for 2 turns, granting immunity to Control and Nullify
+Other
+No More Mr. Nice Dog
+Control
+AoE
+Apply Paralyse for 1 turn
+3 turn cooldown
+50
+Jeff the Land Shark (Classic)
+HP: 200/200
+Abilities:
+Nom Nom
+Remove a random Other status effect from a chosen character and gain Regen: 30 for 1 turn
+Other
+No One Expects a Land Shark
+Apply 2 random non-damaging debuffs (with strength 10) for 2 turns, excluding Banish and Stun
+Debuff
+Irresistible Cuteness
+100% chance to apply Suppression for 1 turn.
+Permanently ecrease this ability’s status chance by 50%
+Debuff
+Powerful Friends
+Call all allies to perform an Assist on the target
+3 turn cooldown
+Other
+Beloved Pet
+On death, Use Powerful Friends on Jeff’s killer
+Passive
+3.13: Most Wanted 2.
+Gwenpool (Classic)
+HP: 220/220
+Abilities:
+I Hope This Works
+Randomly deal 50-100 damage and randomly take 15-50 damage
+Attack
+Bombs and Bullets
+AoE
+Randomly deal 35-70 damage to each target and randomly take 15-50 damage
+Attack
+Retcon Powers Activate
+When Gwenpool would die from self-inflicted damage, she instead takes no damage
+Passive
+Editorial Oversight
+Gwenpool takes no damage from enemy AoE abilities
+Passive
+Plot Armour
+When Gwenpool is attacked by anything other than a basic attack, a random ally becomes the target instead
+Passive
+Blue Marvel (Classic)
+HP: 240/240
+Abilities:
+Antimatter Blast
+Inescapable
+Cost: 1 A.
+65
+Antimatter Generation
+Gain 2 A
+Cost: 0 A
+Other
+Man of Marvels
+On turn, gain 1 Antimatter (A).
+Blue Marvel’s abilities have no cooldowns but require and consume A on use
+Passive
+Antimatter Reconstruction
+Apply Recovery: 15, Mend: 15, and Regen: 15 to all allies for 2 turns
+Cost: 3 A
+Heal
+Antimatter Implosion
+AoE
+Inescapable
+Does +30 damage for each A
+Cost: All A
+Attack
+Super-Adaptoid (Classic)
+HP: 240/240
+Abilities:
+Power Mimicry
+When any character uses a non-Other, non-Unbound ability, this becomes a copy of it with -1 cooldown
+Passive
+Power Mimicry
+When any character uses a non-Other, non-Unbound ability, this becomes a copy of it with -1 cooldown
+Passive
+Power Mimicry
+When any character uses a non-Other, non-Unbound ability, this becomes a copy of it with -1 cooldown
+Passive
+Super Adaptation
+Multiuse: 2
+Replace another ability with Power Mimicry
+Other
+Advanced Robotics
+Super-Adaptoid takes no damage from Wither and is immune to Bleed, Poison, and Copy
+Passive
+Thane (Classic)
+HP: 230/230
+Abilities:
+Black Hand
+Apply Wither: 20 for 3 turns
+Debuff
+Touch of Death
+Does damage equal to the aggregate strength of the target’s Wither debuffs
+2 turn cooldown
+Attack
+Amber Field
+Characters with an Amber Effect are Stunned and cannot gain status effects or take damage
+Passive
+Son of Thanos
+Amber Effects cause the target to suffer from permanent afflictions for the rest of the fight
+Passive
+A Fate Worse Than Death
+Channelled
+Apply an Amber Effect to the target for 1 turn. On expiry, they become Wounded, Shattered, and Disrupted
+Other
+Spider-Man (Symbiote)
+HP: 230/230
+Abilities:
+Web Slug
+100% chance to apply Vulnerable for 2 turns
+35
+Web Coffin
+If the target is Vulnerable, Extend their Vulnerable by 1 turn and apply Terror equal to its duration
+35
+Back in Black
+Spider-Man takes +5 damage for each Burn on him. Spider-Man Evades all attacks from Vulnerable enemies
+Passive
+Not So Friendly
+When attacking a Vulnerable enemy, gain +100% crit chance
+Passive
+Not Holding Back
+If the target is Vulnerable, this attack is Elusive.
+If the target is Terrified, apply Daze for 1 turn
+3 turn cooldown
+80
+Colossus (Unstoppable)
+HP: 240/240
+Abilities:
+Staggering Fury
+Increase Colossus’s damage dealt by 30
+Other
+Steel Pounding
+Ignores Defence.
+When activated by Unstoppable, this attack is Elusive
+30
+Metallic Advance
+Purify all debuffs on self (excluding Shatter) and gain Taunt for 1 turn
+3 turn cooldown
+Defence
+The Power of Cyttorak
+Colossus is immune to Control, Copy, Bleed, Burn, and Stun
+Passive
+Unstoppable
+While Colossus has Taunt, he is immune to debuffs and Uses Steel Pounding when attacked, and incoming attacks have -100% crit chance
+Passive
+Daredevil (Shadowland)
+HP: 220/220
+Abilities:
+Shadow Strike
+Beast: Elusive, and does +20 damage
+40
+Leader of the Hand
+Multiuse: 1
+Summon a Hand Ninja
+Other
+Stick to the Shadows
+When an enemy gains Stun, Daredevil gains an Invisible with equal duration
+Passive
+Mark of the Beast
+While Daredevil is Invisible or when he attacks a Stunned enemy, his abilities gain Beast bonuses.
+When gaining a Weakness debuff, invert its strength
+Passive
+Brutal Justice
+Beast: On kill, gain Weakness: 30. If Daredevil already has a Weakness debuff, apply Amplify: -30 to it
+3 turn cooldown
+80
+Hand Ninja (Summon)
+HP: 30/30
+Abilities:
+Kenjutsu
+If the target has more than 10 health, do +30 damage
+5
+Way of the Shadow
+100% chance to apply Stun for 1 turn
+2 turn cooldown
+Debuff
+Secret Technique
+On death, if Hand Ninja has at least one living ally, 50% chance to Resurrect with full health
+Passive
+Punisher (King of Killers)
+HP: 240/240
+Abilities:
+Eyes of the Beast
+100% chance to apply Disorient and Terror for 2 turns (together)
+Debuff
+Marrow of the Beast
+Punisher is immune to Paralyse, Neutralise, and Bleed
+Passive
+Blood of the Beast
+On kill and when falling below 100 health, gain Regen: 30 for 3 turns
+Passive
+Fist of the Beast
+Multiuse: 1
+Summon a Hand Assassin and grant him Focus for 1 turn
+Other
+Fire of the Beast
+This attack cannot miss.
+Does more damage based on how many Disorients the target has:
+2: +45
+3: +90
+5 or more: +180
+45
+Hand Assassin (Summon)
+HP: 50/50
+Abilities:
+Ninjutsu
+100% chance to apply Disorient for 2 turns
+30
+Shuriken Throw
+100% chance to Extend all Disorient debuffs on the target by 1 turn (together)
+30
+Blood Magic
+On death, 100% chance to Resurrect with full health. This chance decreases by 50% after each self-Resurrection
+Passive
+Combo Man (Classic)
+HP: 230/230
+Abilities:
+Magnetic Star Spangled Cleave
+Apply Bleed: 10 for 1 turn to the target and a random enemy, and gain Resistance: 10 for 1 turn
+35
+Primal Hand to Hand
+Gain Counter: 40 and Regen: 20 for 2 turns. Ignores Resistance
+2 turn cooldown
+40
+Flaming Web Smash
+Apply Snare and Burn: 35 for 2 turns
+3 turn cooldown
+35
+Mega Optic Repulsor Retribution
+AoE
+Apply Shatter
+4 turn cooldown
+60
+Perfect Full House
+AoE
+Channelled
+Apply Countdown: 90 for 1 turn.
+This attack cannot be interrupted
+5 turn cooldown
+Debuff
+Santa Claus (Classic)
+HP: 240/240
+Abilities:
+Naughty
+Elusive
+Apply Wound and Afflicted for 1 turn
+Debuff
+Nice
+Apply Regen: 15 for 3 turns to a chosen ally
+Heal
+Sack of Gifts
+Apply Confidence: 15 and Regen: 15 for 1 turn to self and all allies
+3 turn cooldown
+Heal
+Christmas Cheer
+When self or an ally is healed, they also regain 5 missing health
+Passive
+Father Christmas
+Santa is immune to Burn and cannot lose health or max health. When an ally drops below 90 health, gain Speed for 1 turn
+Passive
+4.0: Boss Battles.
+Gameplay Explanation
+-Boss battles are PvE fights against a computer controlled boss, a super powerful version of a character. The fights are meant to be challenging, so rather than simply killing the Boss, the goal is to get the highest score possible.
+-Bosses who can currently be fought against have their names in black in the character list, and those not currently available have their names in purple.
+-Bosses only take their turn once every non-Summoned character on the player’s team has taken a turn.
+Hulk (Boss)
+HP: 1000/1000
+Abilities:
+Mindless Smash
+N/A
+40
+Enraged Roar
+Purify all debuffs on Hulk.
+3 turn cooldown.
+60
+Primal Pummelling
+Defiance 200: This attack does additional damage equal to 5.
+4 turn cooldown.
+80
+Endless Rage
+Persistent.
+Immunity: Disarm, Terror, Wither.
+Defiance 200: Might 5.
+Passive
+Unrestrained Fury
+On turn (if below 400 health), take a bonus turn.
+Passive
+Ultron (Boss)
+HP: 1000/1000
+Abilities:
+Submit
+Unbound.
+AoE.
+Exploit 1 (Buffs): Apply Placebo to self.
+Utility
+Perish
+AoE.
+Apply Extend 1 (Buffs) to self for all effects.
+30
+Adamantium Body
+Persistent.
+Immunity: Bleed, Wither, Stun, Disarm, Nullify.
+Passive
+Sentry Army
+On turn (if even), Summon Ultron Sentry and apply Safeguard to self for 1 turn.
+Passive
+Rage of Ultron
+Sealed: 4.
+Inescapable.
+Prowess 1 (Buffs): This attack deals additional damage equal to 60.
+2 turn cooldown
+60
+Ultron Sentry (Summon)
+HP: 200/200
+Abilities:
+March to Extermination
+Unbound.
+Apply Placebo to ally for 2 turns.
+3 turn cooldown.
+Buff
+Extinguish
+Apply Placebo to enemy for 2 turns.
+40
+Adamantium Body
+Persistent.
+Immunity: Bleed, Wither, Stun, Disarm, Nullify.
+Passive
+Onslaught (Boss)
+HP: 1000/1000
+Abilities:
+Pulverize
+Apply Bleed: 50 to enemy for 1 turn. If the target is immune, instead do damage equal to double the Bleed strength
+Debuff
+Astral Armor
+Desc.
+Type
+Psionic Being
+Immunity: Bleed, Wither, Stun, Neutralize.
+Passive
+Mental Incursion
+On fight start, enemies gain Immunity: Purify.
+Passive
+Onslaught Unleashed
+Sealed: 5.
+AoE.
+Apply Wound, Debilitate: 50 Effect to enemy.
+5 turn cooldown.
+Debuff
+Invisible Woman (Boss)
+HP: 1000/1000
+Abilities:
+Suffer
+Inescapable.
+40
+Pure Malice
+On attacked, Counter: 40.
+Passive
+Mistress of Hate
+Immunity: Disarm.
+Passive
+Impervious Force Field
+While self is not Sundered, gain Might: 10, Immunity: Bleed, Resilience: Burn, Wither.
+Passive
+Forcefield Crush
+AoE.
+Apply Sunder Effect to enemy.
+10 turn cooldown.
+Attack
+4.1: Heroes For Hire.
+Misty Knight (Classic)
+HP: 220/220
+Abilities:
+Quick Draw
+N/A
+35
+Cool Under Pressure
+Assists against allies do -20 damage
+Passive
+Armed Response
+Whenever an ally performs an Assist on an enemy, Misty also performs an Assist on them
+Passive
+Detective Work
+100% chance to apply Suppression for 1 turn
+3 turn cooldown
+Debuff
+Bionic Beatdown
+Call a chosen ally to perform an Assist on the target
+4 turn cooldown
+35
+Colleen Wing (Classic)
+HP: 230/230
+Abilities:
+Katana Slash
+100% chance to apply Bleed: 20 for 3 turns
+Debuff
+Flashing Blade
+100% chance to apply Bleed: 40 for 3 turns
+3 turn cooldown
+Debuff
+Calming Breath
+After attacking, Purify a random debuff on self and gain Evade
+Passive
+Zen Trance
+Colleen’s attacks cannot be counterattacked and ignore Evasion
+Passive
+Hissatsu Waza
+Remove all Bleed debuffs on the target and do damage equal to their aggregate strength. On kill, gain a Focus Effect
+Attack
+Shang-Chi (Classic)
+HP: 230/230
+Abilities:
+Flowing Strike
+N/A
+50
+Chi Deflection
+While Shang-Chi has at least 1 F, he is immune to Disarm and Stun.
+Shang-Chi ignores Provoke and Terror
+Passive
+River of Blows
+After attacking an enemy, gain 1 Flow (F). Lose all F when attacking a different enemy
+Passive
+Tranquil Focus
+Gain +50% crit chance for each F.
+Gain +50% crit damage for every 4 F
+Passive
+Master of Martial Arts
+On crit, Purify a random debuff from self.
+Shang-Chi cannot be counterattacked
+Passive
+Shang-Chi (Modern)
+HP: 230/230
+Abilities:
+Breaking Strike
+Gain a random Myriad buff not on self (excluding Immortality)
+40
+Open Palm
+When targeted by an ally or gaining a Myriad buff, reduce the cooldown of Ring Blast by 1 turn
+Passive
+Closed Fist
+When gaining Precision for the first time in a fight, gain two more Precision
+Passive
+Power of the Ten Rings
+Shang-Chi is immune to Blind, Disarm, Disrupt, Undermine, Stun, Provoke, and Terror.
+Shang-Chi cannot be counterattacked
+Passive
+Ring Blast
+Sealed: 10
+Does +10 damage for each Myriad buff with a different name on self
+40
+Moon Knight (Classic)
+HP: 220/220
+Abilities:
+Moonsilver Blade
+Random Target
+50% chance to apply Bleed: 20 for 1 turn
+40
+Lunacy
+When an enemy would use a Control ability on Moon Knight, they gain a copy of the status effects that it applies
+Passive
+On the Edge
+Moon Knight does +40 damage while at or below half HP. On attack, lose 40 HP and gain a Regen: 20 Effect for 3 turns. Moon Knight is immune to Stun and Disarm
+Passive
+Moon Shadow
+Random Target
+Lose 40 HP and gain Evade, Guard: 40 for 1 attack, and Counter: 40
+40
+Blood Moon
+Random Target
+This attack cannot miss.
+Ignores damage reduction
+40
+Power Man (Victor Alvarez)
+HP: 230/230
+Abilities:
+Screaming Eagle Slap
+N/A
+45
+Chi Influx
+Gain Taunt and Recovery: 20 for 1 turn
+3 turn cooldown
+Defence
+Chi Absorption
+On turn and when attacked, apply Mend: 20 to self
+Passive
+Chi Enhancement
+Power Man is immune to Bleed, Shock, and Burn
+Passive
+Chi Strike
+100% chance to apply Provoke for 1 turn and Neutralise for 2 turns (separate)
+4 turn cooldown
+100
+Paladin (Classic)
+HP: 220/220
+Abilities:
+Focused Shot
+If this did over 60 damage, Use Always Prepared
+50
+Infrared Goggles
+Paladin ignores Blind and Invisible
+Passive
+Trained Professional
+Paladin does +20 damage to Stunned enemies.
+Paladin ignores Taunt
+Passive
+Stun Gun
+Unbound
+100% chance to apply Paralyse for 1 turn
+2 turn cooldown
+Debuff
+Always Prepared
+Choose one effect:
+Purify all debuffs from self and gain Safeguard for 1 turn, gain Drain: Full for 1 turn, or Empower Paladin’s next attack to ignore damage reduction
+Other
+4.2: Force Works.
+Quake (Modern)
+HP: 220/220
+Abilities:
+Seismic Strike
+N/A
+45
+Good Vibrations
+Quake can gain Vibrations (V). Gain 3 V when an enemy uses an AoE attack. Enemy AoE attacks do -5 damage for every 5 V
+Passive
+Seismic Targeting
+On turn, gain 2 V.
+Quake ignores Guard
+Passive
+Tremor
+100% chance to apply Guard: -40 for 1 attack.
+The Guard has -5 strength for every 2 V
+3 turn cooldown
+60
+Quake
+AoE
+Does +5 damage for every 2 V
+5 turn cooldown
+60
+Maria Hill (Classic)
+HP: 220/220
+Abilities:
+Pistol Whip
+N/A
+40
+Combat Medic
+Multitarget
+Purify Wound from a chosen ally and do 80 damage to a chosen enemy
+3 turn cooldown
+Other
+Call Reinforcements
+Summon a SHIELD Mandroid or a SHIELD Medic
+3 turn cooldown
+Other
+SHIELD Care Package
+100% chance to apply Regen: 35 for 2 turns to self or a chosen ally
+3 turn cooldown
+Heal
+On Your Feet
+100% chance to Resurrect a chosen ally with 70 health
+3 turn cooldown
+Heal
+SHIELD Mandroid (Summon)
+HP: 80/80
+Abilities:
+Prod
+N/A
+35
+Neutralise
+100% chance to apply Neutralise for 1 turn
+Debuff
+Advance
+100% chance to apply Provoke for 1 turn and gain Counter: 45 (together)
+Debuff
+SHIELD Medic (Summon)
+HP: 80/80
+Abilities:
+Tend to Wounds
+100% chance to apply Mend: 30 to self or a chosen ally
+Heal
+Rejuvenate
+100% chance to apply Recovery: 15 for 1 turn to self or a chosen ally
+Heal
+Decontaminate
+100% chance to Purify a random debuff from self or a chosen ally
+Other
+Wonder Man (Classic)
+HP: 230/230
+Abilities:
+Ionic Punch
+N/A
+45
+Ionic Empowerment
+Immunity: Bleed, Wither.
+Passive
+Everything is Wonderful
+While he has Barrier, Wonder Man takes -10 damage from all sources
+Passive
+One Hit Wonder
+100% chance to apply Provoke for 1 turn and gain Barrier: 30 for 1 turn (separate)
+3 turn cooldown
+80
+Ionic Fortitude
+Gain Taunt and Barrier: 60 for 1 turn
+3 turn cooldown
+Defence
+Wonder Man (Modern)
+Health: 230/230
+Abilities:
+This Needs to Stop
+On ally attack, apply Weakness 25 to ally for 1 turn.
+On enemy attack, apply Weakness 25 to enemy for 1 turn.
+Passive
+Ionic Empowerment
+Immunity: Bleed, Wither.
+Passive
+Resolute
+Apply Safeguard to self for 1 turn.
+Apply Safeguard to ally for 1 turn.
+3 turn cooldown.
+Buff
+Peaceful Proposition
+Savage.
+AoE.
+Apply Neutralize to enemy for 1 turn.
+3 turn cooldown.
+Debuff
+Enough is Enough
+Surrounded: The target dies.
+Attack
+Mockingbird (Modern)
+HP: 230/230
+Abilities:
+Stave Slam
++50% crit chance if the target has a buff
+35
+Mocking Strike
+100% chance to apply a Placebo buff for 3 turns
+2 turn cooldown
+60
+Pole Vault
++50% crit chance for each buff on the target
+3 turn cooldown
+75
+Acrobatics
+Mockingbird gains +50% crit chance when attacking an enemy with a buff. Mockingbird ignores Guard
+Passive
+Agent 19
+On crit, 100% chance to Copy a random buff on the target (excluding Placebo). Mockingbird is immune to Undermine
+Passive
+Spider-Woman (Julia Carpenter)
+HP: 220/220
+Abilities:
+Agile Strike
+N/A
+35
+Psionic Webbing
+Unbound
+Apply a Psionic Web Effect to a chosen target
+Other
+Psionic Vibrations
+Multitarget
+Transfer a chosen non-Other status effect (excluding targeting effects) from self or one Webbed target to self or another Webbed target
+Other
+Web Them Up
+Webbed enemies cannot perform Assists. On death, remove all Psionic Web Effects
+Passive
+Precognition
+Spider-Woman ignores Blind and Invisible. 50% chance to Evade attacks from Webbed enemies and Assist attacks from Webbed allies
+Passive
+Solo (Classic)
+HP: 220/220
+Abilities:
+Target Practice
+100% chance to apply an Exposed: 10 Effect for 2 turns
+40
+Expose
+Terrorism Dies is Elusive against Exposed enemies
+Passive
+Solo Lives
+Enemy AoE attacks miss against Solo
+Passive
+Parting Shot
+When attacked by an AoE ability, do Elusive damage to the enemy equal to the ability’s base damage, and apply an Exposed: 20 Effect for 2 turns
+Passive
+Terrorism Dies
+Chain
+If the target is Exposed, this attack does extra damage equal to the Exposed strength
+2 turn cooldown
+80
+Cybermancer (Classic)
+HP: 230/230
+Abilities:
+Missile Strike
+Summoned: do +15 damage
+45
+Cybercloak
+Gain Resistance: 30 and apply Provoke for 1 turn. Summoned: effects last 2 turns
+3 turn cooldown
+Defence
+Battlesuit
+100% chance to apply Weakness: 30 for 2 turns. Summoned: apply Wound for 1 turn
+3 turn cooldown
+Debuff
+Synaptic Disruptor
+100% chance to apply Daze for 2 turns. Summoned: apply Stun
+3 turn cooldown
+Debuff
+Electronic Counter Measures
+Enemy Summons have -10 max health and do -10 damage on all attacks, even if Stunned. Gain bonuses against Summons
+Passive
+4.3: Midnight Sons.
+Blade (Classic)
+HP: 220/220
+Abilities:
+Silver Bullet
+N/A
+40
+High Stakes
+100% chance to apply Wound for 1 turn
+2 turn cooldown
+60
+Vampire Hunter
+100% chance to apply Neutralise for 1 turn
+3 turn cooldown
+80
+Tools of the Trade
+Blade’s basic attack and abilities reduce the maximum health of enemies damaged by them, by an amount equal to the damage dealt
+Passive
+Daywalker
+Blade’s basic attack and abilities have Drain: Half
+Passive
+Ghost Rider (Johnny Blaze)
+HP: 240/240
+Abilities:
+Chain Whip
+100% chance to apply Intensify: 15 for 1 turn
+45
+Chains of Damnation
+100% chance to apply Terror for 1 turn
+2 turn cooldown
+80
+Hellcycle
+Ghost Rider is immune to Bleed, Poison, and Burn
+Passive
+Spirit of Vengeance
+On non-summoned ally death, Use Chains of Damnation on their killer. When attacked, Ghost Rider reduces the attacker’s damage by their Intensify strength
+Passive
+Penance Stare
+Channelled
+Ignores targeting effects and damage reduction.
+If Ghost Rider does not have Blind, do damage equal to the target’s total damage dealt (max 300)
+3 turn cooldown
+Attack
+Ghost Rider (Robbie Reyes)
+HP: 230/230
+Abilities:
+Hell Chain
+Unbound
+100% chance to apply a Hellfire Effect: 0 for 2 turns
+Debuff
+Hell on Wheels
+Extend the target’s Hellfire Effects by 1 turn
+35
+Flames of Hell
+Ghost Rider can apply Hellfire Effects (max 5), which behave like Burn but also increase the strength of incoming Hellfire Effects by 5
+Passive
+Hellcharger
+Ghost Rider is immune to Bleed, Poison, and Burn
+Passive
+Highway to Hell
+Channelled
+Deal +5 damage for each Burn or Hellfire Effect on the target, and +5 damage for every 100 damage dealt by the target
+5 turn cooldown
+100
+Ghost Rider (Danny Ketch)
+HP: 240/240
+Abilities:
+Burning Touch
+Apply Wither: 50 for 1 turn
+Debuff
+Damnation
+Unbound
+If the target has done at least 80 damage, apply Weakness: 80 for 1 turn
+3 turn cooldown
+Debuff
+Death Rider
+Ghost Rider is immune to Bleed, Burn, and Poison
+Passive
+Spirit of Corruption
+Ghost Rider’s abilities ignore Wither immunity. Ghost Rider loses no health from Wither
+Passive
+Blight Blade
+Apply Weakness and a Wither Effect for 1 turn, both with strength equal to the target’s damage dealt (max 300)
+3 turn cooldown
+Attack
+Doctor Voodoo (Classic)
+HP: 220/220
+Abilities:
+Staff of Legba
+100% chance to Nullify
+40
+Possession
+Unbound
+Channelled
+Transfer P to the target
+Other
+Brother Daniel
+At the start of the fight, gain a Possessed Effect (P). While on self or an ally, it grants +50% status chance. While on an enemy, it grants -50% status chance
+Passive
+Spirit Venom
+100% chance to apply Poison: 55 for 2 turns. Target has P: instead apply a Poison Effect
+3 turn cooldown
+Debuff
+Spiritual Strength
+100% chance to apply Immortality to self or a chosen ally for 1 turn. Target has P: also apply Safeguard for 1 turn
+3 turn cooldown
+Buff
+Man-Thing (Classic)
+HP: 240/240
+Abilities:
+Man-Thing’s Touch
+N/A
+40
+Made of Mush
+Man-Thing is immune to Bleed, Poison, Control, Provoke, Terror, Focus, Daze, Speed, and Stun, but takes +15 damage from Burn. Man-Thing has -100% status chance
+Passive
+Acidic Secretions
+At the start of the fight, gain a Poison: 40 Effect Aura
+Passive
+Whatever Knows Fear
+When attacking or attacked by an enemy with Provoke or Terror, gain +150% status chance
+Passive
+Strength of the Swamp
+Unbound
+Random Target
+Randomly apply Terror or Provoke for 1 turn
+Debuff
+Elsa Bloodstone (Classic)
+HP: 230/230
+Abilities:
+Boomstick
+Multihit
+20+20
+Tea Time
+Unbound
+Gain Precision and Bulwark
+2 turn cooldown
+Buff
+Bloodgem Choker
+Elsa is immune to Siphon and Nullify, and Drain has no effect against her. When gaining Bleed, apply a Wither of equal strength and duration to the attacker
+Passive
+Monster Hunter
+At the start of the fight, choose one effect for crits to apply for 1 turn:
+Burn: 10 or Disorient. Elsa’s base crit chance is 50% and her base crit damage is 0%
+Passive
+Monster Slayer
+On kill, gain Ferocity and Bulwark
+3 turn cooldown
+20+20+20
+Daimon Hellstrom (Classic)
+HP: 240/240
+Abilities:
+Netheranium Trident
+If the target has Burn, this attack cannot miss.
+On kill, the target cannot be Resurrected
+55
+Soulfire Blast
+Unbound
+Apply a Burn: 40 Effect for 2 turns
+2 turn cooldown
+Debuff
+Hell Gate
+Channelled
+Elusive
+Apply a Linked Banish to the target for 1 turn
+Debuff
+Lord of Hell
+When Daimon gains a non-Linked Banish, he instantly removes it. While Banished, ignore damage reduction, Disarm, and Immortality
+Passive
+Son of Satan
+Daimon is immune to Other status effects and Terror, and his attacks ignore Guard
+Passive
+4.4: The Annihilators.
+Beta Ray Bill (Classic)
+HP: 240/240
+Abilities:
+Stormbreaker Strike
+Ignores Guard
+45
+Korbinite Resilience
+Beta Ray Bill is immune to Poison, Stun, Undermine, and Neutralise
+Passive
+Skuttlebutt Assistance
+When Beta Ray Bill is attacked, Skuttlebutt has a 50% chance to do 35 damage to the attacker (affected by their status effects)
+Passive
+Stormbreaker’s Might
+Apply Provoke and Shock: 65 for 1 turn, and gain Focus for 1 turn
+4 turn cooldown
+Debuff
+Cyborg Strength
+Gain Taunt, Focus, and Immortality for 1 turn
+4 turn cooldown
+Defence
+Quasar (Wendell Vaughn)
+HP: 240/240
+Abilities:
+Impact
+If Quasar has Barrier, remove it and do extra damage equal to its strength
+45
+Jamming Wave
+Unbound
+Seal all of the target’s Control abilities for 1 turn
+Other
+Quantum Shield
+100% chance to apply Barrier: 60 for 2 turns to self or a chosen ally
+2 turn cooldown
+Defence
+Reinforce
+If self or a chosen ally has Barrier, 100% chance to apply Amplify: 40 to it and Extend it by 1 turn (separate)
+Defence
+Quantum Bands
+Channelled
+100% chance to apply Barrier: 60 for 2 turns to self and all allies (separate)
+4 turn cooldown
+Defence
+Gladiator (Classic)
+HP: 240/240
+Abilities:
+Imperial Might
+Do +10 damage for every 120 HP Gladiator has
+40
+Praetor’s Judgement
+Do +5 damage for each C
+2 turn cooldown
+40
+For The Empire
+Unbound
+Gain Drain: Half for 1 turn
+3 turn cooldown
+Heal
+Strontian Physiology
+Gladiator is immune to Control and Disarm. Gladiator deals +10 damage and takes -10 damage from Poison for each C
+Passive
+Confidence
+Gladiator can gain Confidence (C), max 10. When an attack does more than its base damage and on kill, gain 1 C. On gaining a damaging debuff or taking 80 or more damage, lose 1 C
+Passive
+Ronan The Accuser (Classic)
+HP: 240/240
+Abilities:
+Universal Weapon
+Ignores Immortality
+45
+Edict
+Apply a Placebo buff to the target
+2 turn cooldown
+Buff
+Kree Justice
+If the target has a buff, do +30 damage
+3 turn cooldown
+80
+The Accuser
+Ronan is immune to Copy. Attacks against buffed enemies are Elusive
+Passive
+Condemn
+Repeat this attack once for each buff on the target
+2 turn cooldown
+40
+4.5: Elders of the Universe.
+The Collector (Classic)
+HP: 240/240
+Abilities:
+The Collection
+Summon a chosen relic from the Collector’s collection
+Other
+One of a Kind
+The Collector can only Summon each of his relics once
+Passive
+Monomaniac
+The Collector takes no damage, and his max health cannot be increased. When one of the Collector’s relics dies, he sacrifices 120 health
+Passive
+Immortality
+The Collector is immune to status effects and Control
+Passive
+Elder of the Universe
+The Collector’s max health cannot be decreased. The Collector is immune to health loss
+Passive
+Etherion Armour (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Etherion Armour is permanently Stunned and immune to status effects and Control
+Passive
+Enhanced Strength
+All non-summoned allies do +5 damage with attacks, even if Stunned
+Passive
+Resilience
+All non-summoned allies take -5 damage from attacks. If the Etherion Armour has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+Coat of Hercules (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Coat of Hercules is permanently Stunned and immune to status effects and Control
+Passive
+Entangle
+On turn, apply Daze to a random non-summoned enemy for 1 turn. If the Coat of Hercules has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+Kymellian Flute (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Kymellian Flute is permanently Stunned and immune to status effects and Control
+Passive
+Encouragement
+On turn, apply Focus to a random non-summoned ally for 1 turn. If the Kymellian Flute has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+Flying Carpet (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Flying Carpet is permanently Stunned and immune to status effects and Control
+Passive
+Take Flight
+On turn, apply Evade to a random non-summoned ally. If the Flying Carpet has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+Philosopher’s Stone (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Philosopher’s Stone is permanently Stunned and immune to status effects and Control
+Passive
+Transmute
+On turn, apply Mend: 30 to the non-summoned ally with the lowest health. If the Philosopher’s Stone has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+Obedience Potion (Summon)
+HP: 100/100
+Abilities:
+Inanimate Object
+The Obedience Potion is permanently Stunned and immune to status effects and Control
+Passive
+Do As I Say
+On turn, call a random non-summoned enemy to perform an Assist on another random non-summoned enemy. If the Obedience Potion has no living non-summoned allies, it dies. This occurs even if Stunned
+Passive
+The Grandmaster (Classic)
+HP: 240/240
+Abilities:
+Let The Game Begin
+At the start of the fight, Grandmaster gains a Banish Effect, Uses Power Bestowal, and Uses Opening Move
+Passive
+Opening Move
+Choose one effect:
+Use Trump
+Use Power Bestowal
+Other
+Trump
+Replace a chosen non-Boss enemy with another chosen character
+Other
+Power Bestowal
+All non-summoned allies gain +60 max health, do +5 damage, and take -5 damage from attacks
+Other
+Good Game
+On turn, if Grandmaster is not Banished, he loses the game
+Passive
+The Champion (Classic)
+HP: 240/240
+Abilities:
+Judo Chop
+N/A
+50
+Backbreaker
+Do extra damage equal to the strength of the Champion’s Intensify
+2 turn cooldown
+80
+Elder of the Universe
+The Champion is immune to Stun, Copy, Control, and health loss, his max health cannot be decreased, and his abilities cannot be Evaded, interrupted, or counterattacked
+Passive
+Champion of the Universe
+When Banished, gain Intensify: 10 and Resistance: 10 for 1 turn. On kill, gain an Intensify: 10 Effect and a Resistance: 10 Effect
+Passive
+Duel
+Sealed: 1
+Channelled
+Apply a Linked Banish
+Debuff
+The Challenger (Classic)
+HP: 240/240
+Abilities:
+Play a Game
+On turn, the Challenger activates a random Challenge for his team, lasting until his next turn
+Passive
+Patience
+End the Challenger’s turn
+Other
+Gambit
+Spend 1 Token to choose one effect:
+Swap the healthbars of two chosen non-Boss characters.
+Permanently disable one of a non-Boss enemy’s skills
+Other
+Foul Play
+The active Challenge now belongs to the enemy team, applying the Penalty to them on failure but denying any Reward for completion
+Other
+Elder of the Universe
+The Challenger is immune to health loss, Banish, Stun, Control, and Copy. The Challenger’s max health cannot be decreased
+Passive
+The Challenger’s Challenges
+Challenge: Kill a non-summoned enemy.
+Reward: The Challenger gains 1 Token. Randomly do damage to enemies equal to the amount of health the dead enemy had when the Challenge was activated
+Penalty: The Challenger’s team randomly takes damage equal to  the amount of health the lowest health enemy had when the Challenge was activated
+Challenge: Do 160 damage to the enemy team. Damage from status effects contributes to the total, but enemy healing reduces the total
+Reward: The Challenger gains 1 Token. Every character on the Challenger’s team deals +5 damage for the rest of the fight
+Penalty: Every character on the Challenger’s team deals -5 damage for the rest of the fight
+Challenge: Take less than 160 damage from the enemy team. Damage from enemy status effects contributes to the total, but healing reduces the total
+Reward: The Challenger gains 1 Token. Every character on the Challenger’s team takes -5 damage from all sources for the rest of the fight
+Penalty: Every character on the Challenger’s team takes +5 damage from all sources for the rest of the fight
+Challenge: Apply 3 status effects. These can be of any kind, and to any target
+Reward: The Challenger gains 1 Token. Every character on the Challenger’s team gains a random Myriad buff for 2 turns
+Penalty: Every character on the Challenger’s team gains a random non-damaging debuff for 2 turns
+Challenge: Use 3 abilities (remember that basic attacks are not considered abilities)
+Reward: The Challenger gains 1 Token. Every character on the Challenger's team has their cooldowns reduced by 2 turns
+Penalty: Every character on the Challenger’s team has all of their abilities Sealed for 1 turn
+4.6: Fantastic Foes.
+Psycho Man (Classic)
+HP: 230/230
+Abilities:
+Control Box
+Psycho Man’s abilities ignore targeting effects
+Passive
+Doubt
+100% chance to apply a Cowardice Effect for 2 turns, making the target do and take -20 damage from attacks
+Other
+Fear
+100% chance to apply a Panic Effect for 2 turns, granting +100% status chance and +20 damage taken from attacks
+Other
+Hate
+100% chance to apply an Infuriate Effect for 2 turns, granting -100% status chance and +20 damage dealt
+Other
+Emotional Breakdown
+100% chance to apply a debuff for 1 turn based on the target’s status:
+Cowardice: Snare
+Panic: Disrupt
+Infuriate: Blind
+40
+Mole Man (Classic)
+HP: 220/220
+Abilities:
+Staff Strike
+N/A
+35
+Echolocation
+Mole Man’s attacks ignore Blind and Invisible
+Passive
+Ruler of Subterranea
+Unbound
+Summon a Moloid
+Other
+Call Giganto
+Single-use
+Channelled
+Kill all allied Summons and Summon Giganto
+Other
+Swarm Tactics
+When Mole Man attacks an enemy, they take +5 damage from all Summons, resetting if he attacks a different enemy. When an allied Summon attacks a different enemy, reduce the amount by 5
+Passive
+Moloid (Summon)
+HP: 50/50
+Abilities:
+Claw
+Multihit
+15+15
+Subterranean
+Moloid’s attacks ignore Blind and Invisible
+Passive
+Loyal Servant
+On death, apply Speed to Mole Man for 1 turn. If he already had it, instead apply Safeguard for 1 turn. If he already had it, instead apply Bulwark for 1 turn.
+Passive
+Giganto Monster (Summon)
+HP: 100/100
+Abilities:
+Lumbering Swipe
+Channelled
+Does extra damage equal to Mole Man’s Swarm Tactics value
+60
+Massive Form
+Giganto counts as three characters for the purposes of the team size limit
+Passive
+Humongous
+Giganto is immune to Stun, Banish, Suppression, and Disarm. Giganto is immune to Persuaded and Terror. Giganto’s attacks ignore Guard and cannot be interrupted
+Passive
+Into the Fray
+When Summoned by Mole Man, Giganto gains max health equal to half the aggregate health of the Summons Mole Man killed
+Passive
+Molecule Man (Classic)
+HP: 220/220
+Abilities:
+Transmute
+When Molecule Man converts status effects into Effects, they always have equal duration. Molecule Man’s abilities have no effect on targets immune to Nullify
+Passive
+Undermine
+Turn the target’s non-Myriad buffs into Weakness Effects with equal strength, and Myriad buffs into Disorient Effects
+35
+Neutralise
+Turn an ally’s non-damaging debuffs into Focus Effects
+Other
+Afflict
+Turn the target’s Recovery and Regen Heal status effects into Debilitate: 10 Effects
+35
+Shatter
+Turn the target’s Defence effects into Target: 5 Effects
+35
+Molecule Man (Modern)
+HP: 230/230
+Abilities:
+Molecular Explosion
+N/A
+40
+Molecular Control
+On turn, Molecule Man Purifies all debuffs on him. Molecule Man’s attacks ignore Disarm and Evade.
+Passive
+Ordered Destruction
+Do 40 damage to all allies and enemies
+2 turn cooldown
+Attack
+Look On My Works
+Apply Immortality to all allies for 1 turn, then do 40 damage to all allies and enemies
+3 turn cooldown
+Attack
+Reformation
+The first time a non-summoned ally dies, Resurrect them with health equal to half of Molecule Man’s.
+Passive
+Impossible Man (Classic)
+HP: 220/220
+Abilities:
+Pop!
+At the start of the fight, choose a form for Impossible Man to replace this ability with
+Passive
+Pop!
+At the start of the fight, choose a form for Impossible Man to replace this ability with
+Passive
+Poppupian Physiology
+Impossible Man is immune to Other status effects, health loss, and max health changes
+Passive
+Pop!
+At the start of the fight, choose a form for Impossible Man to replace this ability with
+Passive
+Pop!
+At the start of the fight, choose a form for Impossible Man to replace this ability with
+Passive
+Impossible Man’s Forms
+Antidote
+Apply a Cleanse Effect to all allies. When gaining a debuff, Cleanse is removed to Purify it
+2 turn cooldown
+Other
+Veil
+Apply a Concealed Effect to all allies for 2 turns, granting immunity to Control and Nullify
+2 turn cooldown
+Other
+Bandages
+Impossible Man and his allies gain immunity to Bleed while he’s alive
+Passive
+Hospital
+Impossible Man and his allies gain immunity to Poison while he’s alive
+Passive
+Waterfall
+Impossible Man and his allies gain immunity to Burn while he’s alive
+Passive
+Rubber Coat
+Impossible Man and his allies gain immunity to Shock while he’s alive
+Passive
+Verdict
+Apply an Annul Effect for 1 turn, making the target enemy’s status chance 0
+3 turn cooldown
+Other
+Time Machine
+Apply a Rewind Effect to the target for 1 turn. On expiry or death, undo all changes made to their health bar while active
+4 turn cooldown
+Other
+Wall
+Channelled
+Apply a Aegis Effect to all allies for 1 turn, preventing enemies from applying status effects to them
+4 turn cooldown
+Other
+Crystal Ball
+Channelled
+Apply a Teleport Effect to all allies. When attacked, Teleport is removed to make the attack miss
+4 turn cooldown
+Other
+Annihilus (Classic)
+HP: 240/240
+Abilities:
+Die!
+100% chance to apply Terror for 1 turn
+45
+Mine!
+Drain: Half
+45
+Cosmic Control Rod
+Annihilus is immune to Poison, Burn, Freeze, and Snare
+Passive
+Living Death That Walks
+Annihilus’s attacks may target allies, and while all non-Annihilation Wave allies are dead, he does +45 damage and takes -45 damage from attacks
+Passive
+Annihilation Wave
+On any non-summoned character’s death, Summon an Annihilation Wave member based on how many non-summoned characters have died.
+1, or more than 3: Bug
+2: Seeker
+3: Queen
+Passive
+Bug (Summon)
+HP: 60/60
+Abilities:
+Vicious Bite
+N/A
+30
+Scuttle
+Bug dies
+60
+Negative Zone Inhabitant
+The Bug is immune to Poison, Burn, Freeze, and Snare
+Passive
+Seeker (Summon)
+HP: 80/80
+Abilities:
+Hunt
+Drain: Half
+45
+The Opposing Force
+The Seeker’s attacks ignore Blind, Taunt, Provoke, and Terror
+Passive
+Negative Zone Inhabitant
+The Seeker is immune to Poison, Burn, Freeze, and Snare
+Passive
+Queen (Summon)
+HP: 100/100
+Abilities:
+Annihilation Wave General
+Call all Summoned allies to perform an Assist on the target
+Other
+Call the Swarm
+Choose one effect:
+Summon two Bugs.
+Summon one Seeker
+Other
+Negative Zone Inhabitant
+The Queen is immune to Poison, Burn, Freeze, and Snare. The Queen is counted as two characters for the purposes of the team size limit
+Passive
+Blastaar (Classic)
+HP: 240/240
+Abilities:
+Power Absolute
+AoE
+40
+Subjugate
+Unbound
+Usable while Blastaar is at or below 120 health.
+Apply Siphon: 40 to a chosen ally
+Heal
+Dominion
+Sealed: 1
+Channelled
+AoE
+Does damage equal to half of Blastaar’s health, then Blastaar loses half of his health
+Attack
+Hibernation
+On taking lethal damage for the first time, gain an Immortality Effect, Stun Effect, and Regen: 60 Effect for 2 turns
+Passive
+Conqueror
+Blastaar is immune to Burn and Freeze. Blastaar’s attacks ignore damage reduction
+Passive
+4.7: Into the Spider-Verse.
+Spider-Woman (Gwen Stacy)
+HP: 220/220
+Abilities:
+String Shot
+If the target is Stunned, do +20 damage
+35
+Sticky Situation
+100% chance to apply Snare for 1 turn
+3 turn cooldown
+80
+Web Rebound
+100% chance to apply Stun
+4 turn cooldown
+100
+Ghost Spider
+When applying Stun or Snare, or attacking an enemy with either, 50% chance to gain Evade
+Passive
+All Wrapped Up
+Stunned enemies cannot gain health or buffs. Gain +50% status chance when attacking a Stunned enemy
+Passive
+Spider-Punk (Classic)
+HP: 220/220
+Abilities:
+Guitar Solo
+100% chance to gain Counter: 20
+40
+Web Drop
+100% chance to gain 2 Counter: 20 buffs (separate)
+3 turn cooldown
+40+40
+Counterculture Counterattack
+Activate all Counters on self against the target, with double damage
+3 turn cooldown
+40
+Webbed Menace
+When attacked while he has Counter, instead of activating it, Spider-Punk removes it and Evades the attack
+Passive
+Rise Against
+Single-use
+Unbound
+Purify all debuffs from self and gain Safeguard for 1 turn
+Buff
+Spider-Man (Noir)
+HP: ???/???
+Abilities:
+Put Em Up
+Description
+Type
+Packing Heat
+Description
+Type
+Chicago Typewriter
+Description
+Type
+Monochrome Menace
+Description
+Type
+Lead Rain
+Description
+Type
+Peni Parker (Classic)
+HP: ???/???
+Abilities:
+SP//dr Strike
+Description
+Type
+Propulsion Punch
+Description
+Type
+Web Warrior
+Description
+Type
+SP//dr Suit
+Description
+Type
+Full Synchronisation
+Description
+Type
+Spider-Ham (Classic)
+HP: ???/???
+Abilities:
+Porker Packs a Punch
+Description
+Type
+Hog Wild
+Description
+Type
+Spider Nonsense
+Description
+Type
+When Pigs Fly
+Description
+Type
+That’s All Folks
+Description
+Type
+Silk (Classic)
+HP: ???/???
+Abilities:
+Web Whip
+Description
+Type
+Web Bandages
+Description
+Type
+Silk Sense
+If an ally with less health than Silk would be attacked by an enemy, Silk instead gains Evade and becomes the target of the attack
+Passive
+Web Slinger
+Description
+Type
+The Bride
+Description
+Type
+Scarlet Spider (Kaine Parker)
+HP: ???/???
+Abilities:
+Spider Strength
+Description
+Type
+Mark of Kaine
+Description
+Type
+Future Sense
+Description
+Type
+Cellular Degeneration
+Description
+Type
+The Other
+Description
+Type
+Morlun (Classic)
+HP: 240/240
+Abilities:
+Play With Your Food
+Does +25 damage for each Need to Feed stack
+35
+Life Drain
+Sealed: 2
+Drain: Full
+Purify all debuffs from self
+3 turn cooldown
+50
+Immortal Resilience
+Morlun is immune to Poison and Wither, and takes -35 damage from Bleed and all attacks
+Passive
+Apex Predator
+After Morlun uses Life Drain on an enemy, his attacks against them become inescapable. Morlun’s attacks ignore Evade and Guard
+Passive
+Leech Totem
+On turn, gain a stack of Need to Feed, reducing Immortal Resilience’s damage reduction by 25. Remove all stacks after using Life Drain
+Passive
+Coming Soon.
+Name (Identifier)
+HP: ???/???
+Abilities:
+Name
+Description
+Type
+Name
+Description
+Type
+Name
+Description
+Type
+Name
+Description
+Type
+Name
+Description
+Type
