@@ -1,1 +1,2 @@
 # CardgameWebsite
+*Development is ongoing.
